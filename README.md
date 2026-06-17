@@ -60,6 +60,10 @@ By publishing your post on our blog, you will become a contributor to the reposi
 
 By contributing, you become a Percona Community member and agree to our [Code of Conduct](content/contribute/coc.md).
 
+### License
+
+Contributors to the Percona Community Blog retain copyright of their work. By submitting content, authors grant Percona a non-exclusive, worldwide, royalty-free license to publish, distribute, and promote the content as part of the Percona Community platform. Unless otherwise specified, all community blog posts submitted on or after May 22nd 2026, are published under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. Legacy blog posts may be subject to different licensing terms.
+
 ## Assistance and Support
 
 If you have any questions, please contact us:
