@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1">
     <title>{{- block "title" . }}{{ partial "seo/title.html" . }}{{- end }}</title>
 
+    {{- $seo := partialCached "planet-pg/seo.html" . .RelPermalink -}}
     <meta name="description" content="{{ partial "seo/description.html" . | truncate 159 }}">
     {{ if .Site.Params.favicon }}
     <link rel="icon" href="/favicon.ico" sizes="any">
@@ -20,10 +21,11 @@
       <link rel="canonical" href="{{ .Permalink }}" />
     {{- end }}
 
-    {{ if not (or (.Params.private) (hasPrefix .RelPermalink "/tags")) }}
+    {{- $isTagIndex := and (hasPrefix .RelPermalink "/tags") (not $seo.contributor) -}}
+    {{ if not (or (.Params.private) $isTagIndex) }}
     <meta name="robots" content="index,follow">
     {{ else }}
-    <meta name="robots" content="noindex,nofollow"> 
+    <meta name="robots" content="noindex,nofollow">
     {{ end }}
 
     <link rel="describedby" href="{{ "llms.txt" | absURL }}" type="text/plain" title="LLM site map">

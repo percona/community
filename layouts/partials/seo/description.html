@@ -4,7 +4,11 @@
   as a sentence, and fills pages that have neither description nor summary.
 */}}
 {{- $d := .Description | default "" -}}
-{{- if and (eq .Section "events") (findRE ` · \d{4}-\d{2}-\d{2}` $d 1) -}}
+{{- $planet := partialCached "planet-pg/seo.html" . .RelPermalink -}}
+{{- if $planet.description -}}
+  {{- /* Planet PostgreSQL author tag pages (/tags/pg_*). */ -}}
+  {{- $d = $planet.description -}}
+{{- else if and (eq .Section "events") (findRE ` · \d{4}-\d{2}-\d{2}` $d 1) -}}
   {{- $tail := index (last 1 (split $d " · ")) 0 -}}
   {{- $lead := printf "%s, %s" .Title (partial "seo/date-range.html" .) -}}
   {{- with .Params.event_location -}}{{- $lead = printf "%s, %s" $lead . -}}{{- end -}}
