@@ -109,11 +109,12 @@ talks_tags:
 - Opensource
 - Operators
 - Slides
+- Valkey
 - Video
 - video
 posts_count: 34
 events_count: 11
-talks_count: 20
+talks_count: 21
 contributor_type:
 - author
 - speaker

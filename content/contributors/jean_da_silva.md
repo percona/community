@@ -21,6 +21,7 @@ contributor_status:
 - staff
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
+- MongoDB
 - MySQL
 blog_tags: []
 events_tags:
@@ -28,10 +29,11 @@ events_tags:
 - opensource
 - speaking
 - sponsorship
-talks_tags: []
+talks_tags:
+- Video
 posts_count: 0
 events_count: 2
-talks_count: 1
+talks_count: 2
 contributor_type:
 - speaker
 contributor_year:

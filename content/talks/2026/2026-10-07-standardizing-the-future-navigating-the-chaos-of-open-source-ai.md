@@ -13,7 +13,7 @@ room: Terrace 2 A (Floor 2)
 talk_year: '2026'
 event: Open Source Summit Europe 2026
 event_jira: SPEAK-1223
-event_status: Accepted
+event_status: Done
 event_date_start: '2026-10-07'
 event_date_end: '2026-10-09'
 event_url: https://events.linuxfoundation.org/open-source-summit-europe/
@@ -22,8 +22,10 @@ talk_tags:
 - Ai
 - open-source
 - Open-Source
+- Video
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=23EjG3RNtm4
+youtube_id: 23EjG3RNtm4
 images:
 - talks/2026/2026-10-07-standardizing-the-future-navigating-the-chaos-of-open-source-ai.png
 ---
