@@ -1,12 +1,12 @@
 ---
 title: "Getting Started with Percona PXC Operator"
-date: "2026-11-12T07:04:00+00:00"
+date: "2026-11-30T12:00:00+00:00"
 tags: ['MySQL','PXC']
 categories: ['MySQL']
 authors:
   - neil_armitage
 images:
-  - blog/2026/10/getting-started-pg-cover.png
+  - blog/2026/11/getting-started-pxc-cover.png
 ---
 
 As part of many conversations I had during Percona Live I was asked why we didn't use the Percona Operator for MySQL based on Percona XtraDB Cluster. We are currently running hundreds of PXC clusters across many Kubernetes environments all deployed with our own in-house operator.  As part of the evaluation I needed to set up a repeatable environment with S3 compatible storage that could run locally so I've documented my setup in the hope it will help others.

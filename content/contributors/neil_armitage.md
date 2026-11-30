@@ -18,17 +18,20 @@ images:
 aliases:
 - /speakers/neil_armitage
 - /speakers/neil_armitage/
-status: community
 contributor_status:
 - community
+status: community
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
+- MySQL
 - PostgreSQL
 blog_tags:
+- MySQL
+- PXC
 - PostgreSQL
 events_tags: []
 talks_tags: []
-posts_count: 1
+posts_count: 2
 events_count: 0
 talks_count: 0
 contributor_type:
