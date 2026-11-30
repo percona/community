@@ -38,10 +38,12 @@ events_tags:
 - in-memory
 - opensource
 - performance
-talks_tags: []
+talks_tags:
+- Valkey
+- Video
 posts_count: 0
 events_count: 8
-talks_count: 0
+talks_count: 1
 contributor_type:
 - speaker
 contributor_year:

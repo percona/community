@@ -23,7 +23,8 @@ talk_tags:
 - Open-Source
 - Licensing
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=RGs8DjSxlxs
+youtube_id: RGs8DjSxlxs
 images:
 - talks/2026/2026-10-19-what-makes-open-source-work-licensing-and-beyond.png
 ---

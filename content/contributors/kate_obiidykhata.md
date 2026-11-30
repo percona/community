@@ -13,9 +13,9 @@ social:
   website: null
 images:
 - contributors/kate_obiidykhata.jpeg
-status: current
 contributor_status:
 - staff
+status: current
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
 - Kubernetes
@@ -33,7 +33,7 @@ talks_tags:
 - uk
 posts_count: 0
 events_count: 4
-talks_count: 5
+talks_count: 6
 contributor_type:
 - speaker
 contributor_year:

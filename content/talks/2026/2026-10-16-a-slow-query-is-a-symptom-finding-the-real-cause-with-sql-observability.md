@@ -13,15 +13,17 @@ room: ''
 talk_year: '2026'
 event: Open Source Observability Day (VIRTUAL) 2026
 event_jira: SPEAK-1471
-event_status: Accepted
+event_status: Done
 event_date_start: '2026-10-15'
 event_date_end: '2026-10-16'
 event_url: https://osoday.com
 event_location: ''
 talk_tags:
 - Open-Source
+- Video
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=o8EG0r039n8
+youtube_id: o8EG0r039n8
 images:
 - talks/2026/2026-10-16-a-slow-query-is-a-symptom-finding-the-real-cause-with-sql-observability.png
 ---
