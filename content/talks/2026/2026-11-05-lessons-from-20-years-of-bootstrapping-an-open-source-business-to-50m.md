@@ -5,14 +5,14 @@ title: Lessons from 20 Years of Bootstrapping an Open Source Business to $50M+
 layout: single
 speakers:
 - peter_farkas
-talk_url: ''
+talk_url: https://heapcon.io/2026/speakers/peter-farkas.html
 presentation_date: '2026-11-05'
 presentation_date_end: ''
 presentation_time: ''
 talk_year: '2026'
 event: Heapcon 2026
 event_jira: SPEAK-1628
-event_status: Accepted
+event_status: Done
 event_date_start: '2026-11-05'
 event_date_end: '2026-11-06'
 event_url: https://heapcon.io/2026

@@ -5,15 +5,15 @@ title: What does it actually take to build a managed database service on Kuberne
 layout: single
 speakers:
 - kate_obiidykhata
-talk_url: https://kcdbudapest.hu/agenda/#session-1322271
+talk_url: 'https://kcdbudapest.hu/agenda/#session-1322271'
 presentation_date: '2026-10-30'
 presentation_date_end: ''
 presentation_time: '13:35'
-room: Room 2
+room: Room 1
 talk_year: '2026'
 event: KCD Budapest 2026
 event_jira: SPEAK-2019
-event_status: Accepted
+event_status: Done
 event_date_start: '2026-10-30'
 event_date_end: '2026-10-30'
 event_url: https://kcdbudapest.hu

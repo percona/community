@@ -1,7 +1,7 @@
 ---
 id: SPEAK-2234
 jira: SPEAK-2234
-title: Avoiding pitfalls with Postgres and go
+title: Avoiding pitfalls with Postgres and Go
 layout: single
 speakers:
 - yoann_la_cancellera
@@ -9,11 +9,11 @@ talk_url: https://golab.io/talks/avoiding-pitfalls-with-postgres-and-go
 presentation_date: '2026-11-03'
 presentation_date_end: ''
 presentation_time: '11:30'
-room: Golab
+room: 'Golab #1'
 talk_year: '2026'
 event: GoLab 2026
 event_jira: SPEAK-2010
-event_status: Accepted
+event_status: Done
 event_date_start: '2026-11-01'
 event_date_end: '2026-11-03'
 event_url: https://golab.io
