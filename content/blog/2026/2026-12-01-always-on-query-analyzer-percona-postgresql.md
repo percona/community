@@ -34,7 +34,7 @@ As I was trying to solve this problem, I realized that we needed a small decisio
 
 RDST connects to Postgres or MySQL (read only) and compares every query against its own performance every minute, using its history over the last hour, day and week, using deterministic code to note the first signs of regressions.
 
-Then the decision engine gets invoked, (JEV), that analyzes, (per query how) much it’s performance has changed, how much database time it's using, and whether it's new/old.  Database level statistics also get the same inquiry as to their health over time, including lock waits, connections and cache hit ratio.  JEV essentially answers the question “is this standard behavior for this particular query against this particular database?”  If not - notify.
+Then the decision engine (JEV) gets invoked to analyze, per query, how much its performance has changed, how much database time it's using, and whether it's new or old.  Database level statistics also get the same inquiry as to their health over time, including lock waits, connections and cache hit ratio.  JEV essentially answers the question “is this standard behavior for this particular query against this particular database?”  If not - notify.
 
 In addition to the decision engine, all top queries get deeply analyzed by a large language model. The schema and query plans are collected for the expensive queries and sent to frontier model providers to analyze which indexes are missing, how the query could be rewritten, and provide the fix. Once fixes are applied, RDST continues to monitor for new regressions, and the full history of the query performance is kept in RDST's own store.
 
@@ -124,6 +124,8 @@ It reads the primary only, since `pg_stat_statements` is per instance. In Kubern
 
 ## Feedback
 
-We are giving inference away completely for free. In order to get access you just have to log in and create a free Readyset account. I'd love to hear from anyone running Percona operators: is this helping you with your database?
+We are giving inference away completely for free. In order to get access you just have to log in and create a [free Readyset account](https://readyset.io/docs/readyset-ai/rdst/desktop/ai-credits#sign-in-to-readyset). I'd love to hear from anyone running Percona operators: is this helping you with your database?
+
+Read the [RDST docs](https://readyset.io/docs/readyset-ai/rdst) or [share feedback on GitHub](https://github.com/readysettech/rdst/issues).
 
 Source: [github.com/readysettech/rdst](https://github.com/readysettech/rdst)
