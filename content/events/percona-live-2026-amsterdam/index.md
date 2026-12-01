@@ -11,8 +11,6 @@ tags: ["perconalive2026", "event", "opensource", "databases", 'Promo']
 events_year: ["2026"]
 events_tag: ["PostgreSQL", "In-Person", "Valkey", "MongoDB", "MySQL"]
 events_category: ["Community", "Speaking", "Sponsorship"]
-jira: SPEAK-1573
-sync: skip
 ---
 
 [Percona Live 2026 Amsterdam](https://perconalive.com/2026-amsterdam/) is where the open source database world shows up. Join the people who build, run, scale, and fix data systems every day, and hear from them as they share real lessons, real challenges, and real success. **Percona Live** is a conference for engineers, operators, architects, and database leaders who care about reliability, performance, and, most importantly, keeping open source open.
@@ -58,8 +56,6 @@ And anyone enthusiastic about learning more about open-source databases, contrib
 - **Sponsor:** Sponsoring Percona Live puts your brand at the center of the open source database ecosystem, providing direct access to technical decision-makers, senior database engineers, architects, and open source leaders actively building modern data infrastructure. Sponsorship options and tiers are available in the [prospectus PDF](https://perconalive.com/2026-amsterdam/PerconaLive-Sponsorship-Prospectus-Amsterdam-2026.pdf)
 
 Join us :) !!
-
-Peter Farkas gave [What Makes Open Source Work: Licensing and Beyond](/talks/2026/2026-09-10-what-makes-open-source-work-licensing-and-beyond/) on September 10 in Matterhorn 3.
 
 ![Percona Live 2026](/events/percona-live-2026-amsterdam/percona-live-2026-1.png)
 
