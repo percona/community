@@ -6,7 +6,7 @@ event_date_end: '2026-10-20'
 event_date_start: '2026-10-19'
 event_jira: SPEAK-1619
 event_location: Edinburgh
-event_status: Accepted
+event_status: Done
 event_url: https://kcduk.io
 id: SPEAK-1623
 images:
@@ -16,7 +16,7 @@ layout: single
 presentation_date: '2026-10-20'
 presentation_date_end: ''
 presentation_time: '11:55'
-room: ''
+room: Prestonfield
 slides: ''
 speakers:
 - kate_obiidykhata

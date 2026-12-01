@@ -33,10 +33,13 @@ events_tags:
 - in-memory
 - opensource
 - performance
-talks_tags: []
+- speaking
+talks_tags:
+- Open-Source
+- Valkey
 posts_count: 0
-events_count: 4
-talks_count: 0
+events_count: 5
+talks_count: 2
 contributor_type:
 - speaker
 contributor_year:

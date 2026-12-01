@@ -6,14 +6,14 @@ title: Networking Observability Essentials - How to Know if the Network is at Fa
 layout: single
 speakers:
 - peter_zaitsev
-talk_url: https://www.p99conf.io
+talk_url: https://p99conf.io/session/networking-observability-essentials-how-to-know-if-the-network-is-at-fault-with-ebpf/
 presentation_date: '2026-10-21'
 presentation_date_end: ''
-presentation_time: 01:00
+presentation_time: ''
 talk_year: '2026'
 event: P99 CONF 2026
 event_jira: SPEAK-1626
-event_status: Accepted
+event_status: Done
 event_date_start: '2026-10-21'
 event_date_end: '2026-10-22'
 event_url: https://www.p99conf.io
