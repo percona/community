@@ -1,0 +1,522 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="920" viewBox="0 0 960 920" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Feature threads under discussion, and how many got a committer message</title>
+<rect width="960" height="920" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#0b0b0b">Feature threads under discussion, and how many got a committer message</text>
+<text x="24" y="56" font-size="13" fill="#52514e">feature threads with at least one message, per month; darker part: a committer other than the originator wrote</text>
+<text x="24" y="74" font-size="13" fill="#52514e">right: the same for Jul to Nov of each cycle, with the share that got a committer message; panels have their own scale</text>
+<text x="936" y="906" font-size="11" fill="#898781" text-anchor="end">data: hackorum.dev thread classification</text>
+<rect x="24" y="94" width="12" height="12" rx="2" fill="#653DF4"/>
+<text x="42.00" y="104.00" font-size="12" fill="#52514e" text-anchor="start">Got a committer message</text>
+<rect x="213.04000000000002" y="94" width="12" height="12" rx="2" fill="#d1c5fc"/>
+<text x="231.04" y="104.00" font-size="12" fill="#52514e" text-anchor="start">No committer message</text>
+<rect x="24" y="132" width="12" height="12" rx="2" fill="#653DF4"/>
+<text x="42.00" y="143.00" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">All tiers</text>
+<text x="936.00" y="143.00" font-size="12" fill="#52514e" text-anchor="end">Jul to Nov of each cycle</text>
+<line x1="64.00" y1="257.50" x2="690.00" y2="257.50" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="261.50" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">125</text>
+<line x1="64.00" y1="227.00" x2="690.00" y2="227.00" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="231.00" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">250</text>
+<line x1="64.00" y1="196.50" x2="690.00" y2="196.50" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="200.50" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">375</text>
+<line x1="64.00" y1="166.00" x2="690.00" y2="166.00" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="170.00" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">500</text>
+<text x="56.00" y="292.00" font-size="11" fill="#898781" text-anchor="end">0</text>
+<line x1="247.22" y1="152.00" x2="247.22" y2="288.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="430.44" y1="152.00" x2="430.44" y2="288.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="613.66" y1="152.00" x2="613.66" y2="288.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="66.60" y="258.23" width="10.08" height="29.77" fill="#653DF4" fill-opacity="1"><title>Jul 2023: All tiers: got a committer message 122 (68%), no committer message 57 (32%)</title></rect>
+<path d="M66.60,256.73 L66.60,247.32 Q66.60,244.32 69.60,244.32 L73.67,244.32 Q76.67,244.32 76.67,247.32 L76.67,256.73 Z" fill="#653DF4" fill-opacity="0.3"><title>Jul 2023: All tiers: got a committer message 122 (68%), no committer message 57 (32%)</title></path>
+<text x="71.63" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '23</text>
+<rect x="81.86" y="271.16" width="10.08" height="16.84" fill="#653DF4" fill-opacity="1"><title>Aug 2023: All tiers: got a committer message 69 (53%), no committer message 61 (47%)</title></rect>
+<path d="M81.86,269.66 L81.86,259.28 Q81.86,256.28 84.86,256.28 L88.94,256.28 Q91.94,256.28 91.94,259.28 L91.94,269.66 Z" fill="#653DF4" fill-opacity="0.3"><title>Aug 2023: All tiers: got a committer message 69 (53%), no committer message 61 (47%)</title></path>
+<rect x="97.13" y="264.33" width="10.08" height="23.67" fill="#653DF4" fill-opacity="1"><title>Sep 2023: All tiers: got a committer message 97 (66%), no committer message 49 (34%)</title></rect>
+<path d="M97.13,262.83 L97.13,255.38 Q97.13,252.38 100.13,252.38 L104.21,252.38 Q107.21,252.38 107.21,255.38 L107.21,262.83 Z" fill="#653DF4" fill-opacity="0.3"><title>Sep 2023: All tiers: got a committer message 97 (66%), no committer message 49 (34%)</title></path>
+<rect x="112.40" y="265.31" width="10.08" height="22.69" fill="#653DF4" fill-opacity="1"><title>Oct 2023: All tiers: got a committer message 93 (60%), no committer message 61 (40%)</title></rect>
+<path d="M112.40,263.81 L112.40,253.42 Q112.40,250.42 115.40,250.42 L119.48,250.42 Q122.48,250.42 122.48,253.42 L122.48,263.81 Z" fill="#653DF4" fill-opacity="0.3"><title>Oct 2023: All tiers: got a committer message 93 (60%), no committer message 61 (40%)</title></path>
+<rect x="127.67" y="262.62" width="10.08" height="25.38" fill="#653DF4" fill-opacity="1"><title>Nov 2023: All tiers: got a committer message 104 (65%), no committer message 56 (35%)</title></rect>
+<path d="M127.67,261.12 L127.67,251.96 Q127.67,248.96 130.67,248.96 L134.75,248.96 Q137.75,248.96 137.75,251.96 L137.75,261.12 Z" fill="#653DF4" fill-opacity="0.3"><title>Nov 2023: All tiers: got a committer message 104 (65%), no committer message 56 (35%)</title></path>
+<rect x="142.94" y="266.04" width="10.08" height="21.96" fill="#653DF4" fill-opacity="1"><title>Dec 2023: All tiers: got a committer message 90 (58%), no committer message 66 (42%)</title></rect>
+<path d="M142.94,264.54 L142.94,252.94 Q142.94,249.94 145.94,249.94 L150.01,249.94 Q153.01,249.94 153.01,252.94 L153.01,264.54 Z" fill="#653DF4" fill-opacity="0.3"><title>Dec 2023: All tiers: got a committer message 90 (58%), no committer message 66 (42%)</title></path>
+<rect x="158.21" y="261.89" width="10.08" height="26.11" fill="#653DF4" fill-opacity="1"><title>Jan 2024: All tiers: got a committer message 107 (44%), no committer message 136 (56%)</title></rect>
+<path d="M158.21,260.39 L158.21,231.71 Q158.21,228.71 161.21,228.71 L165.28,228.71 Q168.28,228.71 168.28,231.71 L168.28,260.39 Z" fill="#653DF4" fill-opacity="0.3"><title>Jan 2024: All tiers: got a committer message 107 (44%), no committer message 136 (56%)</title></path>
+<text x="163.24" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '24</text>
+<rect x="173.47" y="260.67" width="10.08" height="27.33" fill="#653DF4" fill-opacity="1"><title>Feb 2024: All tiers: got a committer message 112 (60%), no committer message 74 (40%)</title></rect>
+<path d="M173.47,259.17 L173.47,245.62 Q173.47,242.62 176.47,242.62 L180.55,242.62 Q183.55,242.62 183.55,245.62 L183.55,259.17 Z" fill="#653DF4" fill-opacity="0.3"><title>Feb 2024: All tiers: got a committer message 112 (60%), no committer message 74 (40%)</title></path>
+<rect x="188.74" y="258.72" width="10.08" height="29.28" fill="#653DF4" fill-opacity="1"><title>Mar 2024: All tiers: got a committer message 120 (63%), no committer message 71 (37%)</title></rect>
+<path d="M188.74,257.22 L188.74,244.40 Q188.74,241.40 191.74,241.40 L195.82,241.40 Q198.82,241.40 198.82,244.40 L198.82,257.22 Z" fill="#653DF4" fill-opacity="0.3"><title>Mar 2024: All tiers: got a committer message 120 (63%), no committer message 71 (37%)</title></path>
+<rect x="204.01" y="267.50" width="10.08" height="20.50" fill="#653DF4" fill-opacity="1"><title>Apr 2024: All tiers: got a committer message 84 (58%), no committer message 62 (42%)</title></rect>
+<path d="M204.01,266.00 L204.01,255.38 Q204.01,252.38 207.01,252.38 L211.09,252.38 Q214.09,252.38 214.09,255.38 L214.09,266.00 Z" fill="#653DF4" fill-opacity="0.3"><title>Apr 2024: All tiers: got a committer message 84 (58%), no committer message 62 (42%)</title></path>
+<rect x="219.28" y="269.46" width="10.08" height="18.54" fill="#653DF4" fill-opacity="1"><title>May 2024: All tiers: got a committer message 76 (55%), no committer message 61 (45%)</title></rect>
+<path d="M219.28,267.96 L219.28,257.57 Q219.28,254.57 222.28,254.57 L226.36,254.57 Q229.36,254.57 229.36,257.57 L229.36,267.96 Z" fill="#653DF4" fill-opacity="0.3"><title>May 2024: All tiers: got a committer message 76 (55%), no committer message 61 (45%)</title></path>
+<rect x="234.55" y="268.72" width="10.08" height="19.28" fill="#653DF4" fill-opacity="1"><title>Jun 2024: All tiers: got a committer message 79 (56%), no committer message 62 (44%)</title></rect>
+<path d="M234.55,267.22 L234.55,256.60 Q234.55,253.60 237.55,253.60 L241.62,253.60 Q244.62,253.60 244.62,256.60 L244.62,267.22 Z" fill="#653DF4" fill-opacity="0.3"><title>Jun 2024: All tiers: got a committer message 79 (56%), no committer message 62 (44%)</title></path>
+<rect x="249.82" y="264.58" width="10.08" height="23.42" fill="#653DF4" fill-opacity="1"><title>Jul 2024: All tiers: got a committer message 96 (55%), no committer message 78 (45%)</title></rect>
+<path d="M249.82,263.08 L249.82,248.54 Q249.82,245.54 252.82,245.54 L256.89,245.54 Q259.89,245.54 259.89,248.54 L259.89,263.08 Z" fill="#653DF4" fill-opacity="0.3"><title>Jul 2024: All tiers: got a committer message 96 (55%), no committer message 78 (45%)</title></path>
+<text x="254.85" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '24</text>
+<rect x="265.08" y="268.97" width="10.08" height="19.03" fill="#653DF4" fill-opacity="1"><title>Aug 2024: All tiers: got a committer message 78 (48%), no committer message 83 (52%)</title></rect>
+<path d="M265.08,267.47 L265.08,251.72 Q265.08,248.72 268.08,248.72 L272.16,248.72 Q275.16,248.72 275.16,251.72 L275.16,267.47 Z" fill="#653DF4" fill-opacity="0.3"><title>Aug 2024: All tiers: got a committer message 78 (48%), no committer message 83 (52%)</title></path>
+<rect x="280.35" y="264.33" width="10.08" height="23.67" fill="#653DF4" fill-opacity="1"><title>Sep 2024: All tiers: got a committer message 97 (63%), no committer message 58 (37%)</title></rect>
+<path d="M280.35,262.83 L280.35,253.18 Q280.35,250.18 283.35,250.18 L287.43,250.18 Q290.43,250.18 290.43,253.18 L290.43,262.83 Z" fill="#653DF4" fill-opacity="0.3"><title>Sep 2024: All tiers: got a committer message 97 (63%), no committer message 58 (37%)</title></path>
+<rect x="295.62" y="263.60" width="10.08" height="24.40" fill="#653DF4" fill-opacity="1"><title>Oct 2024: All tiers: got a committer message 100 (58%), no committer message 73 (42%)</title></rect>
+<path d="M295.62,262.10 L295.62,248.79 Q295.62,245.79 298.62,245.79 L302.70,245.79 Q305.70,245.79 305.70,248.79 L305.70,262.10 Z" fill="#653DF4" fill-opacity="0.3"><title>Oct 2024: All tiers: got a committer message 100 (58%), no committer message 73 (42%)</title></path>
+<rect x="310.89" y="264.82" width="10.08" height="23.18" fill="#653DF4" fill-opacity="1"><title>Nov 2024: All tiers: got a committer message 95 (51%), no committer message 90 (49%)</title></rect>
+<path d="M310.89,263.32 L310.89,245.86 Q310.89,242.86 313.89,242.86 L317.97,242.86 Q320.97,242.86 320.97,245.86 L320.97,263.32 Z" fill="#653DF4" fill-opacity="0.3"><title>Nov 2024: All tiers: got a committer message 95 (51%), no committer message 90 (49%)</title></path>
+<rect x="326.16" y="261.65" width="10.08" height="26.35" fill="#653DF4" fill-opacity="1"><title>Dec 2024: All tiers: got a committer message 108 (56%), no committer message 86 (44%)</title></rect>
+<path d="M326.16,260.15 L326.16,243.66 Q326.16,240.66 329.16,240.66 L333.23,240.66 Q336.23,240.66 336.23,243.66 L336.23,260.15 Z" fill="#653DF4" fill-opacity="0.3"><title>Dec 2024: All tiers: got a committer message 108 (56%), no committer message 86 (44%)</title></path>
+<rect x="341.42" y="262.14" width="10.08" height="25.86" fill="#653DF4" fill-opacity="1"><title>Jan 2025: All tiers: got a committer message 106 (60%), no committer message 70 (40%)</title></rect>
+<path d="M341.42,260.64 L341.42,248.06 Q341.42,245.06 344.42,245.06 L348.50,245.06 Q351.50,245.06 351.50,248.06 L351.50,260.64 Z" fill="#653DF4" fill-opacity="0.3"><title>Jan 2025: All tiers: got a committer message 106 (60%), no committer message 70 (40%)</title></path>
+<text x="346.46" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '25</text>
+<rect x="356.69" y="258.48" width="10.08" height="29.52" fill="#653DF4" fill-opacity="1"><title>Feb 2025: All tiers: got a committer message 121 (58%), no committer message 86 (42%)</title></rect>
+<path d="M356.69,256.98 L356.69,240.49 Q356.69,237.49 359.69,237.49 L363.77,237.49 Q366.77,237.49 366.77,240.49 L366.77,256.98 Z" fill="#653DF4" fill-opacity="0.3"><title>Feb 2025: All tiers: got a committer message 121 (58%), no committer message 86 (42%)</title></path>
+<rect x="371.96" y="252.38" width="10.08" height="35.62" fill="#653DF4" fill-opacity="1"><title>Mar 2025: All tiers: got a committer message 146 (60%), no committer message 98 (40%)</title></rect>
+<path d="M371.96,250.88 L371.96,231.46 Q371.96,228.46 374.96,228.46 L379.04,228.46 Q382.04,228.46 382.04,231.46 L382.04,250.88 Z" fill="#653DF4" fill-opacity="0.3"><title>Mar 2025: All tiers: got a committer message 146 (60%), no committer message 98 (40%)</title></path>
+<rect x="387.23" y="259.21" width="10.08" height="28.79" fill="#653DF4" fill-opacity="1"><title>Apr 2025: All tiers: got a committer message 118 (61%), no committer message 77 (39%)</title></rect>
+<path d="M387.23,257.71 L387.23,243.42 Q387.23,240.42 390.23,240.42 L394.31,240.42 Q397.31,240.42 397.31,243.42 L397.31,257.71 Z" fill="#653DF4" fill-opacity="0.3"><title>Apr 2025: All tiers: got a committer message 118 (61%), no committer message 77 (39%)</title></path>
+<rect x="402.50" y="271.16" width="10.08" height="16.84" fill="#653DF4" fill-opacity="1"><title>May 2025: All tiers: got a committer message 69 (54%), no committer message 58 (46%)</title></rect>
+<path d="M402.50,269.66 L402.50,260.01 Q402.50,257.01 405.50,257.01 L409.58,257.01 Q412.58,257.01 412.58,260.01 L412.58,269.66 Z" fill="#653DF4" fill-opacity="0.3"><title>May 2025: All tiers: got a committer message 69 (54%), no committer message 58 (46%)</title></path>
+<rect x="417.77" y="268.24" width="10.08" height="19.76" fill="#653DF4" fill-opacity="1"><title>Jun 2025: All tiers: got a committer message 81 (48%), no committer message 89 (52%)</title></rect>
+<path d="M417.77,266.74 L417.77,249.52 Q417.77,246.52 420.77,246.52 L424.84,246.52 Q427.84,246.52 427.84,249.52 L427.84,266.74 Z" fill="#653DF4" fill-opacity="0.3"><title>Jun 2025: All tiers: got a committer message 81 (48%), no committer message 89 (52%)</title></path>
+<rect x="433.03" y="263.60" width="10.08" height="24.40" fill="#653DF4" fill-opacity="1"><title>Jul 2025: All tiers: got a committer message 100 (50%), no committer message 101 (50%)</title></rect>
+<path d="M433.03,262.10 L433.03,241.96 Q433.03,238.96 436.03,238.96 L440.11,238.96 Q443.11,238.96 443.11,241.96 L443.11,262.10 Z" fill="#653DF4" fill-opacity="0.3"><title>Jul 2025: All tiers: got a committer message 100 (50%), no committer message 101 (50%)</title></path>
+<text x="438.07" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '25</text>
+<rect x="448.30" y="269.94" width="10.08" height="18.06" fill="#653DF4" fill-opacity="1"><title>Aug 2025: All tiers: got a committer message 74 (44%), no committer message 95 (56%)</title></rect>
+<path d="M448.30,268.44 L448.30,249.76 Q448.30,246.76 451.30,246.76 L455.38,246.76 Q458.38,246.76 458.38,249.76 L458.38,268.44 Z" fill="#653DF4" fill-opacity="0.3"><title>Aug 2025: All tiers: got a committer message 74 (44%), no committer message 95 (56%)</title></path>
+<rect x="463.57" y="265.55" width="10.08" height="22.45" fill="#653DF4" fill-opacity="1"><title>Sep 2025: All tiers: got a committer message 92 (56%), no committer message 72 (44%)</title></rect>
+<path d="M463.57,264.05 L463.57,250.98 Q463.57,247.98 466.57,247.98 L470.65,247.98 Q473.65,247.98 473.65,250.98 L473.65,264.05 Z" fill="#653DF4" fill-opacity="0.3"><title>Sep 2025: All tiers: got a committer message 92 (56%), no committer message 72 (44%)</title></path>
+<rect x="478.84" y="259.45" width="10.08" height="28.55" fill="#653DF4" fill-opacity="1"><title>Oct 2025: All tiers: got a committer message 117 (60%), no committer message 79 (40%)</title></rect>
+<path d="M478.84,257.95 L478.84,243.18 Q478.84,240.18 481.84,240.18 L485.92,240.18 Q488.92,240.18 488.92,243.18 L488.92,257.95 Z" fill="#653DF4" fill-opacity="0.3"><title>Oct 2025: All tiers: got a committer message 117 (60%), no committer message 79 (40%)</title></path>
+<rect x="494.11" y="263.84" width="10.08" height="24.16" fill="#653DF4" fill-opacity="1"><title>Nov 2025: All tiers: got a committer message 99 (52%), no committer message 91 (48%)</title></rect>
+<path d="M494.11,262.34 L494.11,244.64 Q494.11,241.64 497.11,241.64 L501.18,241.64 Q504.18,241.64 504.18,244.64 L504.18,262.34 Z" fill="#653DF4" fill-opacity="0.3"><title>Nov 2025: All tiers: got a committer message 99 (52%), no committer message 91 (48%)</title></path>
+<rect x="509.38" y="263.60" width="10.08" height="24.40" fill="#653DF4" fill-opacity="1"><title>Dec 2025: All tiers: got a committer message 100 (49%), no committer message 105 (51%)</title></rect>
+<path d="M509.38,262.10 L509.38,240.98 Q509.38,237.98 512.38,237.98 L516.45,237.98 Q519.45,237.98 519.45,240.98 L519.45,262.10 Z" fill="#653DF4" fill-opacity="0.3"><title>Dec 2025: All tiers: got a committer message 100 (49%), no committer message 105 (51%)</title></path>
+<rect x="524.64" y="262.62" width="10.08" height="25.38" fill="#653DF4" fill-opacity="1"><title>Jan 2026: All tiers: got a committer message 104 (45%), no committer message 129 (55%)</title></rect>
+<path d="M524.64,261.12 L524.64,234.15 Q524.64,231.15 527.64,231.15 L531.72,231.15 Q534.72,231.15 534.72,234.15 L534.72,261.12 Z" fill="#653DF4" fill-opacity="0.3"><title>Jan 2026: All tiers: got a committer message 104 (45%), no committer message 129 (55%)</title></path>
+<text x="529.68" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '26</text>
+<rect x="539.91" y="261.65" width="10.08" height="26.35" fill="#653DF4" fill-opacity="1"><title>Feb 2026: All tiers: got a committer message 108 (48%), no committer message 115 (52%)</title></rect>
+<path d="M539.91,260.15 L539.91,236.59 Q539.91,233.59 542.91,233.59 L546.99,233.59 Q549.99,233.59 549.99,236.59 L549.99,260.15 Z" fill="#653DF4" fill-opacity="0.3"><title>Feb 2026: All tiers: got a committer message 108 (48%), no committer message 115 (52%)</title></path>
+<rect x="555.18" y="254.57" width="10.08" height="33.43" fill="#653DF4" fill-opacity="1"><title>Mar 2026: All tiers: got a committer message 137 (54%), no committer message 119 (46%)</title></rect>
+<path d="M555.18,253.07 L555.18,228.54 Q555.18,225.54 558.18,225.54 L562.26,225.54 Q565.26,225.54 565.26,228.54 L565.26,253.07 Z" fill="#653DF4" fill-opacity="0.3"><title>Mar 2026: All tiers: got a committer message 137 (54%), no committer message 119 (46%)</title></path>
+<rect x="570.45" y="267.99" width="10.08" height="20.01" fill="#653DF4" fill-opacity="1"><title>Apr 2026: All tiers: got a committer message 82 (45%), no committer message 101 (55%)</title></rect>
+<path d="M570.45,266.49 L570.45,246.35 Q570.45,243.35 573.45,243.35 L577.53,243.35 Q580.53,243.35 580.53,246.35 L580.53,266.49 Z" fill="#653DF4" fill-opacity="0.3"><title>Apr 2026: All tiers: got a committer message 82 (45%), no committer message 101 (55%)</title></path>
+<rect x="585.72" y="276.29" width="10.08" height="11.71" fill="#653DF4" fill-opacity="1"><title>May 2026: All tiers: got a committer message 48 (30%), no committer message 110 (70%)</title></rect>
+<path d="M585.72,274.79 L585.72,252.45 Q585.72,249.45 588.72,249.45 L592.79,249.45 Q595.79,249.45 595.79,252.45 L595.79,274.79 Z" fill="#653DF4" fill-opacity="0.3"><title>May 2026: All tiers: got a committer message 48 (30%), no committer message 110 (70%)</title></path>
+<rect x="600.99" y="270.92" width="10.08" height="17.08" fill="#653DF4" fill-opacity="1"><title>Jun 2026: All tiers: got a committer message 70 (36%), no committer message 126 (64%)</title></rect>
+<path d="M600.99,269.42 L600.99,243.18 Q600.99,240.18 603.99,240.18 L608.06,240.18 Q611.06,240.18 611.06,243.18 L611.06,269.42 Z" fill="#653DF4" fill-opacity="0.3"><title>Jun 2026: All tiers: got a committer message 70 (36%), no committer message 126 (64%)</title></path>
+<rect x="616.25" y="272.63" width="10.08" height="15.37" fill="#653DF4" fill-opacity="1"><title>Jul 2026: All tiers: got a committer message 63 (30%), no committer message 147 (70%)</title></rect>
+<path d="M616.25,271.13 L616.25,239.76 Q616.25,236.76 619.25,236.76 L623.33,236.76 Q626.33,236.76 626.33,239.76 L626.33,271.13 Z" fill="#653DF4" fill-opacity="0.3"><title>Jul 2026: All tiers: got a committer message 63 (30%), no committer message 147 (70%)</title></path>
+<text x="621.29" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '26</text>
+<rect x="631.52" y="274.58" width="10.08" height="13.42" fill="#653DF4" fill-opacity="1"><title>Aug 2026: All tiers: got a committer message 55 (27%), no committer message 146 (73%)</title></rect>
+<path d="M631.52,273.08 L631.52,241.96 Q631.52,238.96 634.52,238.96 L638.60,238.96 Q641.60,238.96 641.60,241.96 L641.60,273.08 Z" fill="#653DF4" fill-opacity="0.3"><title>Aug 2026: All tiers: got a committer message 55 (27%), no committer message 146 (73%)</title></path>
+<rect x="646.79" y="275.31" width="10.08" height="12.69" fill="#653DF4" fill-opacity="1"><title>Sep 2026: All tiers: got a committer message 52 (23%), no committer message 176 (77%)</title></rect>
+<path d="M646.79,273.81 L646.79,235.37 Q646.79,232.37 649.79,232.37 L653.87,232.37 Q656.87,232.37 656.87,235.37 L656.87,273.81 Z" fill="#653DF4" fill-opacity="0.3"><title>Sep 2026: All tiers: got a committer message 52 (23%), no committer message 176 (77%)</title></path>
+<rect x="662.06" y="272.38" width="10.08" height="15.62" fill="#653DF4" fill-opacity="1"><title>Oct 2026: All tiers: got a committer message 64 (28%), no committer message 165 (72%)</title></rect>
+<path d="M662.06,270.88 L662.06,235.12 Q662.06,232.12 665.06,232.12 L669.14,232.12 Q672.14,232.12 672.14,235.12 L672.14,270.88 Z" fill="#653DF4" fill-opacity="0.3"><title>Oct 2026: All tiers: got a committer message 64 (28%), no committer message 165 (72%)</title></path>
+<rect x="677.33" y="271.90" width="10.08" height="16.10" fill="#653DF4" fill-opacity="1"><title>Nov 2026: All tiers: got a committer message 66 (30%), no committer message 156 (70%)</title></rect>
+<path d="M677.33,270.40 L677.33,236.83 Q677.33,233.83 680.33,233.83 L684.40,233.83 Q687.40,233.83 687.40,236.83 L687.40,270.40 Z" fill="#653DF4" fill-opacity="0.3"><title>Nov 2026: All tiers: got a committer message 66 (30%), no committer message 156 (70%)</title></path>
+<line x1="64.00" y1="288.00" x2="690.00" y2="288.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+<line x1="710.00" y1="152.00" x2="710.00" y2="288.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="742.75" y="248.59" width="26.00" height="39.41" fill="#653DF4"><title>PG17, Jul to Nov, all tiers: 420 threads, 323 got a committer message (77%)</title></rect>
+<path d="M742.75,247.09 L742.75,239.76 Q742.75,236.76 745.75,236.76 L765.75,236.76 Q768.75,236.76 768.75,239.76 L768.75,247.09 Z" fill="#653DF4" fill-opacity="0.3"><title>PG17, Jul to Nov, all tiers: 420 threads, 323 got a committer message (77%)</title></path>
+<text x="755.75" y="216.76" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">420</text>
+<text x="755.75" y="230.76" font-size="11" fill="#52514e" text-anchor="middle">77%</text>
+<text x="755.75" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">PG17</text>
+<rect x="794.25" y="250.67" width="26.00" height="37.33" fill="#653DF4"><title>PG18, Jul to Nov, all tiers: 452 threads, 306 got a committer message (68%)</title></rect>
+<path d="M794.25,249.17 L794.25,235.86 Q794.25,232.86 797.25,232.86 L817.25,232.86 Q820.25,232.86 820.25,235.86 L820.25,249.17 Z" fill="#653DF4" fill-opacity="0.3"><title>PG18, Jul to Nov, all tiers: 452 threads, 306 got a committer message (68%)</title></path>
+<text x="807.25" y="212.86" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">452</text>
+<text x="807.25" y="226.86" font-size="11" fill="#52514e" text-anchor="middle">68%</text>
+<text x="807.25" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">PG18</text>
+<rect x="845.75" y="248.35" width="26.00" height="39.65" fill="#653DF4"><title>PG19, Jul to Nov, all tiers: 516 threads, 325 got a committer message (63%)</title></rect>
+<path d="M845.75,246.85 L845.75,228.05 Q845.75,225.05 848.75,225.05 L868.75,225.05 Q871.75,225.05 871.75,228.05 L871.75,246.85 Z" fill="#653DF4" fill-opacity="0.3"><title>PG19, Jul to Nov, all tiers: 516 threads, 325 got a committer message (63%)</title></path>
+<text x="858.75" y="205.05" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">516</text>
+<text x="858.75" y="219.05" font-size="11" fill="#52514e" text-anchor="middle">63%</text>
+<text x="858.75" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">PG19</text>
+<rect x="897.25" y="260.92" width="26.00" height="27.08" fill="#653DF4"><title>PG20, Jul to Nov, all tiers: 591 threads, 222 got a committer message (38%)</title></rect>
+<path d="M897.25,259.42 L897.25,218.90 Q897.25,215.90 900.25,215.90 L920.25,215.90 Q923.25,215.90 923.25,218.90 L923.25,259.42 Z" fill="#653DF4" fill-opacity="0.3"><title>PG20, Jul to Nov, all tiers: 591 threads, 222 got a committer message (38%)</title></path>
+<text x="910.25" y="195.90" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">591</text>
+<text x="910.25" y="209.90" font-size="11" fill="#52514e" text-anchor="middle">38%</text>
+<text x="910.25" y="306.00" font-size="11" fill="#52514e" text-anchor="middle">PG20</text>
+<line x1="730.00" y1="288.00" x2="936.00" y2="288.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="24" y="322" width="12" height="12" rx="2" fill="#2e1782"/>
+<text x="42.00" y="333.00" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">Major</text>
+<text x="936.00" y="333.00" font-size="12" fill="#52514e" text-anchor="end">Jul to Nov of each cycle</text>
+<line x1="64.00" y1="453.60" x2="690.00" y2="453.60" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="457.60" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">10</text>
+<line x1="64.00" y1="429.20" x2="690.00" y2="429.20" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="433.20" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">20</text>
+<line x1="64.00" y1="404.80" x2="690.00" y2="404.80" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="408.80" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">30</text>
+<line x1="64.00" y1="380.40" x2="690.00" y2="380.40" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="384.40" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">40</text>
+<line x1="64.00" y1="356.00" x2="690.00" y2="356.00" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="360.00" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">50</text>
+<text x="56.00" y="482.00" font-size="11" fill="#898781" text-anchor="end">0</text>
+<line x1="247.22" y1="342.00" x2="247.22" y2="478.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="430.44" y1="342.00" x2="430.44" y2="478.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="613.66" y1="342.00" x2="613.66" y2="478.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="66.60" y="429.20" width="10.08" height="48.80" fill="#2e1782" fill-opacity="1"><title>Jul 2023: Major: got a committer message 20 (61%), no committer message 13 (39%)</title></rect>
+<path d="M66.60,427.70 L66.60,400.48 Q66.60,397.48 69.60,397.48 L73.67,397.48 Q76.67,397.48 76.67,400.48 L76.67,427.70 Z" fill="#2e1782" fill-opacity="0.3"><title>Jul 2023: Major: got a committer message 20 (61%), no committer message 13 (39%)</title></path>
+<text x="71.63" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '23</text>
+<rect x="81.86" y="446.28" width="10.08" height="31.72" fill="#2e1782" fill-opacity="1"><title>Aug 2023: Major: got a committer message 13 (46%), no committer message 15 (54%)</title></rect>
+<path d="M81.86,444.78 L81.86,412.68 Q81.86,409.68 84.86,409.68 L88.94,409.68 Q91.94,409.68 91.94,412.68 L91.94,444.78 Z" fill="#2e1782" fill-opacity="0.3"><title>Aug 2023: Major: got a committer message 13 (46%), no committer message 15 (54%)</title></path>
+<rect x="97.13" y="438.96" width="10.08" height="39.04" fill="#2e1782" fill-opacity="1"><title>Sep 2023: Major: got a committer message 16 (53%), no committer message 14 (47%)</title></rect>
+<path d="M97.13,437.46 L97.13,407.80 Q97.13,404.80 100.13,404.80 L104.21,404.80 Q107.21,404.80 107.21,407.80 L107.21,437.46 Z" fill="#2e1782" fill-opacity="0.3"><title>Sep 2023: Major: got a committer message 16 (53%), no committer message 14 (47%)</title></path>
+<rect x="112.40" y="441.40" width="10.08" height="36.60" fill="#2e1782" fill-opacity="1"><title>Oct 2023: Major: got a committer message 15 (52%), no committer message 14 (48%)</title></rect>
+<path d="M112.40,439.90 L112.40,410.24 Q112.40,407.24 115.40,407.24 L119.48,407.24 Q122.48,407.24 122.48,410.24 L122.48,439.90 Z" fill="#2e1782" fill-opacity="0.3"><title>Oct 2023: Major: got a committer message 15 (52%), no committer message 14 (48%)</title></path>
+<rect x="127.67" y="436.52" width="10.08" height="41.48" fill="#2e1782" fill-opacity="1"><title>Nov 2023: Major: got a committer message 17 (59%), no committer message 12 (41%)</title></rect>
+<path d="M127.67,435.02 L127.67,410.24 Q127.67,407.24 130.67,407.24 L134.75,407.24 Q137.75,407.24 137.75,410.24 L137.75,435.02 Z" fill="#2e1782" fill-opacity="0.3"><title>Nov 2023: Major: got a committer message 17 (59%), no committer message 12 (41%)</title></path>
+<rect x="142.94" y="426.76" width="10.08" height="51.24" fill="#2e1782" fill-opacity="1"><title>Dec 2023: Major: got a committer message 21 (58%), no committer message 15 (42%)</title></rect>
+<path d="M142.94,425.26 L142.94,393.16 Q142.94,390.16 145.94,390.16 L150.01,390.16 Q153.01,390.16 153.01,393.16 L153.01,425.26 Z" fill="#2e1782" fill-opacity="0.3"><title>Dec 2023: Major: got a committer message 21 (58%), no committer message 15 (42%)</title></path>
+<rect x="158.21" y="429.20" width="10.08" height="48.80" fill="#2e1782" fill-opacity="1"><title>Jan 2024: Major: got a committer message 20 (42%), no committer message 28 (58%)</title></rect>
+<path d="M158.21,427.70 L158.21,363.88 Q158.21,360.88 161.21,360.88 L165.28,360.88 Q168.28,360.88 168.28,363.88 L168.28,427.70 Z" fill="#2e1782" fill-opacity="0.3"><title>Jan 2024: Major: got a committer message 20 (42%), no committer message 28 (58%)</title></path>
+<text x="163.24" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '24</text>
+<rect x="173.47" y="426.76" width="10.08" height="51.24" fill="#2e1782" fill-opacity="1"><title>Feb 2024: Major: got a committer message 21 (60%), no committer message 14 (40%)</title></rect>
+<path d="M173.47,425.26 L173.47,395.60 Q173.47,392.60 176.47,392.60 L180.55,392.60 Q183.55,392.60 183.55,395.60 L183.55,425.26 Z" fill="#2e1782" fill-opacity="0.3"><title>Feb 2024: Major: got a committer message 21 (60%), no committer message 14 (40%)</title></path>
+<rect x="188.74" y="426.76" width="10.08" height="51.24" fill="#2e1782" fill-opacity="1"><title>Mar 2024: Major: got a committer message 21 (52%), no committer message 19 (48%)</title></rect>
+<path d="M188.74,425.26 L188.74,383.40 Q188.74,380.40 191.74,380.40 L195.82,380.40 Q198.82,380.40 198.82,383.40 L198.82,425.26 Z" fill="#2e1782" fill-opacity="0.3"><title>Mar 2024: Major: got a committer message 21 (52%), no committer message 19 (48%)</title></path>
+<rect x="204.01" y="424.32" width="10.08" height="53.68" fill="#2e1782" fill-opacity="1"><title>Apr 2024: Major: got a committer message 22 (59%), no committer message 15 (41%)</title></rect>
+<path d="M204.01,422.82 L204.01,390.72 Q204.01,387.72 207.01,387.72 L211.09,387.72 Q214.09,387.72 214.09,390.72 L214.09,422.82 Z" fill="#2e1782" fill-opacity="0.3"><title>Apr 2024: Major: got a committer message 22 (59%), no committer message 15 (41%)</title></path>
+<rect x="219.28" y="436.52" width="10.08" height="41.48" fill="#2e1782" fill-opacity="1"><title>May 2024: Major: got a committer message 17 (53%), no committer message 15 (47%)</title></rect>
+<path d="M219.28,435.02 L219.28,402.92 Q219.28,399.92 222.28,399.92 L226.36,399.92 Q229.36,399.92 229.36,402.92 L229.36,435.02 Z" fill="#2e1782" fill-opacity="0.3"><title>May 2024: Major: got a committer message 17 (53%), no committer message 15 (47%)</title></path>
+<rect x="234.55" y="431.64" width="10.08" height="46.36" fill="#2e1782" fill-opacity="1"><title>Jun 2024: Major: got a committer message 19 (53%), no committer message 17 (47%)</title></rect>
+<path d="M234.55,430.14 L234.55,393.16 Q234.55,390.16 237.55,390.16 L241.62,390.16 Q244.62,390.16 244.62,393.16 L244.62,430.14 Z" fill="#2e1782" fill-opacity="0.3"><title>Jun 2024: Major: got a committer message 19 (53%), no committer message 17 (47%)</title></path>
+<rect x="249.82" y="443.84" width="10.08" height="34.16" fill="#2e1782" fill-opacity="1"><title>Jul 2024: Major: got a committer message 14 (48%), no committer message 15 (52%)</title></rect>
+<path d="M249.82,442.34 L249.82,410.24 Q249.82,407.24 252.82,407.24 L256.89,407.24 Q259.89,407.24 259.89,410.24 L259.89,442.34 Z" fill="#2e1782" fill-opacity="0.3"><title>Jul 2024: Major: got a committer message 14 (48%), no committer message 15 (52%)</title></path>
+<text x="254.85" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '24</text>
+<rect x="265.08" y="441.40" width="10.08" height="36.60" fill="#2e1782" fill-opacity="1"><title>Aug 2024: Major: got a committer message 15 (42%), no committer message 21 (58%)</title></rect>
+<path d="M265.08,439.90 L265.08,393.16 Q265.08,390.16 268.08,390.16 L272.16,390.16 Q275.16,390.16 275.16,393.16 L275.16,439.90 Z" fill="#2e1782" fill-opacity="0.3"><title>Aug 2024: Major: got a committer message 15 (42%), no committer message 21 (58%)</title></path>
+<rect x="280.35" y="436.52" width="10.08" height="41.48" fill="#2e1782" fill-opacity="1"><title>Sep 2024: Major: got a committer message 17 (53%), no committer message 15 (47%)</title></rect>
+<path d="M280.35,435.02 L280.35,402.92 Q280.35,399.92 283.35,399.92 L287.43,399.92 Q290.43,399.92 290.43,402.92 L290.43,435.02 Z" fill="#2e1782" fill-opacity="0.3"><title>Sep 2024: Major: got a committer message 17 (53%), no committer message 15 (47%)</title></path>
+<rect x="295.62" y="438.96" width="10.08" height="39.04" fill="#2e1782" fill-opacity="1"><title>Oct 2024: Major: got a committer message 16 (47%), no committer message 18 (53%)</title></rect>
+<path d="M295.62,437.46 L295.62,398.04 Q295.62,395.04 298.62,395.04 L302.70,395.04 Q305.70,395.04 305.70,398.04 L305.70,437.46 Z" fill="#2e1782" fill-opacity="0.3"><title>Oct 2024: Major: got a committer message 16 (47%), no committer message 18 (53%)</title></path>
+<rect x="310.89" y="434.08" width="10.08" height="43.92" fill="#2e1782" fill-opacity="1"><title>Nov 2024: Major: got a committer message 18 (50%), no committer message 18 (50%)</title></rect>
+<path d="M310.89,432.58 L310.89,393.16 Q310.89,390.16 313.89,390.16 L317.97,390.16 Q320.97,390.16 320.97,393.16 L320.97,432.58 Z" fill="#2e1782" fill-opacity="0.3"><title>Nov 2024: Major: got a committer message 18 (50%), no committer message 18 (50%)</title></path>
+<rect x="326.16" y="421.88" width="10.08" height="56.12" fill="#2e1782" fill-opacity="1"><title>Dec 2024: Major: got a committer message 23 (55%), no committer message 19 (45%)</title></rect>
+<path d="M326.16,420.38 L326.16,378.52 Q326.16,375.52 329.16,375.52 L333.23,375.52 Q336.23,375.52 336.23,378.52 L336.23,420.38 Z" fill="#2e1782" fill-opacity="0.3"><title>Dec 2024: Major: got a committer message 23 (55%), no committer message 19 (45%)</title></path>
+<rect x="341.42" y="421.88" width="10.08" height="56.12" fill="#2e1782" fill-opacity="1"><title>Jan 2025: Major: got a committer message 23 (66%), no committer message 12 (34%)</title></rect>
+<path d="M341.42,420.38 L341.42,395.60 Q341.42,392.60 344.42,392.60 L348.50,392.60 Q351.50,392.60 351.50,395.60 L351.50,420.38 Z" fill="#2e1782" fill-opacity="0.3"><title>Jan 2025: Major: got a committer message 23 (66%), no committer message 12 (34%)</title></path>
+<text x="346.46" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '25</text>
+<rect x="356.69" y="438.96" width="10.08" height="39.04" fill="#2e1782" fill-opacity="1"><title>Feb 2025: Major: got a committer message 16 (52%), no committer message 15 (48%)</title></rect>
+<path d="M356.69,437.46 L356.69,405.36 Q356.69,402.36 359.69,402.36 L363.77,402.36 Q366.77,402.36 366.77,405.36 L366.77,437.46 Z" fill="#2e1782" fill-opacity="0.3"><title>Feb 2025: Major: got a committer message 16 (52%), no committer message 15 (48%)</title></path>
+<rect x="371.96" y="424.32" width="10.08" height="53.68" fill="#2e1782" fill-opacity="1"><title>Mar 2025: Major: got a committer message 22 (55%), no committer message 18 (45%)</title></rect>
+<path d="M371.96,422.82 L371.96,383.40 Q371.96,380.40 374.96,380.40 L379.04,380.40 Q382.04,380.40 382.04,383.40 L382.04,422.82 Z" fill="#2e1782" fill-opacity="0.3"><title>Mar 2025: Major: got a committer message 22 (55%), no committer message 18 (45%)</title></path>
+<rect x="387.23" y="419.44" width="10.08" height="58.56" fill="#2e1782" fill-opacity="1"><title>Apr 2025: Major: got a committer message 24 (65%), no committer message 13 (35%)</title></rect>
+<path d="M387.23,417.94 L387.23,390.72 Q387.23,387.72 390.23,387.72 L394.31,387.72 Q397.31,387.72 397.31,390.72 L397.31,417.94 Z" fill="#2e1782" fill-opacity="0.3"><title>Apr 2025: Major: got a committer message 24 (65%), no committer message 13 (35%)</title></path>
+<rect x="402.50" y="441.40" width="10.08" height="36.60" fill="#2e1782" fill-opacity="1"><title>May 2025: Major: got a committer message 15 (62%), no committer message 9 (38%)</title></rect>
+<path d="M402.50,439.90 L402.50,422.44 Q402.50,419.44 405.50,419.44 L409.58,419.44 Q412.58,419.44 412.58,422.44 L412.58,439.90 Z" fill="#2e1782" fill-opacity="0.3"><title>May 2025: Major: got a committer message 15 (62%), no committer message 9 (38%)</title></path>
+<rect x="417.77" y="451.16" width="10.08" height="26.84" fill="#2e1782" fill-opacity="1"><title>Jun 2025: Major: got a committer message 11 (34%), no committer message 21 (66%)</title></rect>
+<path d="M417.77,449.66 L417.77,402.92 Q417.77,399.92 420.77,399.92 L424.84,399.92 Q427.84,399.92 427.84,402.92 L427.84,449.66 Z" fill="#2e1782" fill-opacity="0.3"><title>Jun 2025: Major: got a committer message 11 (34%), no committer message 21 (66%)</title></path>
+<rect x="433.03" y="431.64" width="10.08" height="46.36" fill="#2e1782" fill-opacity="1"><title>Jul 2025: Major: got a committer message 19 (59%), no committer message 13 (41%)</title></rect>
+<path d="M433.03,430.14 L433.03,402.92 Q433.03,399.92 436.03,399.92 L440.11,399.92 Q443.11,399.92 443.11,402.92 L443.11,430.14 Z" fill="#2e1782" fill-opacity="0.3"><title>Jul 2025: Major: got a committer message 19 (59%), no committer message 13 (41%)</title></path>
+<text x="438.07" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '25</text>
+<rect x="448.30" y="446.28" width="10.08" height="31.72" fill="#2e1782" fill-opacity="1"><title>Aug 2025: Major: got a committer message 13 (43%), no committer message 17 (57%)</title></rect>
+<path d="M448.30,444.78 L448.30,407.80 Q448.30,404.80 451.30,404.80 L455.38,404.80 Q458.38,404.80 458.38,407.80 L458.38,444.78 Z" fill="#2e1782" fill-opacity="0.3"><title>Aug 2025: Major: got a committer message 13 (43%), no committer message 17 (57%)</title></path>
+<rect x="463.57" y="419.44" width="10.08" height="58.56" fill="#2e1782" fill-opacity="1"><title>Sep 2025: Major: got a committer message 24 (67%), no committer message 12 (33%)</title></rect>
+<path d="M463.57,417.94 L463.57,393.16 Q463.57,390.16 466.57,390.16 L470.65,390.16 Q473.65,390.16 473.65,393.16 L473.65,417.94 Z" fill="#2e1782" fill-opacity="0.3"><title>Sep 2025: Major: got a committer message 24 (67%), no committer message 12 (33%)</title></path>
+<rect x="478.84" y="434.08" width="10.08" height="43.92" fill="#2e1782" fill-opacity="1"><title>Oct 2025: Major: got a committer message 18 (51%), no committer message 17 (49%)</title></rect>
+<path d="M478.84,432.58 L478.84,395.60 Q478.84,392.60 481.84,392.60 L485.92,392.60 Q488.92,392.60 488.92,395.60 L488.92,432.58 Z" fill="#2e1782" fill-opacity="0.3"><title>Oct 2025: Major: got a committer message 18 (51%), no committer message 17 (49%)</title></path>
+<rect x="494.11" y="431.64" width="10.08" height="46.36" fill="#2e1782" fill-opacity="1"><title>Nov 2025: Major: got a committer message 19 (54%), no committer message 16 (46%)</title></rect>
+<path d="M494.11,430.14 L494.11,395.60 Q494.11,392.60 497.11,392.60 L501.18,392.60 Q504.18,392.60 504.18,395.60 L504.18,430.14 Z" fill="#2e1782" fill-opacity="0.3"><title>Nov 2025: Major: got a committer message 19 (54%), no committer message 16 (46%)</title></path>
+<rect x="509.38" y="421.88" width="10.08" height="56.12" fill="#2e1782" fill-opacity="1"><title>Dec 2025: Major: got a committer message 23 (59%), no committer message 16 (41%)</title></rect>
+<path d="M509.38,420.38 L509.38,385.84 Q509.38,382.84 512.38,382.84 L516.45,382.84 Q519.45,382.84 519.45,385.84 L519.45,420.38 Z" fill="#2e1782" fill-opacity="0.3"><title>Dec 2025: Major: got a committer message 23 (59%), no committer message 16 (41%)</title></path>
+<rect x="524.64" y="431.64" width="10.08" height="46.36" fill="#2e1782" fill-opacity="1"><title>Jan 2026: Major: got a committer message 19 (43%), no committer message 25 (57%)</title></rect>
+<path d="M524.64,430.14 L524.64,373.64 Q524.64,370.64 527.64,370.64 L531.72,370.64 Q534.72,370.64 534.72,373.64 L534.72,430.14 Z" fill="#2e1782" fill-opacity="0.3"><title>Jan 2026: Major: got a committer message 19 (43%), no committer message 25 (57%)</title></path>
+<text x="529.68" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '26</text>
+<rect x="539.91" y="431.64" width="10.08" height="46.36" fill="#2e1782" fill-opacity="1"><title>Feb 2026: Major: got a committer message 19 (44%), no committer message 24 (56%)</title></rect>
+<path d="M539.91,430.14 L539.91,376.08 Q539.91,373.08 542.91,373.08 L546.99,373.08 Q549.99,373.08 549.99,376.08 L549.99,430.14 Z" fill="#2e1782" fill-opacity="0.3"><title>Feb 2026: Major: got a committer message 19 (44%), no committer message 24 (56%)</title></path>
+<rect x="555.18" y="431.64" width="10.08" height="46.36" fill="#2e1782" fill-opacity="1"><title>Mar 2026: Major: got a committer message 19 (51%), no committer message 18 (49%)</title></rect>
+<path d="M555.18,430.14 L555.18,390.72 Q555.18,387.72 558.18,387.72 L562.26,387.72 Q565.26,387.72 565.26,390.72 L565.26,430.14 Z" fill="#2e1782" fill-opacity="0.3"><title>Mar 2026: Major: got a committer message 19 (51%), no committer message 18 (49%)</title></path>
+<rect x="570.45" y="443.84" width="10.08" height="34.16" fill="#2e1782" fill-opacity="1"><title>Apr 2026: Major: got a committer message 14 (45%), no committer message 17 (55%)</title></rect>
+<path d="M570.45,442.34 L570.45,405.36 Q570.45,402.36 573.45,402.36 L577.53,402.36 Q580.53,402.36 580.53,405.36 L580.53,442.34 Z" fill="#2e1782" fill-opacity="0.3"><title>Apr 2026: Major: got a committer message 14 (45%), no committer message 17 (55%)</title></path>
+<rect x="585.72" y="451.16" width="10.08" height="26.84" fill="#2e1782" fill-opacity="1"><title>May 2026: Major: got a committer message 11 (34%), no committer message 21 (66%)</title></rect>
+<path d="M585.72,449.66 L585.72,402.92 Q585.72,399.92 588.72,399.92 L592.79,399.92 Q595.79,399.92 595.79,402.92 L595.79,449.66 Z" fill="#2e1782" fill-opacity="0.3"><title>May 2026: Major: got a committer message 11 (34%), no committer message 21 (66%)</title></path>
+<rect x="600.99" y="438.96" width="10.08" height="39.04" fill="#2e1782" fill-opacity="1"><title>Jun 2026: Major: got a committer message 16 (46%), no committer message 19 (54%)</title></rect>
+<path d="M600.99,437.46 L600.99,395.60 Q600.99,392.60 603.99,392.60 L608.06,392.60 Q611.06,392.60 611.06,395.60 L611.06,437.46 Z" fill="#2e1782" fill-opacity="0.3"><title>Jun 2026: Major: got a committer message 16 (46%), no committer message 19 (54%)</title></path>
+<rect x="616.25" y="448.72" width="10.08" height="29.28" fill="#2e1782" fill-opacity="1"><title>Jul 2026: Major: got a committer message 12 (38%), no committer message 20 (62%)</title></rect>
+<path d="M616.25,447.22 L616.25,402.92 Q616.25,399.92 619.25,399.92 L623.33,399.92 Q626.33,399.92 626.33,402.92 L626.33,447.22 Z" fill="#2e1782" fill-opacity="0.3"><title>Jul 2026: Major: got a committer message 12 (38%), no committer message 20 (62%)</title></path>
+<text x="621.29" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '26</text>
+<rect x="631.52" y="458.48" width="10.08" height="19.52" fill="#2e1782" fill-opacity="1"><title>Aug 2026: Major: got a committer message 8 (23%), no committer message 27 (77%)</title></rect>
+<path d="M631.52,456.98 L631.52,395.60 Q631.52,392.60 634.52,392.60 L638.60,392.60 Q641.60,392.60 641.60,395.60 L641.60,456.98 Z" fill="#2e1782" fill-opacity="0.3"><title>Aug 2026: Major: got a committer message 8 (23%), no committer message 27 (77%)</title></path>
+<rect x="646.79" y="463.36" width="10.08" height="14.64" fill="#2e1782" fill-opacity="1"><title>Sep 2026: Major: got a committer message 6 (20%), no committer message 24 (80%)</title></rect>
+<path d="M646.79,461.86 L646.79,407.80 Q646.79,404.80 649.79,404.80 L653.87,404.80 Q656.87,404.80 656.87,407.80 L656.87,461.86 Z" fill="#2e1782" fill-opacity="0.3"><title>Sep 2026: Major: got a committer message 6 (20%), no committer message 24 (80%)</title></path>
+<rect x="662.06" y="458.48" width="10.08" height="19.52" fill="#2e1782" fill-opacity="1"><title>Oct 2026: Major: got a committer message 8 (17%), no committer message 39 (83%)</title></rect>
+<path d="M662.06,456.98 L662.06,366.32 Q662.06,363.32 665.06,363.32 L669.14,363.32 Q672.14,363.32 672.14,366.32 L672.14,456.98 Z" fill="#2e1782" fill-opacity="0.3"><title>Oct 2026: Major: got a committer message 8 (17%), no committer message 39 (83%)</title></path>
+<rect x="677.33" y="448.72" width="10.08" height="29.28" fill="#2e1782" fill-opacity="1"><title>Nov 2026: Major: got a committer message 12 (33%), no committer message 24 (67%)</title></rect>
+<path d="M677.33,447.22 L677.33,393.16 Q677.33,390.16 680.33,390.16 L684.40,390.16 Q687.40,390.16 687.40,393.16 L687.40,447.22 Z" fill="#2e1782" fill-opacity="0.3"><title>Nov 2026: Major: got a committer message 12 (33%), no committer message 24 (67%)</title></path>
+<line x1="64.00" y1="478.00" x2="690.00" y2="478.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+<line x1="710.00" y1="342.00" x2="710.00" y2="478.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="742.75" y="452.99" width="26.00" height="25.01" fill="#2e1782"><title>PG17, Jul to Nov, major: 55 threads, 41 got a committer message (75%)</title></rect>
+<path d="M742.75,451.49 L742.75,447.45 Q742.75,444.45 745.75,444.45 L765.75,444.45 Q768.75,444.45 768.75,447.45 L768.75,451.49 Z" fill="#2e1782" fill-opacity="0.3"><title>PG17, Jul to Nov, major: 55 threads, 41 got a committer message (75%)</title></path>
+<text x="755.75" y="424.45" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">55</text>
+<text x="755.75" y="438.45" font-size="11" fill="#52514e" text-anchor="middle">75%</text>
+<text x="755.75" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">PG17</text>
+<rect x="794.25" y="455.43" width="26.00" height="22.57" fill="#2e1782"><title>PG18, Jul to Nov, major: 56 threads, 37 got a committer message (66%)</title></rect>
+<path d="M794.25,453.93 L794.25,446.84 Q794.25,443.84 797.25,443.84 L817.25,443.84 Q820.25,443.84 820.25,446.84 L820.25,453.93 Z" fill="#2e1782" fill-opacity="0.3"><title>PG18, Jul to Nov, major: 56 threads, 37 got a committer message (66%)</title></path>
+<text x="807.25" y="423.84" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">56</text>
+<text x="807.25" y="437.84" font-size="11" fill="#52514e" text-anchor="middle">66%</text>
+<text x="807.25" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">PG18</text>
+<rect x="845.75" y="453.60" width="26.00" height="24.40" fill="#2e1782"><title>PG19, Jul to Nov, major: 54 threads, 40 got a committer message (74%)</title></rect>
+<path d="M845.75,452.10 L845.75,448.06 Q845.75,445.06 848.75,445.06 L868.75,445.06 Q871.75,445.06 871.75,448.06 L871.75,452.10 Z" fill="#2e1782" fill-opacity="0.3"><title>PG19, Jul to Nov, major: 54 threads, 40 got a committer message (74%)</title></path>
+<text x="858.75" y="425.06" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">54</text>
+<text x="858.75" y="439.06" font-size="11" fill="#52514e" text-anchor="middle">74%</text>
+<text x="858.75" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">PG19</text>
+<rect x="897.25" y="460.31" width="26.00" height="17.69" fill="#2e1782"><title>PG20, Jul to Nov, major: 77 threads, 29 got a committer message (38%)</title></rect>
+<path d="M897.25,458.81 L897.25,434.03 Q897.25,431.03 900.25,431.03 L920.25,431.03 Q923.25,431.03 923.25,434.03 L923.25,458.81 Z" fill="#2e1782" fill-opacity="0.3"><title>PG20, Jul to Nov, major: 77 threads, 29 got a committer message (38%)</title></path>
+<text x="910.25" y="411.03" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">77</text>
+<text x="910.25" y="425.03" font-size="11" fill="#52514e" text-anchor="middle">38%</text>
+<text x="910.25" y="496.00" font-size="11" fill="#52514e" text-anchor="middle">PG20</text>
+<line x1="730.00" y1="478.00" x2="936.00" y2="478.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="24" y="512" width="12" height="12" rx="2" fill="#7d5cf6"/>
+<text x="42.00" y="523.00" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">Moderate</text>
+<text x="936.00" y="523.00" font-size="12" fill="#52514e" text-anchor="end">Jul to Nov of each cycle</text>
+<line x1="64.00" y1="637.50" x2="690.00" y2="637.50" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="641.50" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">50</text>
+<line x1="64.00" y1="607.00" x2="690.00" y2="607.00" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="611.00" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">100</text>
+<line x1="64.00" y1="576.50" x2="690.00" y2="576.50" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="580.50" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">150</text>
+<line x1="64.00" y1="546.00" x2="690.00" y2="546.00" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="550.00" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">200</text>
+<text x="56.00" y="672.00" font-size="11" fill="#898781" text-anchor="end">0</text>
+<line x1="247.22" y1="532.00" x2="247.22" y2="668.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="430.44" y1="532.00" x2="430.44" y2="668.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="613.66" y1="532.00" x2="613.66" y2="668.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="66.60" y="627.74" width="10.08" height="40.26" fill="#7d5cf6" fill-opacity="1"><title>Jul 2023: Moderate: got a committer message 66 (67%), no committer message 32 (33%)</title></rect>
+<path d="M66.60,626.24 L66.60,611.22 Q66.60,608.22 69.60,608.22 L73.67,608.22 Q76.67,608.22 76.67,611.22 L76.67,626.24 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jul 2023: Moderate: got a committer message 66 (67%), no committer message 32 (33%)</title></path>
+<text x="71.63" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '23</text>
+<rect x="81.86" y="647.26" width="10.08" height="20.74" fill="#7d5cf6" fill-opacity="1"><title>Aug 2023: Moderate: got a committer message 34 (52%), no committer message 32 (48%)</title></rect>
+<path d="M81.86,645.76 L81.86,630.74 Q81.86,627.74 84.86,627.74 L88.94,627.74 Q91.94,627.74 91.94,630.74 L91.94,645.76 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Aug 2023: Moderate: got a committer message 34 (52%), no committer message 32 (48%)</title></path>
+<rect x="97.13" y="639.33" width="10.08" height="28.67" fill="#7d5cf6" fill-opacity="1"><title>Sep 2023: Moderate: got a committer message 47 (60%), no committer message 31 (40%)</title></rect>
+<path d="M97.13,637.83 L97.13,623.42 Q97.13,620.42 100.13,620.42 L104.21,620.42 Q107.21,620.42 107.21,623.42 L107.21,637.83 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Sep 2023: Moderate: got a committer message 47 (60%), no committer message 31 (40%)</title></path>
+<rect x="112.40" y="633.84" width="10.08" height="34.16" fill="#7d5cf6" fill-opacity="1"><title>Oct 2023: Moderate: got a committer message 56 (62%), no committer message 35 (38%)</title></rect>
+<path d="M112.40,632.34 L112.40,615.49 Q112.40,612.49 115.40,612.49 L119.48,612.49 Q122.48,612.49 122.48,615.49 L122.48,632.34 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Oct 2023: Moderate: got a committer message 56 (62%), no committer message 35 (38%)</title></path>
+<rect x="127.67" y="633.84" width="10.08" height="34.16" fill="#7d5cf6" fill-opacity="1"><title>Nov 2023: Moderate: got a committer message 56 (65%), no committer message 30 (35%)</title></rect>
+<path d="M127.67,632.34 L127.67,618.54 Q127.67,615.54 130.67,615.54 L134.75,615.54 Q137.75,615.54 137.75,618.54 L137.75,632.34 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Nov 2023: Moderate: got a committer message 56 (65%), no committer message 30 (35%)</title></path>
+<rect x="142.94" y="635.67" width="10.08" height="32.33" fill="#7d5cf6" fill-opacity="1"><title>Dec 2023: Moderate: got a committer message 53 (58%), no committer message 39 (42%)</title></rect>
+<path d="M142.94,634.17 L142.94,614.88 Q142.94,611.88 145.94,611.88 L150.01,611.88 Q153.01,611.88 153.01,614.88 L153.01,634.17 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Dec 2023: Moderate: got a committer message 53 (58%), no committer message 39 (42%)</title></path>
+<rect x="158.21" y="629.57" width="10.08" height="38.43" fill="#7d5cf6" fill-opacity="1"><title>Jan 2024: Moderate: got a committer message 63 (43%), no committer message 83 (57%)</title></rect>
+<path d="M158.21,628.07 L158.21,581.94 Q158.21,578.94 161.21,578.94 L165.28,578.94 Q168.28,578.94 168.28,581.94 L168.28,628.07 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jan 2024: Moderate: got a committer message 63 (43%), no committer message 83 (57%)</title></path>
+<text x="163.24" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '24</text>
+<rect x="173.47" y="627.74" width="10.08" height="40.26" fill="#7d5cf6" fill-opacity="1"><title>Feb 2024: Moderate: got a committer message 66 (57%), no committer message 49 (43%)</title></rect>
+<path d="M173.47,626.24 L173.47,600.85 Q173.47,597.85 176.47,597.85 L180.55,597.85 Q183.55,597.85 183.55,600.85 L183.55,626.24 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Feb 2024: Moderate: got a committer message 66 (57%), no committer message 49 (43%)</title></path>
+<rect x="188.74" y="627.74" width="10.08" height="40.26" fill="#7d5cf6" fill-opacity="1"><title>Mar 2024: Moderate: got a committer message 66 (62%), no committer message 40 (38%)</title></rect>
+<path d="M188.74,626.24 L188.74,606.34 Q188.74,603.34 191.74,603.34 L195.82,603.34 Q198.82,603.34 198.82,606.34 L198.82,626.24 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Mar 2024: Moderate: got a committer message 66 (62%), no committer message 40 (38%)</title></path>
+<rect x="204.01" y="639.33" width="10.08" height="28.67" fill="#7d5cf6" fill-opacity="1"><title>Apr 2024: Moderate: got a committer message 47 (58%), no committer message 34 (42%)</title></rect>
+<path d="M204.01,637.83 L204.01,621.59 Q204.01,618.59 207.01,618.59 L211.09,618.59 Q214.09,618.59 214.09,621.59 L214.09,637.83 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Apr 2024: Moderate: got a committer message 47 (58%), no committer message 34 (42%)</title></path>
+<rect x="219.28" y="645.43" width="10.08" height="22.57" fill="#7d5cf6" fill-opacity="1"><title>May 2024: Moderate: got a committer message 37 (52%), no committer message 34 (48%)</title></rect>
+<path d="M219.28,643.93 L219.28,627.69 Q219.28,624.69 222.28,624.69 L226.36,624.69 Q229.36,624.69 229.36,627.69 L229.36,643.93 Z" fill="#7d5cf6" fill-opacity="0.35"><title>May 2024: Moderate: got a committer message 37 (52%), no committer message 34 (48%)</title></path>
+<rect x="234.55" y="641.16" width="10.08" height="26.84" fill="#7d5cf6" fill-opacity="1"><title>Jun 2024: Moderate: got a committer message 44 (57%), no committer message 33 (43%)</title></rect>
+<path d="M234.55,639.66 L234.55,624.03 Q234.55,621.03 237.55,621.03 L241.62,621.03 Q244.62,621.03 244.62,624.03 L244.62,639.66 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jun 2024: Moderate: got a committer message 44 (57%), no committer message 33 (43%)</title></path>
+<rect x="249.82" y="631.40" width="10.08" height="36.60" fill="#7d5cf6" fill-opacity="1"><title>Jul 2024: Moderate: got a committer message 60 (57%), no committer message 46 (43%)</title></rect>
+<path d="M249.82,629.90 L249.82,606.34 Q249.82,603.34 252.82,603.34 L256.89,603.34 Q259.89,603.34 259.89,606.34 L259.89,629.90 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jul 2024: Moderate: got a committer message 60 (57%), no committer message 46 (43%)</title></path>
+<text x="254.85" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '24</text>
+<rect x="265.08" y="639.33" width="10.08" height="28.67" fill="#7d5cf6" fill-opacity="1"><title>Aug 2024: Moderate: got a committer message 47 (50%), no committer message 47 (50%)</title></rect>
+<path d="M265.08,637.83 L265.08,613.66 Q265.08,610.66 268.08,610.66 L272.16,610.66 Q275.16,610.66 275.16,613.66 L275.16,637.83 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Aug 2024: Moderate: got a committer message 47 (50%), no committer message 47 (50%)</title></path>
+<rect x="280.35" y="632.01" width="10.08" height="35.99" fill="#7d5cf6" fill-opacity="1"><title>Sep 2024: Moderate: got a committer message 59 (66%), no committer message 30 (34%)</title></rect>
+<path d="M280.35,630.51 L280.35,616.71 Q280.35,613.71 283.35,613.71 L287.43,613.71 Q290.43,613.71 290.43,616.71 L290.43,630.51 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Sep 2024: Moderate: got a committer message 59 (66%), no committer message 30 (34%)</title></path>
+<rect x="295.62" y="633.23" width="10.08" height="34.77" fill="#7d5cf6" fill-opacity="1"><title>Oct 2024: Moderate: got a committer message 57 (58%), no committer message 41 (42%)</title></rect>
+<path d="M295.62,631.73 L295.62,611.22 Q295.62,608.22 298.62,608.22 L302.70,608.22 Q305.70,608.22 305.70,611.22 L305.70,631.73 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Oct 2024: Moderate: got a committer message 57 (58%), no committer message 41 (42%)</title></path>
+<rect x="310.89" y="633.84" width="10.08" height="34.16" fill="#7d5cf6" fill-opacity="1"><title>Nov 2024: Moderate: got a committer message 56 (52%), no committer message 52 (48%)</title></rect>
+<path d="M310.89,632.34 L310.89,605.12 Q310.89,602.12 313.89,602.12 L317.97,602.12 Q320.97,602.12 320.97,605.12 L320.97,632.34 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Nov 2024: Moderate: got a committer message 56 (52%), no committer message 52 (48%)</title></path>
+<rect x="326.16" y="628.96" width="10.08" height="39.04" fill="#7d5cf6" fill-opacity="1"><title>Dec 2024: Moderate: got a committer message 64 (54%), no committer message 55 (46%)</title></rect>
+<path d="M326.16,627.46 L326.16,598.41 Q326.16,595.41 329.16,595.41 L333.23,595.41 Q336.23,595.41 336.23,598.41 L336.23,627.46 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Dec 2024: Moderate: got a committer message 64 (54%), no committer message 55 (46%)</title></path>
+<rect x="341.42" y="627.13" width="10.08" height="40.87" fill="#7d5cf6" fill-opacity="1"><title>Jan 2025: Moderate: got a committer message 67 (61%), no committer message 42 (39%)</title></rect>
+<path d="M341.42,625.63 L341.42,604.51 Q341.42,601.51 344.42,601.51 L348.50,601.51 Q351.50,601.51 351.50,604.51 L351.50,625.63 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jan 2025: Moderate: got a committer message 67 (61%), no committer message 42 (39%)</title></path>
+<text x="346.46" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '25</text>
+<rect x="356.69" y="617.37" width="10.08" height="50.63" fill="#7d5cf6" fill-opacity="1"><title>Feb 2025: Moderate: got a committer message 83 (63%), no committer message 48 (37%)</title></rect>
+<path d="M356.69,615.87 L356.69,591.09 Q356.69,588.09 359.69,588.09 L363.77,588.09 Q366.77,588.09 366.77,591.09 L366.77,615.87 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Feb 2025: Moderate: got a committer message 83 (63%), no committer message 48 (37%)</title></path>
+<rect x="371.96" y="611.27" width="10.08" height="56.73" fill="#7d5cf6" fill-opacity="1"><title>Mar 2025: Moderate: got a committer message 93 (62%), no committer message 58 (38%)</title></rect>
+<path d="M371.96,609.77 L371.96,578.89 Q371.96,575.89 374.96,575.89 L379.04,575.89 Q382.04,575.89 382.04,578.89 L382.04,609.77 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Mar 2025: Moderate: got a committer message 93 (62%), no committer message 58 (38%)</title></path>
+<rect x="387.23" y="627.74" width="10.08" height="40.26" fill="#7d5cf6" fill-opacity="1"><title>Apr 2025: Moderate: got a committer message 66 (57%), no committer message 50 (43%)</title></rect>
+<path d="M387.23,626.24 L387.23,600.24 Q387.23,597.24 390.23,597.24 L394.31,597.24 Q397.31,597.24 397.31,600.24 L397.31,626.24 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Apr 2025: Moderate: got a committer message 66 (57%), no committer message 50 (43%)</title></path>
+<rect x="402.50" y="642.38" width="10.08" height="25.62" fill="#7d5cf6" fill-opacity="1"><title>May 2025: Moderate: got a committer message 42 (55%), no committer message 35 (45%)</title></rect>
+<path d="M402.50,640.88 L402.50,624.03 Q402.50,621.03 405.50,621.03 L409.58,621.03 Q412.58,621.03 412.58,624.03 L412.58,640.88 Z" fill="#7d5cf6" fill-opacity="0.35"><title>May 2025: Moderate: got a committer message 42 (55%), no committer message 35 (45%)</title></path>
+<rect x="417.77" y="638.11" width="10.08" height="29.89" fill="#7d5cf6" fill-opacity="1"><title>Jun 2025: Moderate: got a committer message 49 (51%), no committer message 48 (49%)</title></rect>
+<path d="M417.77,636.61 L417.77,611.83 Q417.77,608.83 420.77,608.83 L424.84,608.83 Q427.84,608.83 427.84,611.83 L427.84,636.61 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jun 2025: Moderate: got a committer message 49 (51%), no committer message 48 (49%)</title></path>
+<rect x="433.03" y="633.84" width="10.08" height="34.16" fill="#7d5cf6" fill-opacity="1"><title>Jul 2025: Moderate: got a committer message 56 (47%), no committer message 62 (53%)</title></rect>
+<path d="M433.03,632.34 L433.03,599.02 Q433.03,596.02 436.03,596.02 L440.11,596.02 Q443.11,596.02 443.11,599.02 L443.11,632.34 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jul 2025: Moderate: got a committer message 56 (47%), no committer message 62 (53%)</title></path>
+<text x="438.07" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '25</text>
+<rect x="448.30" y="641.77" width="10.08" height="26.23" fill="#7d5cf6" fill-opacity="1"><title>Aug 2025: Moderate: got a committer message 43 (42%), no committer message 60 (58%)</title></rect>
+<path d="M448.30,640.27 L448.30,608.17 Q448.30,605.17 451.30,605.17 L455.38,605.17 Q458.38,605.17 458.38,608.17 L458.38,640.27 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Aug 2025: Moderate: got a committer message 43 (42%), no committer message 60 (58%)</title></path>
+<rect x="463.57" y="639.33" width="10.08" height="28.67" fill="#7d5cf6" fill-opacity="1"><title>Sep 2025: Moderate: got a committer message 47 (49%), no committer message 48 (51%)</title></rect>
+<path d="M463.57,637.83 L463.57,613.05 Q463.57,610.05 466.57,610.05 L470.65,610.05 Q473.65,610.05 473.65,613.05 L473.65,637.83 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Sep 2025: Moderate: got a committer message 47 (49%), no committer message 48 (51%)</title></path>
+<rect x="478.84" y="632.62" width="10.08" height="35.38" fill="#7d5cf6" fill-opacity="1"><title>Oct 2025: Moderate: got a committer message 58 (52%), no committer message 54 (48%)</title></rect>
+<path d="M478.84,631.12 L478.84,602.68 Q478.84,599.68 481.84,599.68 L485.92,599.68 Q488.92,599.68 488.92,602.68 L488.92,631.12 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Oct 2025: Moderate: got a committer message 58 (52%), no committer message 54 (48%)</title></path>
+<rect x="494.11" y="632.62" width="10.08" height="35.38" fill="#7d5cf6" fill-opacity="1"><title>Nov 2025: Moderate: got a committer message 58 (50%), no committer message 57 (50%)</title></rect>
+<path d="M494.11,631.12 L494.11,600.85 Q494.11,597.85 497.11,597.85 L501.18,597.85 Q504.18,597.85 504.18,600.85 L504.18,631.12 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Nov 2025: Moderate: got a committer message 58 (50%), no committer message 57 (50%)</title></path>
+<rect x="509.38" y="639.94" width="10.08" height="28.06" fill="#7d5cf6" fill-opacity="1"><title>Dec 2025: Moderate: got a committer message 46 (41%), no committer message 65 (59%)</title></rect>
+<path d="M509.38,638.44 L509.38,603.29 Q509.38,600.29 512.38,600.29 L516.45,600.29 Q519.45,600.29 519.45,603.29 L519.45,638.44 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Dec 2025: Moderate: got a committer message 46 (41%), no committer message 65 (59%)</title></path>
+<rect x="524.64" y="631.40" width="10.08" height="36.60" fill="#7d5cf6" fill-opacity="1"><title>Jan 2026: Moderate: got a committer message 60 (43%), no committer message 80 (57%)</title></rect>
+<path d="M524.64,629.90 L524.64,585.60 Q524.64,582.60 527.64,582.60 L531.72,582.60 Q534.72,582.60 534.72,585.60 L534.72,629.90 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jan 2026: Moderate: got a committer message 60 (43%), no committer message 80 (57%)</title></path>
+<text x="529.68" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '26</text>
+<rect x="539.91" y="632.62" width="10.08" height="35.38" fill="#7d5cf6" fill-opacity="1"><title>Feb 2026: Moderate: got a committer message 58 (47%), no committer message 66 (53%)</title></rect>
+<path d="M539.91,631.12 L539.91,595.36 Q539.91,592.36 542.91,592.36 L546.99,592.36 Q549.99,592.36 549.99,595.36 L549.99,631.12 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Feb 2026: Moderate: got a committer message 58 (47%), no committer message 66 (53%)</title></path>
+<rect x="555.18" y="616.76" width="10.08" height="51.24" fill="#7d5cf6" fill-opacity="1"><title>Mar 2026: Moderate: got a committer message 84 (52%), no committer message 77 (48%)</title></rect>
+<path d="M555.18,615.26 L555.18,572.79 Q555.18,569.79 558.18,569.79 L562.26,569.79 Q565.26,569.79 565.26,572.79 L565.26,615.26 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Mar 2026: Moderate: got a committer message 84 (52%), no committer message 77 (48%)</title></path>
+<rect x="570.45" y="638.72" width="10.08" height="29.28" fill="#7d5cf6" fill-opacity="1"><title>Apr 2026: Moderate: got a committer message 48 (45%), no committer message 58 (55%)</title></rect>
+<path d="M570.45,637.22 L570.45,606.34 Q570.45,603.34 573.45,603.34 L577.53,603.34 Q580.53,603.34 580.53,606.34 L580.53,637.22 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Apr 2026: Moderate: got a committer message 48 (45%), no committer message 58 (55%)</title></path>
+<rect x="585.72" y="655.80" width="10.08" height="12.20" fill="#7d5cf6" fill-opacity="1"><title>May 2026: Moderate: got a committer message 20 (22%), no committer message 69 (78%)</title></rect>
+<path d="M585.72,654.30 L585.72,616.71 Q585.72,613.71 588.72,613.71 L592.79,613.71 Q595.79,613.71 595.79,616.71 L595.79,654.30 Z" fill="#7d5cf6" fill-opacity="0.35"><title>May 2026: Moderate: got a committer message 20 (22%), no committer message 69 (78%)</title></path>
+<rect x="600.99" y="647.26" width="10.08" height="20.74" fill="#7d5cf6" fill-opacity="1"><title>Jun 2026: Moderate: got a committer message 34 (30%), no committer message 80 (70%)</title></rect>
+<path d="M600.99,645.76 L600.99,601.46 Q600.99,598.46 603.99,598.46 L608.06,598.46 Q611.06,598.46 611.06,601.46 L611.06,645.76 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jun 2026: Moderate: got a committer message 34 (30%), no committer message 80 (70%)</title></path>
+<rect x="616.25" y="644.82" width="10.08" height="23.18" fill="#7d5cf6" fill-opacity="1"><title>Jul 2026: Moderate: got a committer message 38 (28%), no committer message 100 (72%)</title></rect>
+<path d="M616.25,643.32 L616.25,586.82 Q616.25,583.82 619.25,583.82 L623.33,583.82 Q626.33,583.82 626.33,586.82 L626.33,643.32 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Jul 2026: Moderate: got a committer message 38 (28%), no committer message 100 (72%)</title></path>
+<text x="621.29" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '26</text>
+<rect x="631.52" y="647.26" width="10.08" height="20.74" fill="#7d5cf6" fill-opacity="1"><title>Aug 2026: Moderate: got a committer message 34 (27%), no committer message 94 (73%)</title></rect>
+<path d="M631.52,645.76 L631.52,592.92 Q631.52,589.92 634.52,589.92 L638.60,589.92 Q641.60,589.92 641.60,592.92 L641.60,645.76 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Aug 2026: Moderate: got a committer message 34 (27%), no committer message 94 (73%)</title></path>
+<rect x="646.79" y="647.87" width="10.08" height="20.13" fill="#7d5cf6" fill-opacity="1"><title>Sep 2026: Moderate: got a committer message 33 (21%), no committer message 124 (79%)</title></rect>
+<path d="M646.79,646.37 L646.79,575.23 Q646.79,572.23 649.79,572.23 L653.87,572.23 Q656.87,572.23 656.87,575.23 L656.87,646.37 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Sep 2026: Moderate: got a committer message 33 (21%), no committer message 124 (79%)</title></path>
+<rect x="662.06" y="644.21" width="10.08" height="23.79" fill="#7d5cf6" fill-opacity="1"><title>Oct 2026: Moderate: got a committer message 39 (28%), no committer message 100 (72%)</title></rect>
+<path d="M662.06,642.71 L662.06,586.21 Q662.06,583.21 665.06,583.21 L669.14,583.21 Q672.14,583.21 672.14,586.21 L672.14,642.71 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Oct 2026: Moderate: got a committer message 39 (28%), no committer message 100 (72%)</title></path>
+<rect x="677.33" y="646.65" width="10.08" height="21.35" fill="#7d5cf6" fill-opacity="1"><title>Nov 2026: Moderate: got a committer message 35 (25%), no committer message 104 (75%)</title></rect>
+<path d="M677.33,645.15 L677.33,586.21 Q677.33,583.21 680.33,583.21 L684.40,583.21 Q687.40,583.21 687.40,586.21 L687.40,645.15 Z" fill="#7d5cf6" fill-opacity="0.35"><title>Nov 2026: Moderate: got a committer message 35 (25%), no committer message 104 (75%)</title></path>
+<line x1="64.00" y1="668.00" x2="690.00" y2="668.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+<line x1="710.00" y1="532.00" x2="710.00" y2="668.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="742.75" y="647.50" width="26.00" height="20.50" fill="#7d5cf6"><title>PG17, Jul to Nov, moderate: 223 threads, 168 got a committer message (75%)</title></rect>
+<path d="M742.75,646.00 L742.75,643.79 Q742.75,640.79 745.75,640.79 L765.75,640.79 Q768.75,640.79 768.75,643.79 L768.75,646.00 Z" fill="#7d5cf6" fill-opacity="0.35"><title>PG17, Jul to Nov, moderate: 223 threads, 168 got a committer message (75%)</title></path>
+<text x="755.75" y="620.79" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">223</text>
+<text x="755.75" y="634.79" font-size="11" fill="#52514e" text-anchor="middle">75%</text>
+<text x="755.75" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">PG17</text>
+<rect x="794.25" y="646.04" width="26.00" height="21.96" fill="#7d5cf6"><title>PG18, Jul to Nov, moderate: 270 threads, 180 got a committer message (67%)</title></rect>
+<path d="M794.25,644.54 L794.25,638.06 Q794.25,635.06 797.25,635.06 L817.25,635.06 Q820.25,635.06 820.25,638.06 L820.25,644.54 Z" fill="#7d5cf6" fill-opacity="0.35"><title>PG18, Jul to Nov, moderate: 270 threads, 180 got a committer message (67%)</title></path>
+<text x="807.25" y="615.06" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">270</text>
+<text x="807.25" y="629.06" font-size="11" fill="#52514e" text-anchor="middle">67%</text>
+<text x="807.25" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">PG18</text>
+<rect x="845.75" y="646.53" width="26.00" height="21.47" fill="#7d5cf6"><title>PG19, Jul to Nov, moderate: 313 threads, 176 got a committer message (56%)</title></rect>
+<path d="M845.75,645.03 L845.75,632.81 Q845.75,629.81 848.75,629.81 L868.75,629.81 Q871.75,629.81 871.75,632.81 L871.75,645.03 Z" fill="#7d5cf6" fill-opacity="0.35"><title>PG19, Jul to Nov, moderate: 313 threads, 176 got a committer message (56%)</title></path>
+<text x="858.75" y="609.81" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">313</text>
+<text x="858.75" y="623.81" font-size="11" fill="#52514e" text-anchor="middle">56%</text>
+<text x="858.75" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">PG19</text>
+<rect x="897.25" y="652.14" width="26.00" height="15.86" fill="#7d5cf6"><title>PG20, Jul to Nov, moderate: 378 threads, 130 got a committer message (34%)</title></rect>
+<path d="M897.25,650.64 L897.25,624.88 Q897.25,621.88 900.25,621.88 L920.25,621.88 Q923.25,621.88 923.25,624.88 L923.25,650.64 Z" fill="#7d5cf6" fill-opacity="0.35"><title>PG20, Jul to Nov, moderate: 378 threads, 130 got a committer message (34%)</title></path>
+<text x="910.25" y="601.88" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">378</text>
+<text x="910.25" y="615.88" font-size="11" fill="#52514e" text-anchor="middle">34%</text>
+<text x="910.25" y="686.00" font-size="11" fill="#52514e" text-anchor="middle">PG20</text>
+<line x1="730.00" y1="668.00" x2="936.00" y2="668.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="24" y="702" width="12" height="12" rx="2" fill="#a893f9"/>
+<text x="42.00" y="713.00" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">Minor</text>
+<text x="936.00" y="713.00" font-size="12" fill="#52514e" text-anchor="end">Jul to Nov of each cycle</text>
+<line x1="64.00" y1="827.50" x2="690.00" y2="827.50" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="831.50" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">25</text>
+<line x1="64.00" y1="797.00" x2="690.00" y2="797.00" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="801.00" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">50</text>
+<line x1="64.00" y1="766.50" x2="690.00" y2="766.50" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="770.50" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">75</text>
+<line x1="64.00" y1="736.00" x2="690.00" y2="736.00" stroke="#e1e0d9" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="56.00" y="740.00" font-size="11" fill="#898781" text-anchor="end" font-variant-numeric="tabular-nums">100</text>
+<text x="56.00" y="862.00" font-size="11" fill="#898781" text-anchor="end">0</text>
+<line x1="247.22" y1="722.00" x2="247.22" y2="858.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="430.44" y1="722.00" x2="430.44" y2="858.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<line x1="613.66" y1="722.00" x2="613.66" y2="858.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="66.60" y="814.08" width="10.08" height="43.92" fill="#a893f9" fill-opacity="1"><title>Jul 2023: Minor: got a committer message 36 (75%), no committer message 12 (25%)</title></rect>
+<path d="M66.60,812.58 L66.60,802.44 Q66.60,799.44 69.60,799.44 L73.67,799.44 Q76.67,799.44 76.67,802.44 L76.67,812.58 Z" fill="#a893f9" fill-opacity="0.55"><title>Jul 2023: Minor: got a committer message 36 (75%), no committer message 12 (25%)</title></path>
+<text x="71.63" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '23</text>
+<rect x="81.86" y="831.16" width="10.08" height="26.84" fill="#a893f9" fill-opacity="1"><title>Aug 2023: Minor: got a committer message 22 (61%), no committer message 14 (39%)</title></rect>
+<path d="M81.86,829.66 L81.86,817.08 Q81.86,814.08 84.86,814.08 L88.94,814.08 Q91.94,814.08 91.94,817.08 L91.94,829.66 Z" fill="#a893f9" fill-opacity="0.55"><title>Aug 2023: Minor: got a committer message 22 (61%), no committer message 14 (39%)</title></path>
+<rect x="97.13" y="816.52" width="10.08" height="41.48" fill="#a893f9" fill-opacity="1"><title>Sep 2023: Minor: got a committer message 34 (89%), no committer message 4 (11%)</title></rect>
+<path d="M97.13,815.02 L97.13,814.64 Q97.13,811.64 100.13,811.64 L104.21,811.64 Q107.21,811.64 107.21,814.64 L107.21,815.02 Z" fill="#a893f9" fill-opacity="0.55"><title>Sep 2023: Minor: got a committer message 34 (89%), no committer message 4 (11%)</title></path>
+<rect x="112.40" y="831.16" width="10.08" height="26.84" fill="#a893f9" fill-opacity="1"><title>Oct 2023: Minor: got a committer message 22 (65%), no committer message 12 (35%)</title></rect>
+<path d="M112.40,829.66 L112.40,819.52 Q112.40,816.52 115.40,816.52 L119.48,816.52 Q122.48,816.52 122.48,819.52 L122.48,829.66 Z" fill="#a893f9" fill-opacity="0.55"><title>Oct 2023: Minor: got a committer message 22 (65%), no committer message 12 (35%)</title></path>
+<rect x="127.67" y="820.18" width="10.08" height="37.82" fill="#a893f9" fill-opacity="1"><title>Nov 2023: Minor: got a committer message 31 (69%), no committer message 14 (31%)</title></rect>
+<path d="M127.67,818.68 L127.67,806.10 Q127.67,803.10 130.67,803.10 L134.75,803.10 Q137.75,803.10 137.75,806.10 L137.75,818.68 Z" fill="#a893f9" fill-opacity="0.55"><title>Nov 2023: Minor: got a committer message 31 (69%), no committer message 14 (31%)</title></path>
+<rect x="142.94" y="838.48" width="10.08" height="19.52" fill="#a893f9" fill-opacity="1"><title>Dec 2023: Minor: got a committer message 16 (57%), no committer message 12 (43%)</title></rect>
+<path d="M142.94,836.98 L142.94,826.84 Q142.94,823.84 145.94,823.84 L150.01,823.84 Q153.01,823.84 153.01,826.84 L153.01,836.98 Z" fill="#a893f9" fill-opacity="0.55"><title>Dec 2023: Minor: got a committer message 16 (57%), no committer message 12 (43%)</title></path>
+<rect x="158.21" y="828.72" width="10.08" height="29.28" fill="#a893f9" fill-opacity="1"><title>Jan 2024: Minor: got a committer message 24 (49%), no committer message 25 (51%)</title></rect>
+<path d="M158.21,827.22 L158.21,801.22 Q158.21,798.22 161.21,798.22 L165.28,798.22 Q168.28,798.22 168.28,801.22 L168.28,827.22 Z" fill="#a893f9" fill-opacity="0.55"><title>Jan 2024: Minor: got a committer message 24 (49%), no committer message 25 (51%)</title></path>
+<text x="163.24" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '24</text>
+<rect x="173.47" y="827.50" width="10.08" height="30.50" fill="#a893f9" fill-opacity="1"><title>Feb 2024: Minor: got a committer message 25 (69%), no committer message 11 (31%)</title></rect>
+<path d="M173.47,826.00 L173.47,817.08 Q173.47,814.08 176.47,814.08 L180.55,814.08 Q183.55,814.08 183.55,817.08 L183.55,826.00 Z" fill="#a893f9" fill-opacity="0.55"><title>Feb 2024: Minor: got a committer message 25 (69%), no committer message 11 (31%)</title></path>
+<rect x="188.74" y="817.74" width="10.08" height="40.26" fill="#a893f9" fill-opacity="1"><title>Mar 2024: Minor: got a committer message 33 (73%), no committer message 12 (27%)</title></rect>
+<path d="M188.74,816.24 L188.74,806.10 Q188.74,803.10 191.74,803.10 L195.82,803.10 Q198.82,803.10 198.82,806.10 L198.82,816.24 Z" fill="#a893f9" fill-opacity="0.55"><title>Mar 2024: Minor: got a committer message 33 (73%), no committer message 12 (27%)</title></path>
+<rect x="204.01" y="839.70" width="10.08" height="18.30" fill="#a893f9" fill-opacity="1"><title>Apr 2024: Minor: got a committer message 15 (54%), no committer message 13 (46%)</title></rect>
+<path d="M204.01,838.20 L204.01,826.84 Q204.01,823.84 207.01,823.84 L211.09,823.84 Q214.09,823.84 214.09,826.84 L214.09,838.20 Z" fill="#a893f9" fill-opacity="0.55"><title>Apr 2024: Minor: got a committer message 15 (54%), no committer message 13 (46%)</title></path>
+<rect x="219.28" y="831.16" width="10.08" height="26.84" fill="#a893f9" fill-opacity="1"><title>May 2024: Minor: got a committer message 22 (65%), no committer message 12 (35%)</title></rect>
+<path d="M219.28,829.66 L219.28,819.52 Q219.28,816.52 222.28,816.52 L226.36,816.52 Q229.36,816.52 229.36,819.52 L229.36,829.66 Z" fill="#a893f9" fill-opacity="0.55"><title>May 2024: Minor: got a committer message 22 (65%), no committer message 12 (35%)</title></path>
+<rect x="234.55" y="838.48" width="10.08" height="19.52" fill="#a893f9" fill-opacity="1"><title>Jun 2024: Minor: got a committer message 16 (57%), no committer message 12 (43%)</title></rect>
+<path d="M234.55,836.98 L234.55,826.84 Q234.55,823.84 237.55,823.84 L241.62,823.84 Q244.62,823.84 244.62,826.84 L244.62,836.98 Z" fill="#a893f9" fill-opacity="0.55"><title>Jun 2024: Minor: got a committer message 16 (57%), no committer message 12 (43%)</title></path>
+<rect x="249.82" y="831.16" width="10.08" height="26.84" fill="#a893f9" fill-opacity="1"><title>Jul 2024: Minor: got a committer message 22 (56%), no committer message 17 (44%)</title></rect>
+<path d="M249.82,829.66 L249.82,813.42 Q249.82,810.42 252.82,810.42 L256.89,810.42 Q259.89,810.42 259.89,813.42 L259.89,829.66 Z" fill="#a893f9" fill-opacity="0.55"><title>Jul 2024: Minor: got a committer message 22 (56%), no committer message 17 (44%)</title></path>
+<text x="254.85" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '24</text>
+<rect x="265.08" y="838.48" width="10.08" height="19.52" fill="#a893f9" fill-opacity="1"><title>Aug 2024: Minor: got a committer message 16 (52%), no committer message 15 (48%)</title></rect>
+<path d="M265.08,836.98 L265.08,823.18 Q265.08,820.18 268.08,820.18 L272.16,820.18 Q275.16,820.18 275.16,823.18 L275.16,836.98 Z" fill="#a893f9" fill-opacity="0.55"><title>Aug 2024: Minor: got a committer message 16 (52%), no committer message 15 (48%)</title></path>
+<rect x="280.35" y="832.38" width="10.08" height="25.62" fill="#a893f9" fill-opacity="1"><title>Sep 2024: Minor: got a committer message 21 (62%), no committer message 13 (38%)</title></rect>
+<path d="M280.35,830.88 L280.35,819.52 Q280.35,816.52 283.35,816.52 L287.43,816.52 Q290.43,816.52 290.43,819.52 L290.43,830.88 Z" fill="#a893f9" fill-opacity="0.55"><title>Sep 2024: Minor: got a committer message 21 (62%), no committer message 13 (38%)</title></path>
+<rect x="295.62" y="825.06" width="10.08" height="32.94" fill="#a893f9" fill-opacity="1"><title>Oct 2024: Minor: got a committer message 27 (66%), no committer message 14 (34%)</title></rect>
+<path d="M295.62,823.56 L295.62,810.98 Q295.62,807.98 298.62,807.98 L302.70,807.98 Q305.70,807.98 305.70,810.98 L305.70,823.56 Z" fill="#a893f9" fill-opacity="0.55"><title>Oct 2024: Minor: got a committer message 27 (66%), no committer message 14 (34%)</title></path>
+<rect x="310.89" y="832.38" width="10.08" height="25.62" fill="#a893f9" fill-opacity="1"><title>Nov 2024: Minor: got a committer message 21 (51%), no committer message 20 (49%)</title></rect>
+<path d="M310.89,830.88 L310.89,810.98 Q310.89,807.98 313.89,807.98 L317.97,807.98 Q320.97,807.98 320.97,810.98 L320.97,830.88 Z" fill="#a893f9" fill-opacity="0.55"><title>Nov 2024: Minor: got a committer message 21 (51%), no committer message 20 (49%)</title></path>
+<rect x="326.16" y="832.38" width="10.08" height="25.62" fill="#a893f9" fill-opacity="1"><title>Dec 2024: Minor: got a committer message 21 (64%), no committer message 12 (36%)</title></rect>
+<path d="M326.16,830.88 L326.16,820.74 Q326.16,817.74 329.16,817.74 L333.23,817.74 Q336.23,817.74 336.23,820.74 L336.23,830.88 Z" fill="#a893f9" fill-opacity="0.55"><title>Dec 2024: Minor: got a committer message 21 (64%), no committer message 12 (36%)</title></path>
+<rect x="341.42" y="838.48" width="10.08" height="19.52" fill="#a893f9" fill-opacity="1"><title>Jan 2025: Minor: got a committer message 16 (50%), no committer message 16 (50%)</title></rect>
+<path d="M341.42,836.98 L341.42,821.96 Q341.42,818.96 344.42,818.96 L348.50,818.96 Q351.50,818.96 351.50,821.96 L351.50,836.98 Z" fill="#a893f9" fill-opacity="0.55"><title>Jan 2025: Minor: got a committer message 16 (50%), no committer message 16 (50%)</title></path>
+<text x="346.46" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '25</text>
+<rect x="356.69" y="831.16" width="10.08" height="26.84" fill="#a893f9" fill-opacity="1"><title>Feb 2025: Minor: got a committer message 22 (49%), no committer message 23 (51%)</title></rect>
+<path d="M356.69,829.66 L356.69,806.10 Q356.69,803.10 359.69,803.10 L363.77,803.10 Q366.77,803.10 366.77,806.10 L366.77,829.66 Z" fill="#a893f9" fill-opacity="0.55"><title>Feb 2025: Minor: got a committer message 22 (49%), no committer message 23 (51%)</title></path>
+<rect x="371.96" y="820.18" width="10.08" height="37.82" fill="#a893f9" fill-opacity="1"><title>Mar 2025: Minor: got a committer message 31 (58%), no committer message 22 (42%)</title></rect>
+<path d="M371.96,818.68 L371.96,796.34 Q371.96,793.34 374.96,793.34 L379.04,793.34 Q382.04,793.34 382.04,796.34 L382.04,818.68 Z" fill="#a893f9" fill-opacity="0.55"><title>Mar 2025: Minor: got a committer message 31 (58%), no committer message 22 (42%)</title></path>
+<rect x="387.23" y="823.84" width="10.08" height="34.16" fill="#a893f9" fill-opacity="1"><title>Apr 2025: Minor: got a committer message 28 (67%), no committer message 14 (33%)</title></rect>
+<path d="M387.23,822.34 L387.23,809.76 Q387.23,806.76 390.23,806.76 L394.31,806.76 Q397.31,806.76 397.31,809.76 L397.31,822.34 Z" fill="#a893f9" fill-opacity="0.55"><title>Apr 2025: Minor: got a committer message 28 (67%), no committer message 14 (33%)</title></path>
+<rect x="402.50" y="843.36" width="10.08" height="14.64" fill="#a893f9" fill-opacity="1"><title>May 2025: Minor: got a committer message 12 (46%), no committer message 14 (54%)</title></rect>
+<path d="M402.50,841.86 L402.50,829.28 Q402.50,826.28 405.50,826.28 L409.58,826.28 Q412.58,826.28 412.58,829.28 L412.58,841.86 Z" fill="#a893f9" fill-opacity="0.55"><title>May 2025: Minor: got a committer message 12 (46%), no committer message 14 (54%)</title></path>
+<rect x="417.77" y="832.38" width="10.08" height="25.62" fill="#a893f9" fill-opacity="1"><title>Jun 2025: Minor: got a committer message 21 (51%), no committer message 20 (49%)</title></rect>
+<path d="M417.77,830.88 L417.77,810.98 Q417.77,807.98 420.77,807.98 L424.84,807.98 Q427.84,807.98 427.84,810.98 L427.84,830.88 Z" fill="#a893f9" fill-opacity="0.55"><title>Jun 2025: Minor: got a committer message 21 (51%), no committer message 20 (49%)</title></path>
+<rect x="433.03" y="827.50" width="10.08" height="30.50" fill="#a893f9" fill-opacity="1"><title>Jul 2025: Minor: got a committer message 25 (49%), no committer message 26 (51%)</title></rect>
+<path d="M433.03,826.00 L433.03,798.78 Q433.03,795.78 436.03,795.78 L440.11,795.78 Q443.11,795.78 443.11,798.78 L443.11,826.00 Z" fill="#a893f9" fill-opacity="0.55"><title>Jul 2025: Minor: got a committer message 25 (49%), no committer message 26 (51%)</title></path>
+<text x="438.07" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '25</text>
+<rect x="448.30" y="836.04" width="10.08" height="21.96" fill="#a893f9" fill-opacity="1"><title>Aug 2025: Minor: got a committer message 18 (50%), no committer message 18 (50%)</title></rect>
+<path d="M448.30,834.54 L448.30,817.08 Q448.30,814.08 451.30,814.08 L455.38,814.08 Q458.38,814.08 458.38,817.08 L458.38,834.54 Z" fill="#a893f9" fill-opacity="0.55"><title>Aug 2025: Minor: got a committer message 18 (50%), no committer message 18 (50%)</title></path>
+<rect x="463.57" y="832.38" width="10.08" height="25.62" fill="#a893f9" fill-opacity="1"><title>Sep 2025: Minor: got a committer message 21 (64%), no committer message 12 (36%)</title></rect>
+<path d="M463.57,830.88 L463.57,820.74 Q463.57,817.74 466.57,817.74 L470.65,817.74 Q473.65,817.74 473.65,820.74 L473.65,830.88 Z" fill="#a893f9" fill-opacity="0.55"><title>Sep 2025: Minor: got a committer message 21 (64%), no committer message 12 (36%)</title></path>
+<rect x="478.84" y="807.98" width="10.08" height="50.02" fill="#a893f9" fill-opacity="1"><title>Oct 2025: Minor: got a committer message 41 (84%), no committer message 8 (16%)</title></rect>
+<path d="M478.84,806.48 L478.84,801.22 Q478.84,798.22 481.84,798.22 L485.92,798.22 Q488.92,798.22 488.92,801.22 L488.92,806.48 Z" fill="#a893f9" fill-opacity="0.55"><title>Oct 2025: Minor: got a committer message 41 (84%), no committer message 8 (16%)</title></path>
+<rect x="494.11" y="831.16" width="10.08" height="26.84" fill="#a893f9" fill-opacity="1"><title>Nov 2025: Minor: got a committer message 22 (55%), no committer message 18 (45%)</title></rect>
+<path d="M494.11,829.66 L494.11,812.20 Q494.11,809.20 497.11,809.20 L501.18,809.20 Q504.18,809.20 504.18,812.20 L504.18,829.66 Z" fill="#a893f9" fill-opacity="0.55"><title>Nov 2025: Minor: got a committer message 22 (55%), no committer message 18 (45%)</title></path>
+<rect x="509.38" y="820.18" width="10.08" height="37.82" fill="#a893f9" fill-opacity="1"><title>Dec 2025: Minor: got a committer message 31 (56%), no committer message 24 (44%)</title></rect>
+<path d="M509.38,818.68 L509.38,793.90 Q509.38,790.90 512.38,790.90 L516.45,790.90 Q519.45,790.90 519.45,793.90 L519.45,818.68 Z" fill="#a893f9" fill-opacity="0.55"><title>Dec 2025: Minor: got a committer message 31 (56%), no committer message 24 (44%)</title></path>
+<rect x="524.64" y="827.50" width="10.08" height="30.50" fill="#a893f9" fill-opacity="1"><title>Jan 2026: Minor: got a committer message 25 (51%), no committer message 24 (49%)</title></rect>
+<path d="M524.64,826.00 L524.64,801.22 Q524.64,798.22 527.64,798.22 L531.72,798.22 Q534.72,798.22 534.72,801.22 L534.72,826.00 Z" fill="#a893f9" fill-opacity="0.55"><title>Jan 2026: Minor: got a committer message 25 (51%), no committer message 24 (49%)</title></path>
+<text x="529.68" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">Jan '26</text>
+<rect x="539.91" y="820.18" width="10.08" height="37.82" fill="#a893f9" fill-opacity="1"><title>Feb 2026: Minor: got a committer message 31 (55%), no committer message 25 (45%)</title></rect>
+<path d="M539.91,818.68 L539.91,792.68 Q539.91,789.68 542.91,789.68 L546.99,789.68 Q549.99,789.68 549.99,792.68 L549.99,818.68 Z" fill="#a893f9" fill-opacity="0.55"><title>Feb 2026: Minor: got a committer message 31 (55%), no committer message 25 (45%)</title></path>
+<rect x="555.18" y="816.52" width="10.08" height="41.48" fill="#a893f9" fill-opacity="1"><title>Mar 2026: Minor: got a committer message 34 (59%), no committer message 24 (41%)</title></rect>
+<path d="M555.18,815.02 L555.18,790.24 Q555.18,787.24 558.18,787.24 L562.26,787.24 Q565.26,787.24 565.26,790.24 L565.26,815.02 Z" fill="#a893f9" fill-opacity="0.55"><title>Mar 2026: Minor: got a committer message 34 (59%), no committer message 24 (41%)</title></path>
+<rect x="570.45" y="833.60" width="10.08" height="24.40" fill="#a893f9" fill-opacity="1"><title>Apr 2026: Minor: got a committer message 20 (43%), no committer message 26 (57%)</title></rect>
+<path d="M570.45,832.10 L570.45,804.88 Q570.45,801.88 573.45,801.88 L577.53,801.88 Q580.53,801.88 580.53,804.88 L580.53,832.10 Z" fill="#a893f9" fill-opacity="0.55"><title>Apr 2026: Minor: got a committer message 20 (43%), no committer message 26 (57%)</title></path>
+<rect x="585.72" y="837.26" width="10.08" height="20.74" fill="#a893f9" fill-opacity="1"><title>May 2026: Minor: got a committer message 17 (46%), no committer message 20 (54%)</title></rect>
+<path d="M585.72,835.76 L585.72,815.86 Q585.72,812.86 588.72,812.86 L592.79,812.86 Q595.79,812.86 595.79,815.86 L595.79,835.76 Z" fill="#a893f9" fill-opacity="0.55"><title>May 2026: Minor: got a committer message 17 (46%), no committer message 20 (54%)</title></path>
+<rect x="600.99" y="833.60" width="10.08" height="24.40" fill="#a893f9" fill-opacity="1"><title>Jun 2026: Minor: got a committer message 20 (43%), no committer message 27 (57%)</title></rect>
+<path d="M600.99,832.10 L600.99,803.66 Q600.99,800.66 603.99,800.66 L608.06,800.66 Q611.06,800.66 611.06,803.66 L611.06,832.10 Z" fill="#a893f9" fill-opacity="0.55"><title>Jun 2026: Minor: got a committer message 20 (43%), no committer message 27 (57%)</title></path>
+<rect x="616.25" y="842.14" width="10.08" height="15.86" fill="#a893f9" fill-opacity="1"><title>Jul 2026: Minor: got a committer message 13 (32%), no committer message 27 (68%)</title></rect>
+<path d="M616.25,840.64 L616.25,812.20 Q616.25,809.20 619.25,809.20 L623.33,809.20 Q626.33,809.20 626.33,812.20 L626.33,840.64 Z" fill="#a893f9" fill-opacity="0.55"><title>Jul 2026: Minor: got a committer message 13 (32%), no committer message 27 (68%)</title></path>
+<text x="621.29" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">Jul '26</text>
+<rect x="631.52" y="842.14" width="10.08" height="15.86" fill="#a893f9" fill-opacity="1"><title>Aug 2026: Minor: got a committer message 13 (34%), no committer message 25 (66%)</title></rect>
+<path d="M631.52,840.64 L631.52,814.64 Q631.52,811.64 634.52,811.64 L638.60,811.64 Q641.60,811.64 641.60,814.64 L641.60,840.64 Z" fill="#a893f9" fill-opacity="0.55"><title>Aug 2026: Minor: got a committer message 13 (34%), no committer message 25 (66%)</title></path>
+<rect x="646.79" y="842.14" width="10.08" height="15.86" fill="#a893f9" fill-opacity="1"><title>Sep 2026: Minor: got a committer message 13 (32%), no committer message 28 (68%)</title></rect>
+<path d="M646.79,840.64 L646.79,810.98 Q646.79,807.98 649.79,807.98 L653.87,807.98 Q656.87,807.98 656.87,810.98 L656.87,840.64 Z" fill="#a893f9" fill-opacity="0.55"><title>Sep 2026: Minor: got a committer message 13 (32%), no committer message 28 (68%)</title></path>
+<rect x="662.06" y="837.26" width="10.08" height="20.74" fill="#a893f9" fill-opacity="1"><title>Oct 2026: Minor: got a committer message 17 (40%), no committer message 26 (60%)</title></rect>
+<path d="M662.06,835.76 L662.06,808.54 Q662.06,805.54 665.06,805.54 L669.14,805.54 Q672.14,805.54 672.14,808.54 L672.14,835.76 Z" fill="#a893f9" fill-opacity="0.55"><title>Oct 2026: Minor: got a committer message 17 (40%), no committer message 26 (60%)</title></path>
+<rect x="677.33" y="834.82" width="10.08" height="23.18" fill="#a893f9" fill-opacity="1"><title>Nov 2026: Minor: got a committer message 19 (40%), no committer message 28 (60%)</title></rect>
+<path d="M677.33,833.32 L677.33,803.66 Q677.33,800.66 680.33,800.66 L684.40,800.66 Q687.40,800.66 687.40,803.66 L687.40,833.32 Z" fill="#a893f9" fill-opacity="0.55"><title>Nov 2026: Minor: got a committer message 19 (40%), no committer message 28 (60%)</title></path>
+<line x1="64.00" y1="858.00" x2="690.00" y2="858.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+<line x1="710.00" y1="722.00" x2="710.00" y2="858.00" stroke="#898781" stroke-width="1" shape-rendering="crispEdges" stroke-dasharray="3 3"/>
+<rect x="742.75" y="802.37" width="26.00" height="55.63" fill="#a893f9"><title>PG17, Jul to Nov, minor: 142 threads, 114 got a committer message (80%)</title></rect>
+<path d="M742.75,800.87 L742.75,791.70 Q742.75,788.70 745.75,788.70 L765.75,788.70 Q768.75,788.70 768.75,791.70 L768.75,800.87 Z" fill="#a893f9" fill-opacity="0.55"><title>PG17, Jul to Nov, minor: 142 threads, 114 got a committer message (80%)</title></path>
+<text x="755.75" y="768.70" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">142</text>
+<text x="755.75" y="782.70" font-size="11" fill="#52514e" text-anchor="middle">80%</text>
+<text x="755.75" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">PG17</text>
+<rect x="794.25" y="814.57" width="26.00" height="43.43" fill="#a893f9"><title>PG18, Jul to Nov, minor: 126 threads, 89 got a committer message (71%)</title></rect>
+<path d="M794.25,813.07 L794.25,799.51 Q794.25,796.51 797.25,796.51 L817.25,796.51 Q820.25,796.51 820.25,799.51 L820.25,813.07 Z" fill="#a893f9" fill-opacity="0.55"><title>PG18, Jul to Nov, minor: 126 threads, 89 got a committer message (71%)</title></path>
+<text x="807.25" y="776.51" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">126</text>
+<text x="807.25" y="790.51" font-size="11" fill="#52514e" text-anchor="middle">71%</text>
+<text x="807.25" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">PG18</text>
+<rect x="845.75" y="804.81" width="26.00" height="53.19" fill="#a893f9"><title>PG19, Jul to Nov, minor: 149 threads, 109 got a committer message (73%)</title></rect>
+<path d="M845.75,803.31 L845.75,788.29 Q845.75,785.29 848.75,785.29 L868.75,785.29 Q871.75,785.29 871.75,788.29 L871.75,803.31 Z" fill="#a893f9" fill-opacity="0.55"><title>PG19, Jul to Nov, minor: 149 threads, 109 got a committer message (73%)</title></path>
+<text x="858.75" y="765.29" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">149</text>
+<text x="858.75" y="779.29" font-size="11" fill="#52514e" text-anchor="middle">73%</text>
+<text x="858.75" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">PG19</text>
+<rect x="897.25" y="827.26" width="26.00" height="30.74" fill="#a893f9"><title>PG20, Jul to Nov, minor: 136 threads, 63 got a committer message (46%)</title></rect>
+<path d="M897.25,825.76 L897.25,794.63 Q897.25,791.63 900.25,791.63 L920.25,791.63 Q923.25,791.63 923.25,794.63 L923.25,825.76 Z" fill="#a893f9" fill-opacity="0.55"><title>PG20, Jul to Nov, minor: 136 threads, 63 got a committer message (46%)</title></path>
+<text x="910.25" y="771.63" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="600">136</text>
+<text x="910.25" y="785.63" font-size="11" fill="#52514e" text-anchor="middle">46%</text>
+<text x="910.25" y="876.00" font-size="11" fill="#52514e" text-anchor="middle">PG20</text>
+<line x1="730.00" y1="858.00" x2="936.00" y2="858.00" stroke="#c3c2b7" stroke-width="1" shape-rendering="crispEdges"/>
+</svg>
