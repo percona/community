@@ -44,7 +44,7 @@
             <div class="post__content">
                 <a class="post-content__link" href="{{ .RelPermalink }}">
                 {{ if .Params.excerpt }}
-                    {{- .Params.excerpt | markdownify -}}
+                    {{- .RenderString (dict "display" "block") .Params.excerpt -}}
                 {{ else }}
                     <p>{{- substr (replace (index (split .Content "</p>") 0) "<p>" "" | safeHTML | plainify | htmlUnescape) 0 160  -}} <small>...</small></p>
                 {{ end }}
