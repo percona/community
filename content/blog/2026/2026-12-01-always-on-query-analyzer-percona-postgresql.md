@@ -1,5 +1,5 @@
 ---
-title: "An Always-On Query Analyzer for Your Percona PostgreSQL Cluster"
+title: "An Always-On Query Analyzer for Your Percona PostgreSQL Cluster: Can AI Watch at All Times Without Costing a Fortune?"
 date: "2026-12-01T10:00:00+00:00"
 tags: ['PostgreSQL', 'Kubernetes', 'Operators', 'pg_stat_statements', 'Monitoring', 'AI', 'Opensource', 'RDST']
 categories: ['PostgreSQL']
@@ -109,6 +109,10 @@ ON orders (customer_id, status, created_at DESC);
 ![RDST analysis: add an index on orders (customer_id, status, created_at DESC), the same index that was dropped](blog/2026/12/rdst-fix-suggested.png)
 
 After I applied the index, RDST verified that performance had improved, from 15 ms back to about 1 ms, and closed the finding on its own.
+
+![RDST Closed inbox with the orders-query finding back to normal and its automatic closure recorded in the history](blog/2026/12/rdst-findings-closed.png)
+
+*A later capture of the same orders query in the Closed inbox. The history records automatic closure by RDST.*
 
 ![RDST latency chart over the whole test: the index drop, the jump in latency, the suggested index being added, and latency back to normal](blog/2026/12/rdst-latency-after-fix.png)
 
