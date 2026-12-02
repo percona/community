@@ -29,7 +29,7 @@ Anything you've done with the Percona stack, or alongside it, that another engin
 - **Percona Monitoring and Management (PMM)**: dashboards you've built, alerts that actually catch things, integrations
 - **Databases themselves**: MySQL, PostgreSQL, MongoDB, MariaDB, Valkey, anything in the open source database world you're hands-on with
 
-We're not only interested in Percona-product posts. If you're active in the wider open source database community, contributing to MySQL, PostgreSQL, Valkey, or anywhere else, we want to hear about that work too. Your projects, your perspective, your hard-won opinions.
+We're not only interested in posts about Percona solutions. If you're active in the wider open source database community, contributing to MySQL, PostgreSQL, Valkey, or anywhere else, we want to hear about that work too. Your projects, your perspective, your hard-won opinions.
 
 ## Posts from the Writers Program
 
