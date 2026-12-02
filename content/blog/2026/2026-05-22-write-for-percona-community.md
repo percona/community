@@ -16,7 +16,7 @@ You've fixed something gnarly in production this year. You've migrated a databas
 
 Write it up. Open a pull request, and we will review it and publish it if it fits the blog.
 
-> **The Percona Community Writers Program has closed.** It ran for about six months and paid $350 for each published post. New paid commissions are no longer offered. The blog itself is still open. You can write about what you have built or fixed, open a pull request, and it joins the same review queue as every other post. The steps are in our [guide to publishing on the community blog](https://percona.community/blog/2022/02/10/how-to-publish-blog-post/).
+> **The Percona Community Writers Program has closed.** It ran for about six months and paid $350 for each published post. Since mid-October 2026, the program has not accepted new paid submissions. The blog itself is still open. You can write about what you have built or fixed, open a pull request, and it joins the same review queue as every other post. The steps are in our [guide to publishing on the community blog](https://percona.community/blog/2022/02/10/how-to-publish-blog-post/).
 
 ## What we want to read
 
