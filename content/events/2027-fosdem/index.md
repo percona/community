@@ -1,0 +1,88 @@
+---
+title: FOSDEM 2027
+description: Percona sponsors FOSDEM 2027 in Brussels on January 30–31, runs a stand,
+  and brings talks from Peter Zaitsev, Kris Buytaert, and Jean da Silva.
+layout: single
+# Hand-written copy; keep jira for related talks. sync: skip blocks events_publish overwrite.
+sync: skip
+jira: SPEAK-2961
+upcoming_pin: true
+speakers:
+- peter_zaitsev
+- kris_buytaert
+- jean_da_silva
+date: '2027-01-30'
+event_date_end: '2027-01-31'
+EventDate: January 30–31, 2027
+EventLocation: ULB Solbosch Campus, Brussels, Belgium
+event_url: https://fosdem.org/2027/
+event_location: Brussels
+tags:
+- Event
+- opensource
+- sponsorship
+- speaking
+events_year:
+- '2027'
+events_category:
+- Sponsorship
+- Speaking
+events_tag:
+- In-Person
+images:
+- events/2027-fosdem/card.png
+---
+**FOSDEM 2027** takes place on **January 30–31** at the **ULB Solbosch Campus** in Brussels. It is a free, volunteer-run weekend for people who write and run free and open source software: no registration, dozens of developer rooms, and thousands of contributors in one place.
+
+- 📅 **January 30–31, 2027**
+- 📍 **ULB Solbosch Campus, Av. F. D. Roosevelt 50, Brussels**
+- 🔗 **Event page:** [fosdem.org/2027](https://fosdem.org/2027/)
+
+## Percona at FOSDEM
+
+Percona is a [FOSDEM 2027 sponsor](https://fosdem.org/2027/support/sponsors/#percona) and has a [stand](https://fosdem.org/2027/news/accepted-stands-complete/). Come by to talk about MySQL, PostgreSQL, MongoDB, Valkey, and running databases on Kubernetes with the engineers who build and support them.
+
+## Percona talks
+
+The FOSDEM schedule is not published yet. Days, times, and rooms will be added here once it is.
+
+### Networking Observability Essentials - How to Know if the Network is at Fault with eBPF
+
+**Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/)
+
+When a service slows down, the network is often the cause, not the application. Peter covers the networking observability basics you need to tell the two apart, and how eBPF gives you visibility into what the network is actually doing.
+
+[Talk page](/talks/2027/2027-01-30-networking-observability-essentials-how-to-know-if-the-network-is-at-fault-with-ebpf/)
+
+### FIPS, jitterentropy, and a queue of database clients
+
+**Speaker:** [Jean da Silva](/contributors/jean_da_silva/) · Kernel devroom
+
+A database restart, a reconnect storm, and thousands of sockets stuck in CLOSE-WAIT, but only on the FIPS nodes. Jean follows the investigation with perf and strace from the symptom down to `jent_measure_jitter()` in the kernel.
+
+[Talk page](/talks/2027/2027-01-30-fips-jitterentropy-and-a-queue-of-database-clients/)
+
+### MattX, the openMosix revival
+
+**Speaker:** [Kris Buytaert](/contributors/kris_buytaert/) · HPC and Big Data
+
+openMosix let processes migrate across a cluster, then stalled before the 2.6 kernel. Two of its original team members are bringing it back as MattX. Kris shows where the project is today and how the EESSI demo suite helped find and fix bugs.
+
+[Talk page](/talks/2027/2027-01-30-mattx-the-openmosix-revival/)
+
+### Testing MattX with ForgeJo and CDViz
+
+**Speaker:** [Kris Buytaert](/contributors/kris_buytaert/) · Testing and Continuous Delivery
+
+How a multi-distro, multi-cluster test suite running on ForgeJo took a mostly AI-generated kernel module from failing every test to passing them, and how CDViz fits into the workflow without tying it to one platform.
+
+[Talk page](/talks/2027/2027-01-30-testing-mattx-with-forgejo-and-cdviz/)
+
+## FOSDEM week
+
+Perconians are in Brussels for the whole week, not only for the weekend:
+
+- [FOSDEM PGDay 2027](/events/2027-fosdem-pgday/), January 28–29, Brussels Marriott Hotel Grand Place
+- [MySQL Belgian Days 2027](/events/2027-mysql-belgian-days/), January 28–29, ICAB Incubator
+- [MariaDB Day Brussels 2027](/events/2027-mariadb-day-brussels/), January 30, Silversquare Delta
+- [OSODay](https://osoday.com/), Open Source Observability Day, February 3 in Ghent, organized by Kris Buytaert

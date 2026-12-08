@@ -44,26 +44,7 @@
   {{ end }}
 {{ end }}
 
-{{/* Current Percona Live stays first in Up & Coming, even when it is more than a month away. */}}
-{{ $perconaLive := slice }}
-{{ range $sortedCurrent }}
-  {{ $imgs := .Params.images | default slice }}
-  {{ if and (hasPrefix .File.Dir "events/percona-live") (gt (len $imgs) 0) }}
-    {{ $perconaLive = $perconaLive | append . }}
-  {{ end }}
-{{ end }}
-
-{{ $perconaLiveLinks := slice }}
-{{ range $perconaLive }}
-  {{ $perconaLiveLinks = $perconaLiveLinks | append .RelPermalink }}
-{{ end }}
-
-{{ $featured := $perconaLive }}
-{{ range $candidates }}
-  {{ if not (in $perconaLiveLinks .RelPermalink) }}
-    {{ $featured = $featured | append . }}
-  {{ end }}
-{{ end }}
+{{ $featured := partial "events/with-pinned.html" (dict "current" $sortedCurrent "candidates" $candidates) }}
 
 {{ $pastPool := slice }}
 {{ range partial "events/past-pages.html" $events }}

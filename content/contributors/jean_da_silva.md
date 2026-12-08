@@ -26,17 +26,19 @@ contributor_tag:
 blog_tags: []
 events_tags:
 - Event
+- Open-Source
 - opensource
 - speaking
 - sponsorship
 talks_tags:
 - Video
 posts_count: 0
-events_count: 2
-talks_count: 2
+events_count: 4
+talks_count: 3
 contributor_type:
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2022'
 ---

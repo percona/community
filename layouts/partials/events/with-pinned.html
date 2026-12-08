@@ -1,0 +1,28 @@
+{{/*
+  Pinned current events (events/is-pinned.html) with a card image first, by date,
+  then the remaining candidates.
+
+  Params:
+    current    — current event pages sorted by Date asc
+    candidates — pages already picked for the list
+*/}}
+{{ $pinned := slice }}
+{{ range .current }}
+  {{ $imgs := .Params.images | default slice }}
+  {{ if and (partial "events/is-pinned.html" .) (gt (len $imgs) 0) }}
+    {{ $pinned = $pinned | append . }}
+  {{ end }}
+{{ end }}
+
+{{ $pinnedLinks := slice }}
+{{ range $pinned }}
+  {{ $pinnedLinks = $pinnedLinks | append .RelPermalink }}
+{{ end }}
+
+{{ $out := $pinned }}
+{{ range .candidates }}
+  {{ if not (in $pinnedLinks .RelPermalink) }}
+    {{ $out = $out | append . }}
+  {{ end }}
+{{ end }}
+{{ return $out }}
