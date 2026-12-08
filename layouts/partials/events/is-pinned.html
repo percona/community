@@ -4,4 +4,8 @@
 
   Usage: {{ if partial "events/is-pinned.html" . }}…{{ end }}
 */}}
-{{ return or (eq .Params.upcoming_pin true) (hasPrefix .File.Dir "events/percona-live") }}
+{{ $pinned := eq .Params.upcoming_pin true }}
+{{ with .File }}
+  {{ if hasPrefix .Dir "events/percona-live" }}{{ $pinned = true }}{{ end }}
+{{ end }}
+{{ return $pinned }}

@@ -35,6 +35,27 @@
   {{ $upcomingLinks = $upcomingLinks | append .RelPermalink }}
 {{ end }}
 
+{{/* Pinned events (events/is-pinned.html) lead Upcoming even when they are more than 30 days away.
+     With nothing else in the next 30 days, Upcoming takes all later events and Coming Later is not shown. */}}
+{{ $pinnedLater := slice }}
+{{ $restLater := slice }}
+{{ range $sortedLater }}
+  {{ if partial "events/is-pinned.html" . }}
+    {{ $pinnedLater = $pinnedLater | append . }}
+  {{ else }}
+    {{ $restLater = $restLater | append . }}
+  {{ end }}
+{{ end }}
+{{ $hasSoon := gt (len $sortedUpcoming) 0 }}
+{{ $showPeriod := and $hasSoon (eq (len $pinnedLater) 0) }}
+{{ if $hasSoon }}
+  {{ $sortedUpcoming = $pinnedLater | append $sortedUpcoming }}
+  {{ $sortedLater = $restLater }}
+{{ else }}
+  {{ $sortedUpcoming = $pinnedLater | append $restLater }}
+  {{ $sortedLater = slice }}
+{{ end }}
+
 {{ $isFiltered := eq $variant "filtered" }}
 {{ $showFuture := eq $paginator.PageNumber 1 }}
 {{ $periodLabel := printf "%s – %s" ($now.Format "2 Jan") ($until.Format "2 Jan 2006") }}
@@ -45,7 +66,9 @@
     <h2 class="el-panel__title" id="el-events-heading">
       Upcoming <span class="el-panel__accent">Events</span>
     </h2>
+    {{ if $showPeriod }}
     <p class="el-panel__subtitle">Next 30 days · {{ $periodLabel }}</p>
+    {{ end }}
   </header>
 
   {{ if gt (len $sortedUpcoming) 0 }}
@@ -57,7 +80,7 @@
       {{ end }}
     </div>
   {{ else }}
-    <p class="el-panel__empty">No events in the next 30 days.</p>
+    <p class="el-panel__empty">No upcoming events at the moment.</p>
   {{ end }}
 
   {{ if gt (len $sortedLater) 0 }}
@@ -84,7 +107,9 @@
     <h2 class="el-panel__title" id="el-events-heading">
       Upcoming <span class="el-panel__accent">Events</span>
     </h2>
+    {{ if $showPeriod }}
     <p class="el-panel__subtitle">Next 30 days · {{ $periodLabel }}</p>
+    {{ end }}
   </header>
   <div class="grid grid--2 el-events-grid">
     {{ range $sortedUpcoming }}
