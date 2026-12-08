@@ -100,8 +100,8 @@ talks_tags:
 - video
 - web
 posts_count: 0
-events_count: 45
-talks_count: 76
+events_count: 46
+talks_count: 77
 contributor_type:
 - speaker
 contributor_year:

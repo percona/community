@@ -22,15 +22,19 @@ contributor_tag: []
 blog_tags: []
 events_tags:
 - Event
+- monitoring
+- observability
 - opensource
 - speaking
+- sponsorship
 talks_tags: []
 posts_count: 0
-events_count: 3
-talks_count: 5
+events_count: 4
+talks_count: 7
 contributor_type:
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 ---
 

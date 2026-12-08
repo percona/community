@@ -1,0 +1,7 @@
+{{/*
+  True if an event page stays in Upcoming even when it is more than a month away:
+  front matter upcoming_pin: true, or any Percona Live page.
+
+  Usage: {{ if partial "events/is-pinned.html" . }}…{{ end }}
+*/}}
+{{ return or (eq .Params.upcoming_pin true) (hasPrefix .File.Dir "events/percona-live") }}

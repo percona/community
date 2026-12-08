@@ -36,7 +36,7 @@
   {{ end }}
 {{ end }}
 
-{{ $featured := first $limit $candidates }}
+{{ $featured := first $limit (partial "events/with-pinned.html" (dict "current" $current "candidates" $candidates)) }}
 
 {{ if gt (len $featured) 0 }}
 <section class="home-events" aria-labelledby="home-events-heading">

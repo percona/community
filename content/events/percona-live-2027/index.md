@@ -6,6 +6,7 @@ event_date_end: '2027-05-13'
 EventDate: May 11–13, 2027
 EventLocation: Computer History Museum, Mountain View, California
 layout: single
+upcoming_pin: true
 images:
 - events/percona-live-2027/percona-live-2027.jpg
 tags: ["perconalive2027", "event", "opensource", "databases", "Promo"]
