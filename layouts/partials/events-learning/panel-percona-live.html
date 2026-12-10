@@ -1,5 +1,6 @@
 {{ $bayImg := resources.Get "hub/perconalive/pl-2027-usa-social.jpg" }}
 {{ $amsImg := resources.Get "hub/perconalive/pl-2026-ams-social.jpg" }}
+{{ $usa2026Img := resources.Get "hub/perconalive/pl-2026-usa-social.jpg" }}
 
 <section
   class="el-panel el-panel--percona-live"
@@ -78,6 +79,44 @@
             target="_blank"
             rel="noopener noreferrer"
           >Watch videos</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="el-pl-card">
+      <p class="el-pl-card__eyebrow">Past Percona Live</p>
+
+      <div class="el-pl-card__media">
+        {{ with $usa2026Img }}
+          <img
+            class="el-pl-card__image"
+            src="{{ (.Fill "1200x675 Center jpg q85").RelPermalink }}"
+            alt="Percona Live Bay Area 2026, May 27–29, Computer History Museum"
+            width="1200"
+            height="675"
+            loading="lazy"
+            decoding="async"
+          >
+        {{ end }}
+      </div>
+
+      <div class="el-pl-card__body">
+        <h3 class="el-pl-card__title">Percona Live Bay Area</h3>
+        <p class="el-pl-card__meta">May 27–29, 2026 · Mountain View, California</p>
+
+        <div class="el-pl-card__actions">
+          <a
+            class="el-pl-btn el-pl-btn--primary"
+            href="https://perconalive.com/2026-usa/videos/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Watch videos</a>
+          <a
+            class="el-pl-btn el-pl-btn--secondary"
+            href="https://perconalive.com/2026-usa/slides/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Slides</a>
         </div>
       </div>
     </article>
