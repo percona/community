@@ -1,4 +1,6 @@
 ---
+id: SPEAK-3516
+jira: SPEAK-3516
 title: Open Source Databases Earn Their Place in Mission Critical Workloads
 layout: single
 sync: skip
@@ -11,7 +13,7 @@ presentation_time: ''
 room: Techstrong TV studio
 talk_year: '2026'
 event: AWS re:Invent 2026
-event_jira: ''
+event_jira: SPEAK-1543
 event_status: Done
 event_date_start: '2026-11-30'
 event_date_end: '2026-12-04'

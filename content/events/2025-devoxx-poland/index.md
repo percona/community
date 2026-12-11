@@ -2,6 +2,9 @@
 title: Devoxx Poland 2025
 description: 'Devoxx Poland 2025, June 11–13 in Kraków. Peter Zaitsev spoke about troubleshooting microservice architectures.'
 layout: single
+# Hand-written page; sync: skip keeps events_publish from overwriting it.
+sync: skip
+jira: SPEAK-3517
 images:
 - events/2025-devoxx-poland/card.png
 speakers:

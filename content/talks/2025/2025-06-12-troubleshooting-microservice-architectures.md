@@ -1,4 +1,6 @@
 ---
+id: SPEAK-3518
+jira: SPEAK-3518
 title: Troubleshooting Microservice Architectures
 layout: single
 sync: skip
@@ -11,7 +13,7 @@ presentation_time: '12:50'
 room: Room 1
 talk_year: '2025'
 event: Devoxx Poland 2025
-event_jira: ''
+event_jira: SPEAK-3517
 event_status: Done
 event_date_start: '2025-06-11'
 event_date_end: '2025-06-13'
