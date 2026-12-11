@@ -21,14 +21,17 @@ contributor_status:
 - staff
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
+- Cloud
 - Community
 - MongoDB
+- MySQL
 - PostgreSQL
 blog_tags: []
 events_tags:
 - Event
 - Events
 - Open-Source
+- Opensource
 - Percona
 - Valkey
 - opensource
@@ -36,11 +39,12 @@ events_tags:
 - sponsorship
 talks_tags:
 - Open Source
+- Open-Source
 - Slides
 - Video
 posts_count: 0
-events_count: 5
-talks_count: 5
+events_count: 6
+talks_count: 6
 contributor_type:
 - speaker
 contributor_year:

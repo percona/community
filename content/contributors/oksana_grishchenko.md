@@ -23,7 +23,8 @@ events_tags:
 - Event
 - opensource
 - speaking
-talks_tags: []
+talks_tags:
+- Video
 posts_count: 0
 events_count: 1
 talks_count: 1

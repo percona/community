@@ -21,8 +21,10 @@ event_location: Online
 talk_tags:
 - MySQL
 - DuckDB
+- Video
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=W8ssGEUDVWA
+youtube_id: W8ssGEUDVWA
 images:
 - talks/2026/2026-11-17-duckdb-for-mysql-old-timers.png
 ---
