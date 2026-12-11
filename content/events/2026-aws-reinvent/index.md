@@ -4,6 +4,8 @@ description: 'Percona is back as a Bronze sponsor at AWS re:Invent, November 30-
 images:
 - events/2026-aws-re-invent/percona-aws-reinvent-2026-vegas.jpg
 layout: single
+speakers:
+- michal_nosek
 date: '2026-11-30'
 EventDate: November 30-December 4, 2026
 EventLocation: Las Vegas, Nevada
@@ -26,3 +28,7 @@ Percona is back as a **Bronze sponsor** at **AWS re:Invent**, November 30-Decemb
 Stop by **booth #1486** to talk with Percona engineers about running **MySQL**, **PostgreSQL**, and **MongoDB** on AWS: performance tuning, replication and high availability, backups, and where the cost actually goes in production. Bring the problem you're dealing with right now; that's usually the best conversation.
 
 Want more time than a booth chat allows? Reach out ahead of time and we'll set up a meeting with Perconians on site during the week.
+
+## Percona on camera
+
+- **Open Source Databases Earn Their Place in Mission Critical Workloads** — Michal Nosek with Alan Shimel in the Techstrong TV studio. [Talk page](/talks/2026/2026-11-30-open-source-databases-earn-their-place-in-mission-critical-workloads/) · [Video](https://www.youtube.com/watch?v=Yf5KQByqhto)

@@ -18,9 +18,11 @@ event_date_start: '2026-12-03'
 event_date_end: '2026-12-03'
 event_url: https://buildevcon.com/events/powering-modern-apps
 event_location: Online
-talk_tags: []
+talk_tags:
+- Video
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=-bQ_BNXkYsc
+youtube_id: "-bQ_BNXkYsc"
 images:
 - talks/2026/2026-12-03-physical-vs-logical-backups-in-postgresql.png
 ---

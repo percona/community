@@ -18,9 +18,11 @@ event_date_start: '2026-11-30'
 event_date_end: '2026-12-04'
 event_url: https://devopscon.io/munich/
 event_location: Munich
-talk_tags: []
+talk_tags:
+- Video
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=ieRbKDHeTuw
+youtube_id: ieRbKDHeTuw
 images:
 - talks/2026/2026-12-01-10-open-source-tools-for-your-o11y-stack.png
 ---

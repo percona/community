@@ -19,9 +19,11 @@ event_date_start: '2026-12-03'
 event_date_end: '2026-12-03'
 event_url: https://buildevcon.com/events/powering-modern-apps
 event_location: Online
-talk_tags: []
+talk_tags:
+- Video
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=WbmFffVc2-w
+youtube_id: WbmFffVc2-w
 images:
 - talks/2026/2026-12-03-what-happens-when-your-database-goes-down-replication-modes-failover-and-recovery-in-percona-operator-for-mysql.png
 ---

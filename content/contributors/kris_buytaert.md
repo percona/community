@@ -27,7 +27,8 @@ events_tags:
 - opensource
 - speaking
 - sponsorship
-talks_tags: []
+talks_tags:
+- Video
 posts_count: 0
 events_count: 4
 talks_count: 7
