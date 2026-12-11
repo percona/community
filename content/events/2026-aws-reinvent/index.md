@@ -4,6 +4,9 @@ description: 'Percona is back as a Bronze sponsor at AWS re:Invent, November 30-
 images:
 - events/2026-aws-re-invent/percona-aws-reinvent-2026-vegas.jpg
 layout: single
+# Hand-written page; sync: skip keeps events_publish from overwriting it.
+sync: skip
+jira: SPEAK-1543
 speakers:
 - michal_nosek
 date: '2026-11-30'
