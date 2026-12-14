@@ -12,6 +12,7 @@ speakers:
 - kris_buytaert
 - jean_da_silva
 - yura_sorokin
+- evgeniy_patlan
 date: '2027-01-30'
 event_date_end: '2027-01-31'
 EventDate: January 30–31, 2027
@@ -94,6 +95,14 @@ openMosix let processes migrate across a cluster, then stalled before the 2.6 ke
 How a multi-distro, multi-cluster test suite running on ForgeJo took a mostly AI-generated kernel module from failing every test to passing them, and how CDViz fits into the workflow without tying it to one platform.
 
 [Talk page](/talks/2027/2027-01-30-testing-mattx-with-forgejo-and-cdviz/)
+
+### Signing and provenance for every build
+
+**Speaker:** [Evgeniy Patlan](/contributors/evgeniy_patlan/) · Testing and Continuous Delivery · Saturday, January 30, 15:00, H.1308 (Rolin)
+
+Signing, SBOMs and provenance attestations let users check that a package or image really came from the project's build. Evgeniy shows how Percona's release pipelines add them to every RPM, DEB and container image, why the order of the steps matters, what broke along the way, and the commands users can run to verify an artifact.
+
+[Talk page](/talks/2027/2027-01-30-signing-and-provenance-for-every-build/)
 
 ## FOSDEM week
 

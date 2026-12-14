@@ -9,6 +9,7 @@ sync: skip
 jira: SPEAK-3137
 speakers:
 - peter_zaitsev
+- ege_gunes
 date: '2027-01-28'
 event_date_end: '2027-01-29'
 EventDate: January 28–29, 2027
@@ -46,6 +47,14 @@ The agenda isn't published yet. Registration is required, so sign up on the even
 Your dataset keeps growing, and more RAM isn't in the budget. Peter goes through the ways to fit more of it in memory anyway: InnoDB compression, data types, index design, and buffer pool efficiency. For each one you get where it works, where it doesn't, and what it costs you in CPU.
 
 [Talk page](/talks/2027/2027-01-28-cheating-to-get-more-data-into-ram/)
+
+### Safer Async Failovers on Kubernetes
+
+**Speaker:** [Ege Gunes](/contributors/ege_gunes/) · Time and room to be announced
+
+Nobody wants to lose committed transactions, and nobody wants hours of downtime to avoid it either. Ege covers why async failovers on Kubernetes are hard and how Orchestrator and automation make them safer.
+
+[Talk page](/talks/2027/2027-01-28-safer-async-failovers-on-kubernetes/)
 
 ## After Belgian Days
 

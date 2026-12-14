@@ -25,6 +25,7 @@ contributor_status:
 contributor_tag:
 - Community
 - MongoDB
+- community
 blog_tags:
 - Kubernetes
 - MongoDB
@@ -37,6 +38,8 @@ events_tags:
 - Open-Source
 - PSMDB
 - Tech
+- linux
+- open-source
 - opensource
 - speaking
 - sponsorship
@@ -46,14 +49,17 @@ talks_tags:
 - Tech
 - Video
 - kubernetes
+- linux
+- open-source
 - technology
 posts_count: 2
-events_count: 4
-talks_count: 2
+events_count: 5
+talks_count: 3
 contributor_type:
 - author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2025'
 - '2023'

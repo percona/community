@@ -19,6 +19,7 @@ status: current
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
 - Kubernetes
+- MySQL
 - cloud
 blog_tags: []
 events_tags:
@@ -33,7 +34,7 @@ talks_tags:
 - uk
 posts_count: 0
 events_count: 4
-talks_count: 6
+talks_count: 7
 contributor_type:
 - speaker
 contributor_year:
