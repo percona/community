@@ -56,6 +56,7 @@ events_tags:
 - opensource
 - pgpool
 - speaking
+- sponsorship
 - vector-database
 talks_tags:
 - Benchmark
@@ -70,15 +71,18 @@ talks_tags:
 - Video
 - ai
 - databases
+- free-software
+- open-source
 - software-development
 - vector-database
 posts_count: 1
-events_count: 11
-talks_count: 5
+events_count: 13
+talks_count: 7
 contributor_type:
 - author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2022'
 ---

@@ -50,12 +50,13 @@ talks_tags:
 - Open Source
 - database
 posts_count: 1
-events_count: 6
-talks_count: 2
+events_count: 7
+talks_count: 3
 contributor_type:
 - author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2025'
 - '2023'

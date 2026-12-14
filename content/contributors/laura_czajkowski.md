@@ -18,6 +18,7 @@ contributor_status:
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
 - Community
+- community
 blog_tags:
 - Community
 - Community Ascent
@@ -37,6 +38,8 @@ events_tags:
 - Percona
 - Tech
 - Valkey
+- linux
+- open-source
 - opensource
 - speaking
 talks_tags:
@@ -45,13 +48,16 @@ talks_tags:
 - Slides
 - Tech
 - Valkey
+- linux
+- open-source
 posts_count: 4
-events_count: 2
-talks_count: 1
+events_count: 3
+talks_count: 2
 contributor_type:
 - author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2025'
 ---
