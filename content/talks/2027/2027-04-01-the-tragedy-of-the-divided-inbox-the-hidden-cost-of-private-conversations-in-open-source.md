@@ -12,7 +12,7 @@ presentation_date_end: ''
 presentation_time: ''
 room: ''
 talk_year: '2027'
-event: Southern California Linux Expo - SCaLE 24x
+event: SCaLE 24x
 event_jira: SPEAK-2730
 event_status: Accepted
 event_date_start: '2027-04-01'
