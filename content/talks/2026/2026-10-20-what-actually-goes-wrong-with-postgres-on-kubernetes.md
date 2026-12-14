@@ -21,8 +21,10 @@ talk_tags:
 - Cloud
 - PostgreSQL
 - kubernetes
+- Video
 slides: ''
-video: ''
+video: https://www.youtube.com/watch?v=PRQJZQiB0hI
+youtube_id: PRQJZQiB0hI
 images:
 - talks/2026/2026-10-20-what-actually-goes-wrong-with-postgres-on-kubernetes.png
 ---
