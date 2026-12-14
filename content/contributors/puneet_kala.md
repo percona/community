@@ -34,6 +34,7 @@ blog_tags:
 - PMM
 - Percona
 - Percona Monitoring and Management
+- Roadmap
 - Team
 - Tools
 - mysql-and-variants
@@ -45,7 +46,7 @@ talks_tags:
 - Open-Source
 - Tech
 - software-development
-posts_count: 2
+posts_count: 3
 events_count: 1
 talks_count: 1
 contributor_type:
