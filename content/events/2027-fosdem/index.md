@@ -1,7 +1,7 @@
 ---
 title: FOSDEM 2027
 description: Percona sponsors FOSDEM 2027 in Brussels on January 30–31, runs a stand,
-  and brings talks from Peter Zaitsev, Kris Buytaert, and Jean da Silva.
+  and brings talks from Peter Zaitsev, Kris Buytaert, Jean da Silva, and Yura Sorokin.
 layout: single
 # Hand-written copy; keep jira for related talks. sync: skip blocks events_publish overwrite.
 sync: skip
@@ -11,6 +11,7 @@ speakers:
 - peter_zaitsev
 - kris_buytaert
 - jean_da_silva
+- yura_sorokin
 date: '2027-01-30'
 event_date_end: '2027-01-31'
 EventDate: January 30–31, 2027
@@ -44,7 +45,7 @@ Percona is a [FOSDEM 2027 sponsor](https://fosdem.org/2027/support/sponsors/#per
 
 ## Percona talks
 
-The FOSDEM schedule is not published yet. Days, times, and rooms will be added here once it is.
+Two of the talks are in The M-ecosystem track on Sunday. Days, times, and rooms for the rest will be added here once the schedule has them.
 
 ### Networking Observability Essentials - How to Know if the Network is at Fault with eBPF
 
@@ -53,6 +54,22 @@ The FOSDEM schedule is not published yet. Days, times, and rooms will be added h
 When a service slows down, the network is often the cause, not the application. Peter covers the networking observability basics you need to tell the two apart, and how eBPF gives you visibility into what the network is actually doing.
 
 [Talk page](/talks/2027/2027-01-30-networking-observability-essentials-how-to-know-if-the-network-is-at-fault-with-ebpf/)
+
+### The State of the MySQL Ecosystem
+
+**Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/) · The M-ecosystem · Sunday, January 31, 09:07, UD2.218A
+
+MySQL is over 30 years old and still everywhere, but a large installed base is not the same as a growing ecosystem. Peter looks at what Oracle, MariaDB, Percona Server, VillageSQL, and AliSQL are doing, what is changing around the database, and what the community needs to do next.
+
+[Talk page](/talks/2027/2027-01-31-the-state-of-the-mysql-ecosystem/)
+
+### Replicate from the Archive: Percona Binlog Server as a MySQL Replication Source
+
+**Speaker:** [Yura Sorokin](/contributors/yura_sorokin/) · The M-ecosystem · Sunday, January 31, 11:55, UD2.218A
+
+Percona Binlog Server is a new GPL-2.0 tool that streams binary logs to local disk or S3-compatible storage and can serve them back to replicas. Yura covers the architecture and real scenarios: continuous archiving for PITR, long binlog retention, offloading the primary, and rebuilding replicas after old binlogs are purged.
+
+[Talk page](/talks/2027/2027-01-31-replicate-from-the-archive-percona-binlog-server-as-a-mysql-replication-source/)
 
 ### FIPS, jitterentropy, and a queue of database clients
 

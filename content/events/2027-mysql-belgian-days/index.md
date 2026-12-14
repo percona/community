@@ -7,7 +7,8 @@ layout: single
 # Hand-written copy; keep jira for related talks. sync: skip blocks events_publish overwrite.
 sync: skip
 jira: SPEAK-3137
-speakers: []
+speakers:
+- peter_zaitsev
 date: '2027-01-28'
 event_date_end: '2027-01-29'
 EventDate: January 28–29, 2027
@@ -36,6 +37,16 @@ images:
 
 The speaker lineup and agenda will be announced as talks are confirmed. Register in advance.
 
-Perconians will be at MySQL Belgian Days. Percona talks will be listed here once they are confirmed.
+Perconians will be at MySQL Belgian Days.
+
+## Percona talks
+
+### Cheating to Get More Data into RAM
+
+**Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/)
+
+RAM is expensive and disk is slow. Peter goes through ways to fit more MySQL data in memory without buying more hardware: InnoDB compression, data types, index design, buffer pool efficiency, and the CPU and performance trade-offs each one brings. The time slot will be added once the agenda is out.
+
+[Talk page](/talks/2027/2027-01-28-cheating-to-get-more-data-into-ram/)
 
 On the weekend we move on to [FOSDEM 2027](/events/2027-fosdem/), where Percona has a stand.
