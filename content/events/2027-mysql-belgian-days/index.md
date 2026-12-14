@@ -1,13 +1,14 @@
 ---
 title: MySQL Belgian Days 2027
 description: 'MySQL Belgian Days run January 28–29, 2027 at the ICAB Incubator in
-  Brussels: two days on MySQL Community Edition before FOSDEM. Perconians will be
-  there.'
+  Brussels: two days on MySQL Community Edition before FOSDEM. Peter Zaitsev talks
+  about fitting more MySQL data into RAM.'
 layout: single
 # Hand-written copy; keep jira for related talks. sync: skip blocks events_publish overwrite.
 sync: skip
 jira: SPEAK-3137
-speakers: []
+speakers:
+- peter_zaitsev
 date: '2027-01-28'
 event_date_end: '2027-01-29'
 EventDate: January 28–29, 2027
@@ -34,8 +35,18 @@ images:
 - 📍 **ICAB Incubator, Rue des Pères Blancs 4, Brussels**
 - 🔗 **Event page:** [mysql.com](https://www.mysql.com/news-and-events/events/mysql-belgian-days-2027/)
 
-The speaker lineup and agenda will be announced as talks are confirmed. Register in advance.
+The agenda isn't published yet. Registration is required, so sign up on the event page before you come.
 
-Perconians will be at MySQL Belgian Days. Percona talks will be listed here once they are confirmed.
+## Percona talks
 
-On the weekend we move on to [FOSDEM 2027](/events/2027-fosdem/), where Percona has a stand.
+### Cheating to Get More Data into RAM
+
+**Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/) · Time and room to be announced
+
+Your dataset keeps growing, and more RAM isn't in the budget. Peter goes through the ways to fit more of it in memory anyway: InnoDB compression, data types, index design, and buffer pool efficiency. For each one you get where it works, where it doesn't, and what it costs you in CPU.
+
+[Talk page](/talks/2027/2027-01-28-cheating-to-get-more-data-into-ram/)
+
+## After Belgian Days
+
+On the weekend we move on to [FOSDEM 2027](/events/2027-fosdem/), where Percona has a stand and several talks, including two in The M-ecosystem track on Sunday morning.

@@ -92,7 +92,9 @@ talks_tags:
 - developer-conference
 - eBPF
 - english
+- free-software
 - infrastructure
+- mysql
 - open-source
 - software
 - spanish
@@ -100,8 +102,8 @@ talks_tags:
 - video
 - web
 posts_count: 0
-events_count: 47
-talks_count: 78
+events_count: 48
+talks_count: 80
 contributor_type:
 - speaker
 contributor_year:
