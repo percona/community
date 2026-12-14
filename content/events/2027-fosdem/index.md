@@ -45,7 +45,7 @@ Percona is a [FOSDEM 2027 sponsor](https://fosdem.org/2027/support/sponsors/#per
 
 ## Percona talks
 
-Two of the talks are in The M-ecosystem track on Sunday. Days, times, and rooms for the rest will be added here once the schedule has them.
+Two MySQL talks share one room on Sunday, January 31: Peter Zaitsev opens The M-ecosystem track in UD2.218A at 09:07, and Yura Sorokin follows at 11:55. If MySQL is your thing, that room is a good place to spend the morning. Days and times for the other talks will be added once the schedule has them.
 
 ### Networking Observability Essentials - How to Know if the Network is at Fault with eBPF
 
@@ -59,7 +59,7 @@ When a service slows down, the network is often the cause, not the application. 
 
 **Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/) · The M-ecosystem · Sunday, January 31, 09:07, UD2.218A
 
-MySQL is over 30 years old and still everywhere, but a large installed base is not the same as a growing ecosystem. Peter looks at what Oracle, MariaDB, Percona Server, VillageSQL, and AliSQL are doing, what is changing around the database, and what the community needs to do next.
+MySQL is over 30 years old and still everywhere, but a large installed base is not the same as a growing ecosystem. Peter looks at what Oracle, MariaDB, Percona Server for MySQL, VillageSQL, and AliSQL are doing, what's changing around the database itself, and what the community has to do next to keep it growing.
 
 [Talk page](/talks/2027/2027-01-31-the-state-of-the-mysql-ecosystem/)
 
@@ -67,7 +67,7 @@ MySQL is over 30 years old and still everywhere, but a large installed base is n
 
 **Speaker:** [Yura Sorokin](/contributors/yura_sorokin/) · The M-ecosystem · Sunday, January 31, 11:55, UD2.218A
 
-Percona Binlog Server is a new GPL-2.0 tool that streams binary logs to local disk or S3-compatible storage and can serve them back to replicas. Yura covers the architecture and real scenarios: continuous archiving for PITR, long binlog retention, offloading the primary, and rebuilding replicas after old binlogs are purged.
+If your PITR still depends on `mysqlbinlog --read-from-remote-server` and a few glue scripts, this one is for you. Percona Binlog Server is a new open source (GPL-2.0) tool that streams binlogs to local disk or S3-compatible storage and serves them back to replicas over the MySQL protocol. Yura walks through the architecture, then the scenarios: continuous archiving, long binlog retention without growing the primary's disk, cross-region DR relays, and rebuilding a replica after the primary has purged its binlogs.
 
 [Talk page](/talks/2027/2027-01-31-replicate-from-the-archive-percona-binlog-server-as-a-mysql-replication-source/)
 
