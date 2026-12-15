@@ -1,15 +1,16 @@
 ---
 id: SPEAK-3488
 jira: SPEAK-3488
+sync: skip
 title: Testing MattX with ForgeJo and CDViz
 layout: single
 speakers:
 - kris_buytaert
-talk_url: https://fosdem.org/2027/
+talk_url: https://fosdem.org/2027/schedule/event/fosdem-2027-10589-testing-mattx-with-the-forgejo-and-cdviz/
 presentation_date: '2027-01-30'
 presentation_date_end: ''
-presentation_time: ''
-room: Testing and Continuous Delivery
+presentation_time: '14:00'
+room: H.1308 (Rolin)
 talk_year: '2027'
 event: FOSDEM 2027
 event_jira: SPEAK-2961

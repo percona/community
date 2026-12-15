@@ -1,15 +1,18 @@
 ---
 id: SPEAK-3493
 jira: SPEAK-3493
+sync: skip
+aliases:
+- /talks/2027/2027-01-30-fips-jitterentropy-and-a-queue-of-database-clients/
 title: FIPS, jitterentropy, and a queue of database clients
 layout: single
 speakers:
 - jean_da_silva
-talk_url: https://fosdem.org/2027/
-presentation_date: '2027-01-30'
+talk_url: https://fosdem.org/2027/schedule/event/fosdem-2027-13502-fips-jitterentropy-and-a-queue-of-database-clients/
+presentation_date: '2027-01-31'
 presentation_date_end: ''
-presentation_time: ''
-room: Kernel Devroom
+presentation_time: 09:00
+room: UA2.114 (Baudoux)
 talk_year: '2027'
 event: FOSDEM 2027
 event_jira: SPEAK-2961
@@ -22,7 +25,7 @@ talk_tags: []
 slides: ''
 video: ''
 images:
-- talks/2027/2027-01-30-fips-jitterentropy-and-a-queue-of-database-clients.png
+- talks/2027/2027-01-31-fips-jitterentropy-and-a-queue-of-database-clients.png
 ---
 A database restarted, its clients reconnected all at once, and it took hours to recover. One node filled up with more than 7,000 sockets in CLOSE-WAIT, and some TLS handshakes took minutes to complete. The only node in the replica set without a FIPS kernel recovered normally. On one FIPS node, about 85% of the database's CPU cycles went into getrandom() during TLS handshakes, and the reseeds behind those calls ran jitterentropy.
 

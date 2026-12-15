@@ -1,15 +1,16 @@
 ---
 id: SPEAK-3492
 jira: SPEAK-3492
+sync: skip
 title: MattX, the openMosix revival
 layout: single
 speakers:
 - kris_buytaert
-talk_url: https://fosdem.org/2027/
+talk_url: https://fosdem.org/2027/schedule/event/fosdem-2027-10588-mattx-the-openmosix-revival/
 presentation_date: '2027-01-30'
 presentation_date_end: ''
-presentation_time: ''
-room: HPC and Big Data
+presentation_time: '13:00'
+room: UB5.230
 talk_year: '2027'
 event: FOSDEM 2027
 event_jira: SPEAK-2961

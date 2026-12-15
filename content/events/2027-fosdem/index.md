@@ -46,11 +46,11 @@ Percona is a [FOSDEM 2027 sponsor](https://fosdem.org/2027/support/sponsors/#per
 
 ## Percona talks
 
-Two MySQL talks share one room on Sunday, January 31: Peter Zaitsev opens The M-ecosystem track in UD2.218A at 09:07, and Yura Sorokin follows at 11:55. If MySQL is your thing, that room is a good place to spend the morning. Days and times for the other talks will be added once the schedule has them.
+Saturday is about infrastructure: Kris Buytaert on MattX at 13:00 and 14:00, Evgeniy Patlan on build provenance at 15:00, and Peter Zaitsev on network observability at 16:10. On Sunday morning, Jean da Silva opens the Kernel devroom at 09:00, and two MySQL talks share UD2.218A: Peter opens The M-ecosystem track at 09:07, and Yura Sorokin follows at 11:55.
 
 ### Networking Observability Essentials - How to Know if the Network is at Fault with eBPF
 
-**Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/)
+**Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/) · Network · Saturday, January 30, 16:10, UB5.132
 
 When a service slows down, the network is often the cause, not the application. Peter covers the networking observability basics you need to tell the two apart, and how eBPF gives you visibility into what the network is actually doing.
 
@@ -74,15 +74,15 @@ If your PITR still depends on `mysqlbinlog --read-from-remote-server` and a few 
 
 ### FIPS, jitterentropy, and a queue of database clients
 
-**Speaker:** [Jean da Silva](/contributors/jean_da_silva/) · Kernel devroom
+**Speaker:** [Jean da Silva](/contributors/jean_da_silva/) · Kernel devroom · Sunday, January 31, 09:00, UA2.114 (Baudoux)
 
 A database restart, a reconnect storm, and thousands of sockets stuck in CLOSE-WAIT, but only on the FIPS nodes. Jean follows the investigation with perf and strace from the symptom down to `jent_measure_jitter()` in the kernel.
 
-[Talk page](/talks/2027/2027-01-30-fips-jitterentropy-and-a-queue-of-database-clients/)
+[Talk page](/talks/2027/2027-01-31-fips-jitterentropy-and-a-queue-of-database-clients/)
 
 ### MattX, the openMosix revival
 
-**Speaker:** [Kris Buytaert](/contributors/kris_buytaert/) · HPC and Big Data
+**Speaker:** [Kris Buytaert](/contributors/kris_buytaert/) · HPC and Big Data · Saturday, January 30, 13:00, UB5.230
 
 openMosix let processes migrate across a cluster, then stalled before the 2.6 kernel. Two of its original team members are bringing it back as MattX. Kris shows where the project is today and how the EESSI demo suite helped find and fix bugs.
 
@@ -90,7 +90,7 @@ openMosix let processes migrate across a cluster, then stalled before the 2.6 ke
 
 ### Testing MattX with ForgeJo and CDViz
 
-**Speaker:** [Kris Buytaert](/contributors/kris_buytaert/) · Testing and Continuous Delivery
+**Speaker:** [Kris Buytaert](/contributors/kris_buytaert/) · Testing and Continuous Delivery · Saturday, January 30, 14:00, H.1308 (Rolin)
 
 How a multi-distro, multi-cluster test suite running on ForgeJo took a mostly AI-generated kernel module from failing every test to passing them, and how CDViz fits into the workflow without tying it to one platform.
 

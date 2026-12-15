@@ -1,16 +1,17 @@
 ---
 id: SPEAK-3487
 jira: SPEAK-3487
+sync: skip
 title: Networking Observability Essentials - How to Know if the Network is at Fault
   with eBPF
 layout: single
 speakers:
 - peter_zaitsev
-talk_url: https://fosdem.org/2027/
+talk_url: https://fosdem.org/2027/schedule/event/fosdem-2027-12666-networking-observability-essentials-how-to-know-if-the-network-is-at-fault-with-ebpf/
 presentation_date: '2027-01-30'
 presentation_date_end: ''
-presentation_time: ''
-room: ''
+presentation_time: '16:10'
+room: UB5.132
 talk_year: '2027'
 event: FOSDEM 2027
 event_jira: SPEAK-2961
