@@ -17,7 +17,7 @@ events_category: ["Community", "Speaking", "Sponsorship"]
 
 [Percona Live Bay Area 2027](https://perconalive.com/) is May 11–13 at the Computer History Museum in Mountain View. Three days with the people who keep open source databases running in production: engineers, DBAs, SREs, and architects working on MySQL, PostgreSQL, MongoDB, MariaDB, Valkey, and Kubernetes.
 
-## When & where
+## When and where
 
 - **May 11–13, 2027**
 - **Computer History Museum**, 1401 N. Shoreline Blvd, Mountain View, California

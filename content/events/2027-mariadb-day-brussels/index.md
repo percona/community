@@ -33,7 +33,7 @@ images:
 - 📍 **Silversquare Delta, Av. Arnaud Fraiteur 15/23, Ixelles, Brussels**
 - 🔗 **Event page:** [cloomba.com](https://cloomba.com/e/mariadb-day-brussels-2027)
 
-The call for papers is open until December 13, 2026. Registration is on the event page.
+The call for papers closed on December 13, 2026. Registration is on the event page.
 
 Perconians will be at MariaDB Day. Percona talks will be listed here once they are confirmed.
 
