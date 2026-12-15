@@ -102,7 +102,7 @@ talks_tags:
 - video
 - web
 posts_count: 0
-events_count: 48
+events_count: 49
 talks_count: 80
 contributor_type:
 - speaker

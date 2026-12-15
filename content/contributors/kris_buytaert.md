@@ -30,7 +30,7 @@ events_tags:
 talks_tags:
 - Video
 posts_count: 0
-events_count: 4
+events_count: 5
 talks_count: 7
 contributor_type:
 - speaker
