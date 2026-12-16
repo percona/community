@@ -17,6 +17,7 @@ aliases:
 - /authors/puneet_kala/
 contributor_status:
 - staff
+status: current
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
 - Community
@@ -47,12 +48,13 @@ talks_tags:
 - Tech
 - software-development
 posts_count: 3
-events_count: 1
-talks_count: 1
+events_count: 2
+talks_count: 2
 contributor_type:
 - author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2020'
 ---
