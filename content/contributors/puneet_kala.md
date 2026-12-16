@@ -3,6 +3,7 @@ name: puneet_kala
 name_pronunciation: puneet_kala
 fullname: Puneet Kala
 fullname_pronounciation: Puneet Kala
+job: Head of MongoDB Product & Engineering @ Percona
 tagline: null
 social:
   facebook: null
