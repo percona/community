@@ -13,28 +13,38 @@ social:
   website: https://bsky.app/profile/pgstef.bsky.social
 images:
 - contributors/stefan_fercot.jpg
-status: current
 contributor_status:
 - staff
+status: current
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
-- PostgreSQL
-blog_tags: []
-events_tags:
 - Community
+- PostgreSQL
+blog_tags:
+- Community
+- Conferences
+- Contributions
+- PostgreSQL
+- pgBackRest
+- pgstef
+events_tags:
+- Event
 - Events
-- PostgreSQL
+- opensource
+- speaking
 talks_tags:
-- PostgreSQL
-posts_count: 0
-events_count: 1
-talks_count: 1
+- backup
+- pgBackRest
+posts_count: 2
+events_count: 2
+talks_count: 2
 contributor_type:
+- author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 ---
-
 Stefan Fercot is a Senior Software Engineer at Percona, working on PostgreSQL and its ecosystem as part of Percona's PostgreSQL Engineering team, with a primary focus on pgBackRest development and upstream open-source contributions.
 
 As a long-time pgBackRest contributor, Stefan has a particular interest in backup tools, disaster recovery procedures and high-availability architectures. He is also Vice-Treasurer of PostgreSQL Europe, reflecting his active involvement in the PostgreSQL community.
