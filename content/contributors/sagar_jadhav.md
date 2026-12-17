@@ -21,14 +21,18 @@ contributor_status:
 contributor_tag:
 - PostgreSQL
 blog_tags: []
-events_tags: []
+events_tags:
+- Event
+- opensource
+- speaking
 talks_tags: []
 posts_count: 0
-events_count: 0
-talks_count: 2
+events_count: 1
+talks_count: 3
 contributor_type:
 - speaker
 contributor_year:
+- '2027'
 - '2025'
 - '2024'
 ---
