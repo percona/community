@@ -10,7 +10,7 @@ tagline: MySQL, Oracle and PostgreSQL migrations across AWS and OCI
 social:
   facebook: null
   github: https://github.com/dbafurushima
-  linkedin: null
+  linkedin: https://www.linkedin.com/in/carlos-furushima-b0a7b63a0/
   twitter: https://x.com/CarlosYakithi
   website: https://furushima.com.br/en/
 images:
