@@ -3,7 +3,7 @@ name: arunjith_aravindan
 name_pronunciation: arunjith_aravindan
 fullname: Arunjith Aravindan
 fullname_pronounciation: Arunjith Aravindan
-job: null
+job: "Sr. DBA, MySQL"
 tagline: Senior MySQL DBA, Percona
 social:
   facebook: null
@@ -13,8 +13,10 @@ social:
   website: null
 images:
 - contributors/arunjith_aravindan.jpeg
+status: current
 contributor_status:
 - staff
+
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
 - MySQL
