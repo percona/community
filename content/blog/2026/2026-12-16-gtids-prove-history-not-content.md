@@ -33,11 +33,15 @@ If a stored routine fails right after the upgrade, we can investigate the versio
 
 In the first stage we use **Amazon RDS Blue/Green Deployments**. In the second, the two services have independent controls. It is up to the database administrator (DBA) to coordinate the channels, the accounts, the proof of convergence and the release of writes. The Green of the first stage becomes the Blue of the second.
 
+In the second stage RDS does not replicate to HeatWave directly. An intermediate MySQL server, the **relay**, sits between them. A relay is worth its cost when the target already has its own history, when its high availability must stay on during the load, and when you need control over the starting point and the way back. The forward path has two hops: RDS → relay starts at the RDS binlog file and position that match the initial copy, and relay → HeatWave uses GTID auto-positioning. After the cutover the chain runs in reverse, HeatWave → relay by GTID and relay → RDS by file and position, and that reverse chain is the way back.
+
+Why mix the two methods? A binlog file and position only mean something on the server that wrote them. Files with the same name on different servers have unrelated offsets, and after a switchover the writer is a different server with its own binlog. A GTID keeps its meaning on every hop. That is why every check below compares GTID sets, even on the hops that are positioned by file and position.
+
 ## Inside the relay, and proving the content
 
 So far we have treated the relay as one link in the chain. Now we open it up. It is the only piece of the path that belongs entirely to the DBA: the source follows RDS rules, the target follows the managed service's rules, and the relay follows ours. That is why the controls live there. It is also where a small slip has the most expensive effect.
 
-> **Three ideas in this section**
+> **Three ideas to keep from this part**
 >
 > - A replication filter does not delete GTIDs: it empties them. The history stays complete; the content does not.
 > - One forgotten write on the relay can make the rollback math impossible to close.
@@ -47,7 +51,7 @@ So far we have treated the relay as one link in the chain. Now we open it up. It
 
 Think of the relay as a server with no life of its own. Everything it publishes must have come from a source, with the original GTID. It serves no application, keeps no local business data, and decides nothing on its own. The settings below turn that contract into configuration.
 
-![contrato](blog/2026/12/rds-mysql-heatwave-blue-green-13-relay-contract.png)
+![The relay between the source and the next hop: receiver, relay log, applier and binlog, with its four rules](blog/2026/12/rds-mysql-heatwave-blue-green-13-relay-contract.png)
 
 | Setting | Value | Why |
 |---|---|---|
@@ -100,7 +104,7 @@ In this design we used one narrow, automated exception. The channel may be unblo
 
 The MySQL documentation is explicit: filters apply to the transaction data, not to the GTID. When a replica discards a transaction, it records the identifier followed by an empty transaction containing only `BEGIN` and `COMMIT`. With the binlog enabled, that empty transaction also flows to the next hop.
 
-![vazio](blog/2026/12/rds-mysql-heatwave-blue-green-14-empty-transaction.png)
+![Transaction 102 is filtered and reaches the target as an empty BEGIN/COMMIT, so both GTID histories match](blog/2026/12/rds-mysql-heatwave-blue-green-14-empty-transaction.png)
 
 The history on both sides is now identical, but transaction 102 changed rows only on the source. In this example that is intended, because the audit table is out of scope. The risk appears when a filter discards something that should have passed. The GTID set still says everything arrived.
 
@@ -132,7 +136,7 @@ The reverse case exists too. A relay with local GTIDs has a different history fr
 
 A comparison only makes sense when every copy represents the same logical point. The protocol we used has three steps and a verdict.
 
-![prova](blog/2026/12/rds-mysql-heatwave-blue-green-15-content-proof.png)
+![Three-step content proof: freeze, check and compare, with an equal, divergent or inconclusive verdict](blog/2026/12/rds-mysql-heatwave-blue-green-15-content-proof.png)
 
 1. **Freeze.** On the relay, stop only the inbound channel's applier with `STOP REPLICA SQL_THREAD FOR CHANNEL`. The receiver keeps downloading events into the relay log, so the source doesn't purge history out from under us while we compare. The target catches up to the relay, and a reference replica of the source is positioned at the same set.
 2. **Check.** Read `@@GLOBAL.gtid_executed` on all three servers. The difference in each direction must be empty, except for the declared local set. Don't trust the `UNTIL` clause used to stop a replica on its own: check the executed set after it has stopped.
@@ -165,9 +169,19 @@ SELECT CONCAT_WS('#', 'a', NULL, 'b') AS first_value,
 
 The first two return `a#b` and the third returns `NULL`. Avoid `CHECKSUM TABLE` across different servers: the documentation warns that its value depends on the table's row format. A 32-bit summary can also collide, though rarely. For stronger proof, compare divergent ranges row by row or use a wider hash function.
 
+### Why not pt-table-checksum or pt-table-sync?
+
+Chunked checksums are also how `pt-table-checksum` works. The difference is where the queries run: the tool runs them on the source and lets them replicate, so each replica computes its own result. Three documented properties of the tool collide with this chain:
+
+- **It needs statement-based replication.** The Percona documentation says checksums "will not replicate past any replicas using row-based replication that are sources for further replicas". Our relay is exactly that: `binlog_format = ROW` with `log_replica_updates`. HeatWave would receive the relay's results as rows instead of computing its own.
+- **It refuses to run when replicas have replication filters.** `--check-replication-filters` is on by default, and the relay has explicit per-channel filters.
+- **It writes on the source.** The checksum table lives on the source and replicates. In this design every new source GTID is something the rollback check must account for, and if the checksum table is outside the replicated scope, its writes reach the target as empty transactions: the same "same GTIDs, different data" pattern this post is about.
+
+`pt-table-sync` was ruled out for a simpler reason. To fix a replica it always makes the changes on the replication source. During the switchover, writes are closed on purpose, and anything written on the source becomes one more transaction the way back must carry. So we ran the same read-only query on every server, at a frozen GTID set, and repaired nothing automatically. In a chain with no row-based intermediate source and no filters, these limitations do not apply. For MySQL 8.4, use Percona Toolkit 3.7.0 or later, the release that added 8.4 support.
+
 The verdict has three states: **equal**, **divergent** or **inconclusive**. An interrupted read, an unread range, or a change in the server being measured produces inconclusive, and inconclusive never counts as equal. On a highly available target, the primary member can change during maintenance. Identify the target by its group and check which member answered each read.
 
-The full comparison has a limit: it proves the past up to the frozen point. Later transactions are covered by the switchover's GTID and marker certification. One proof covers content up to the marker; the other covers history after it.
+The full comparison has a limit: it proves the past up to the frozen point. Transactions after it are covered at the switchover by two checks. The first compares GTID sets. The second is a *marker*: a row committed in a replicated control table on the source and read back on the target. The GTID check proves history; the marker proves the chain is really delivering in-scope rows end to end, because a filter that drops its table would keep it from ever arriving.
 
 ### The minimum relay dashboard
 
@@ -187,7 +201,7 @@ End-to-end lag deserves emphasis. Every hop can show zero lag while a stopped ch
 
 Imagine the relay ran a local administrative transaction before the rollback position was recorded. HeatWave knows that transaction's identifier. RDS started reading the relay after it. If we require RDS to contain every identifier HeatWave knows, we may wait forever for an event that will never pass through that channel.
 
-![fronteira](blog/2026/12/rds-mysql-heatwave-blue-green-10-boundary.png)
+![RDS starts at T47 and receives T47 to T49; a local relay event before the mark is never resent](blog/2026/12/rds-mysql-heatwave-blue-green-10-boundary.png)
 
 One way to structure the proof is to record HeatWave's set right before writes open, called initial H here. When deciding to go back, we suspend new writes and capture final H. We compute the difference between final H and initial H and classify the events by scope. For each due transaction, we confirm it is present on the relay and on RDS. This calculation assumes the earlier base was reconciled and that no in-scope commit fell outside the marks.
 
