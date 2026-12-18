@@ -19,6 +19,7 @@ aliases:
 - /speakers/marco_tusa/
 contributor_status:
 - staff
+status: current
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
 - Kubernetes
@@ -29,15 +30,18 @@ events_tags:
 - Featured
 - Promo
 - fosdem
+- opensource
 talks_tags:
+- DuckDB
 - Open Source
 - Video
 posts_count: 0
-events_count: 3
-talks_count: 2
+events_count: 4
+talks_count: 3
 contributor_type:
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2025'
 - '2023'

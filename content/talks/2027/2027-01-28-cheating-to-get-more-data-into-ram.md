@@ -1,15 +1,16 @@
 ---
 id: SPEAK-3551
 jira: SPEAK-3551
+sync: skip
 title: Cheating to Get More Data into RAM
 layout: single
 speakers:
 - peter_zaitsev
-talk_url: https://www.mysql.com/news-and-events/events/mysql-belgian-days-2027/
+talk_url: https://sessionize.com/api/v2/5fn11w3x/view/Sessions
 presentation_date: '2027-01-28'
 presentation_date_end: ''
-presentation_time: ''
-room: ''
+presentation_time: '14:00'
+room: Room 2
 talk_year: '2027'
 event: MySQL Belgian Days 2027
 event_jira: SPEAK-3137

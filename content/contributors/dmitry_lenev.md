@@ -37,11 +37,12 @@ talks_tags:
 - Slides
 - Video
 posts_count: 0
-events_count: 4
-talks_count: 1
+events_count: 5
+talks_count: 2
 contributor_type:
 - speaker
 contributor_year:
+- '2027'
 - '2025'
 - '2023'
 ---
