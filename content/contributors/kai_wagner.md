@@ -23,6 +23,7 @@ contributor_status:
 - staff
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
+- Community
 - Kubernetes
 - MySQL
 - PMM
@@ -35,6 +36,7 @@ blog_tags:
 - Engineering
 - Events
 - FOSDEM
+- Jira
 - Mailing Lists
 - Meetup
 - Open Source
@@ -47,8 +49,10 @@ blog_tags:
 - pg_zsolt
 events_tags:
 - Event
+- Events
 - Featured
 - Hacktoberfest
+- Opensource
 - PG
 - Postgres
 - Stream
@@ -59,13 +63,14 @@ events_tags:
 - sponsorship
 talks_tags:
 - Slides
-posts_count: 8
-events_count: 8
-talks_count: 7
+posts_count: 9
+events_count: 11
+talks_count: 8
 contributor_type:
 - author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2025'
 - '2024'
