@@ -21,6 +21,7 @@ contributor_status:
 - staff
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
+- AI
 - Community
 - Kubernetes
 - MySQL
@@ -38,11 +39,12 @@ talks_tags:
 - DuckDB
 - Video
 posts_count: 0
-events_count: 4
-talks_count: 2
+events_count: 5
+talks_count: 3
 contributor_type:
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 - '2025'
 - '2021'
