@@ -1,0 +1,13 @@
+{{/* Talks linked to an event page: same keys as events/related-talks.html (event_jira, else event title). */}}
+{{- $jira := printf "%s" (.Params.jira | default "") -}}
+{{- $talks := slice -}}
+{{- if eq .Section "events" -}}
+  {{- $all := where site.RegularPages "Section" "talks" -}}
+  {{- if $jira -}}
+    {{- $talks = where $all "Params.event_jira" $jira -}}
+  {{- end -}}
+  {{- if eq (len $talks) 0 -}}
+    {{- $talks = where (where $all "Params.event" .Title) "Params.event_jira" "in" (slice nil "") -}}
+  {{- end -}}
+{{- end -}}
+{{- return $talks -}}

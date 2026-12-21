@@ -6,7 +6,7 @@
 <meta name="twitter:card" content="summary"/>
 {{- end -}}
 <meta name="twitter:title" content="{{ if (ne .Title "")}}{{ .Title }} | {{ end}}{{ .Site.Title }}"/>
-<meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end -}}"/>
+<meta name="twitter:description" content="{{ partial "seo/description.html" . }}"/>
 {{ with .Site.Params.Social.twitter -}}
     <meta name="twitter:site" content="@{{ . }}"/>
 {{ end -}}
