@@ -21,7 +21,7 @@ events_year: ["2027"]
 events_tag: ["Community", "PostgreSQL", "Kubernetes", "Online", "Unplugged"]
 events_category: ["Speaking", "Community"]
 images:
-- events/2027-open-source-unplugged-live-january/cover.jpg
+- events/2027-open-source-unplugged-live-january/announcement.jpg
 ---
 Open Source Unplugged is back, now live. It's an informal chat with Percona engineers, online and open to everyone. One slide, no script, and your questions drive the conversation. Bring your coffee, ideas, and war stories.
 
