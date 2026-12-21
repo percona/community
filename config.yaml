@@ -19,6 +19,8 @@ params:
   images:
     - hub/home/cover.jpg
 buildFuture: true
+# Lastmod (sitemap, og, blog JSON-LD) comes from the last commit, not from the event date.
+enableGitInfo: true
 taxonomies:
   tag: tags
   category: categories

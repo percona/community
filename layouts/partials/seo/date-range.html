@@ -1,0 +1,16 @@
+{{/* "March 2–5, 2027" from .Date and event_date_end. An end before the start is ignored. */}}
+{{- $s := .Date -}}
+{{- $out := $s.Format "January 2, 2006" -}}
+{{- with .Params.event_date_end -}}
+  {{- $e := time . -}}
+  {{- if gt ($e.Format "2006-01-02") ($s.Format "2006-01-02") -}}
+    {{- if ne $e.Year $s.Year -}}
+      {{- $out = printf "%s – %s" $out ($e.Format "January 2, 2006") -}}
+    {{- else if ne $e.Month $s.Month -}}
+      {{- $out = printf "%s – %s" ($s.Format "January 2") ($e.Format "January 2, 2006") -}}
+    {{- else -}}
+      {{- $out = printf "%s–%s" ($s.Format "January 2") ($e.Format "2, 2006") -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

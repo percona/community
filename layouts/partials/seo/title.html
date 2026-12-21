@@ -1,0 +1,45 @@
+{{/*
+  Text for <title>. Front matter `seo_title` wins and is used as is.
+  - Conference pages with linked talks: "PGConf India 2027: Percona Talks & Speakers".
+  - Taxonomy pages: say what is listed, so "MySQL" talks, events, and contributors differ.
+*/}}
+{{- $title := .Title | plainify | htmlUnescape -}}
+{{- $out := "" -}}
+{{- if .IsHome -}}
+  {{- $out = site.Title -}}
+{{- else if .Params.seo_title -}}
+  {{- $out = .Params.seo_title -}}
+{{- else -}}
+  {{- $terms := dict
+    "talk_tags" "Talks" "talk_year" "Talks"
+    "events_tag" "Events" "events_year" "Events" "events_category" "Events"
+    "contributor_tag" "Contributors" "contributor_year" "Contributors"
+    "contributor_status" "Contributors"
+    "categories" "Blog Posts" -}}
+  {{- $lists := dict
+    "talk_tags" "Talks by Topic" "talk_year" "Talks by Year"
+    "events_tag" "Events by Topic" "events_year" "Events by Year" "events_category" "Events by Category"
+    "contributor_tag" "Contributors by Topic" "contributor_year" "Contributors by Year"
+    "contributor_type" "Contributors by Type" "contributor_status" "Contributors by Status"
+    "categories" "Blog Categories" -}}
+  {{- if and (eq .Kind "term") (eq .Data.Plural "contributor_type") -}}
+    {{- $title = $title | inflect.Pluralize -}}
+  {{- else if eq .Kind "term" -}}
+    {{- $noun := index $terms .Data.Plural | default "" -}}
+    {{- if and $noun (not (hasSuffix (lower $title) (lower $noun))) -}}
+      {{- $title = printf "%s %s" $title $noun -}}
+    {{- end -}}
+  {{- else if eq .Kind "taxonomy" -}}
+    {{- $title = index $lists .Data.Plural | default $title -}}
+  {{- else if and (eq .Section "events") .IsPage (or .Params.event_url .Params.jira) -}}
+    {{- /* Skip Percona's own events and single-session titles ("Topic: subtitle - Speaker"). */ -}}
+    {{- if and (not (findRE `(?i)percona|:|–|—| - ` $title 1)) (le (strings.RuneCount $title) 45) (gt (len (partial "seo/event-talks.html" .)) 0) -}}
+      {{- $out = printf "%s: Percona Talks & Speakers" $title -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $out -}}
+    {{- $out = site.Title -}}
+    {{- with $title -}}{{- $out = printf "%s | %s" (. | truncate 60) site.Title -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($out | plainify | htmlUnescape) -}}

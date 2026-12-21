@@ -36,6 +36,7 @@ Guidance for AI coding agents working in [percona/community](https://github.com/
 - Prefer minimal diffs; match existing partials and SCSS.
 - Community tone: engineer-to-engineer, not marketing. See `.cursor/rules/` and `.cursor/skills/` when present.
 - Brand colors via SCSS tokens — primary purple `#653DF4`.
+- Page `<title>` and meta description come from `layouts/partials/seo/`. To override the title, set `seo_title` in front matter; for the description, write a sentence in `description`.
 - Do not commit secrets. Do not force-push `main`.
 
 ## Content workflows (agents)

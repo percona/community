@@ -1,0 +1,52 @@
+{{/*
+  Plain-text page description for <meta>, Open Graph, Twitter, and Event JSON-LD.
+  Rewrites the generated "Title · 2027-03-02 – 2027-03-05 · City · 2 talks from Percona"
+  as a sentence, and fills pages that have neither description nor summary.
+*/}}
+{{- $d := .Description | default "" -}}
+{{- if and (eq .Section "events") (findRE ` · \d{4}-\d{2}-\d{2}` $d 1) -}}
+  {{- $tail := index (last 1 (split $d " · ")) 0 -}}
+  {{- $lead := printf "%s, %s" .Title (partial "seo/date-range.html" .) -}}
+  {{- with .Params.event_location -}}{{- $lead = printf "%s, %s" $lead . -}}{{- end -}}
+  {{- $talks := partial "seo/event-talks.html" . -}}
+  {{- if findRE `(?i)talks? from Percona$` $tail 1 -}}
+    {{- $tail = "" -}}
+    {{- if gt (len $talks) 0 -}}
+      {{- $names := slice -}}
+      {{- range first 3 $talks -}}{{- $names = $names | append .Title -}}{{- end -}}
+      {{- $tail = printf "Percona talk%s: %s" (cond (eq (len $talks) 1) "" "s") (delimit $names "; ") -}}
+    {{- end -}}
+  {{- else if or (findRE `^\d{4}-\d{2}-\d{2}` $tail 1) (eq $tail (.Params.event_location | default "")) -}}
+    {{- $tail = "" -}}
+  {{- end -}}
+  {{- $d = printf "%s." $lead -}}
+  {{- with $tail -}}{{- $d = printf "%s %s%s" $d (strings.FirstUpper .) (cond (gt (len (findRE `[.?!]$` . 1)) 0) "" ".") -}}{{- end -}}
+{{- else if not $d -}}
+  {{- if .IsPage -}}{{- $d = .Summary | plainify | strings.TrimSpace -}}{{- end -}}
+  {{- if not $d -}}
+    {{- if and .IsPage (eq .Section "talks") -}}
+      {{- $names := slice -}}
+      {{- range .Params.speakers -}}
+        {{- with site.GetPage (printf "/contributors/%s" .) -}}{{- $names = $names | append (.Params.fullname | default .Title) -}}{{- end -}}
+      {{- end -}}
+      {{- $d = printf "%s: talk" .Title -}}
+      {{- if gt (len $names) 0 -}}{{- $d = printf "%s by %s" $d (delimit $names ", " " and ") -}}{{- end -}}
+      {{- with .Params.event -}}{{- $d = printf "%s at %s" $d . -}}{{- end -}}
+      {{- with .Params.presentation_date -}}{{- $d = printf "%s, %s" $d (time.Format "January 2, 2006" .) -}}{{- end -}}
+      {{- $d = printf "%s." $d -}}
+    {{- else if and .IsPage (eq .Section "contributors") -}}
+      {{- $d = printf "%s on Percona Community: profile, talks, and blog posts." (.Params.fullname | default .Title) -}}
+    {{- else if in (slice "term" "taxonomy") .Kind -}}
+      {{- $about := "" -}}
+      {{- if hasPrefix .Data.Plural "talk_" -}}{{- $about = "with speakers, slides, and recordings" -}}
+      {{- else if hasPrefix .Data.Plural "events_" -}}{{- $about = "with dates, locations, and speakers" -}}
+      {{- else if hasPrefix .Data.Plural "contributor_" -}}{{- $about = "with their blog posts and talks" -}}
+      {{- else if eq .Data.Plural "categories" -}}{{- $about = "by Percona engineers and community authors" -}}
+      {{- end -}}
+      {{- $d = strings.TrimSpace (printf "%s on Percona Community %s" (index (split (partial "seo/title.html" .) " | ") 0) $about) | printf "%s." -}}
+    {{- else -}}
+      {{- $d = site.Params.description | default "" -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (replaceRE `\s+` " " ($d | plainify | htmlUnescape) | strings.TrimSpace) -}}

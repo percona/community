@@ -1,6 +1,8 @@
 {{/*
   Schema.org Event JSON-LD for Google Search event rich results.
-  Covers organizer, location (with address), endDate, performer, and offers.
+  Only states what the page knows: organizer comes from front matter or is Percona for
+  Percona-run events; ticket price and unknown venues are left out.
+  Dates without a start time are written as plain dates (no fake midnight).
 */}}
 {{- if .PublishDate.IsZero -}}
   {{- return -}}
@@ -22,9 +24,16 @@
 {{- end -}}
 
 {{- $startDate := .PublishDate -}}
-{{- $endDate := .Params.EventEndDate | default .Params.event_end_date -}}
+{{- $dateOnly := eq ($startDate.Format "15:04:05") "00:00:00" -}}
+{{- $oneDay := time.ParseDuration (cond $dateOnly "0h" "24h") -}}
+{{- $endDate := .Params.EventEndDate | default .Params.event_end_date | default .Params.event_date_end -}}
 {{- if $endDate -}}
   {{- $endDate = time $endDate -}}
+  {{- if lt ($endDate.Format "2006-01-02") ($startDate.Format "2006-01-02") -}}
+    {{- $endDate = false -}}
+  {{- else if and (not $dateOnly) (lt $endDate.Unix $startDate.Unix) -}}
+    {{- $endDate = false -}}
+  {{- end -}}
 {{- end -}}
 
 {{- if not $endDate -}}
@@ -64,7 +73,7 @@
 
 {{- if not $endDate -}}
   {{- if eq .Params.layout "landing-day" -}}
-    {{- $endDate = $startDate.Add (time.ParseDuration "24h") -}}
+    {{- $endDate = $startDate.Add $oneDay -}}
   {{- else if eq .Params.layout "landing" -}}
     {{- $maxDate := $startDate -}}
     {{- range where .Pages "Params.layout" "landing-day" -}}
@@ -73,7 +82,7 @@
       {{- end -}}
     {{- end -}}
     {{- if gt $maxDate.Unix $startDate.Unix -}}
-      {{- $endDate = $maxDate.Add (time.ParseDuration "24h") -}}
+      {{- $endDate = $maxDate.Add $oneDay -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
@@ -82,11 +91,11 @@
   {{- if $isOnline -}}
     {{- $endDate = $startDate.Add (time.ParseDuration "1h") -}}
   {{- else -}}
-    {{- $endDate = $startDate.Add (time.ParseDuration "24h") -}}
+    {{- $endDate = $startDate.Add $oneDay -}}
   {{- end -}}
 {{- end -}}
 
-{{- $description := .Description | default .Summary | plainify -}}
+{{- $description := partial "seo/description.html" . -}}
 {{- $imageURL := "" -}}
 {{- with partial "page-share-image.html" . -}}
   {{- with .url -}}
@@ -94,8 +103,12 @@
   {{- end -}}
 {{- end -}}
 
-{{- $organizerName := .Params.event_organizer | default .Params.EventOrganizer | default "Percona Community" -}}
-{{- $organizerURL := .Params.event_organizer_url | default .Params.EventOrganizerURL | default "https://percona.community/" -}}
+{{- $organizerName := .Params.event_organizer | default .Params.EventOrganizer | default "" -}}
+{{- $organizerURL := .Params.event_organizer_url | default .Params.EventOrganizerURL | default "" -}}
+{{- if and (not $organizerName) (findRE `/events/(\d{4}-)?(percona-|podcasts/|streams-|engineering-meetings/|coh-|community-office-hours|unplugged-|open-source-unplugged)` .RelPermalink 1) -}}
+  {{- $organizerName = "Percona Community" -}}
+  {{- $organizerURL = "https://percona.community/" -}}
+{{- end -}}
 {{- $offerURL := .Params.registration_url | default .Params.event_url | default .Permalink -}}
 
 {{- $performers := slice -}}
@@ -124,19 +137,21 @@
   {{- end -}}
   {{- $address := dict "@type" "PostalAddress" -}}
   {{- $partCount := int (len $parts) -}}
+  {{- /* "Mountain View, California": the last part is a US state, not a country. */ -}}
+  {{- $lastPart := index $parts (sub $partCount 1) -}}
+  {{- $region := dict "addressCountry" $lastPart -}}
+  {{- if in (slice "California" "CA" "Texas" "Utah" "Nevada" "North Carolina" "New York" "Massachusetts" "Washington" "Oregon" "Colorado" "Illinois" "Missouri" "Georgia") $lastPart -}}
+    {{- $region = dict "addressRegion" $lastPart "addressCountry" "US" -}}
+  {{- end -}}
   {{- if eq $partCount 1 -}}
-    {{- $address = merge $address (dict "streetAddress" (index $parts 0)) -}}
+    {{- $address = merge $address (dict "addressLocality" (index $parts 0)) -}}
   {{- else if eq $partCount 2 -}}
-    {{- $address = merge $address (dict
-      "addressLocality" (index $parts 0)
-      "addressCountry" (index $parts 1)
-    ) -}}
+    {{- $address = merge $address (dict "addressLocality" (index $parts 0)) $region -}}
   {{- else if gt $partCount 2 -}}
     {{- $address = merge $address (dict
       "streetAddress" (delimit (first (sub $partCount 2) $parts) ", ")
       "addressLocality" (index $parts (sub $partCount 2))
-      "addressCountry" (index $parts (sub $partCount 1))
-    ) -}}
+    ) $region -}}
   {{- end -}}
   {{- $location = dict
     "@type" "Place"
@@ -144,11 +159,7 @@
     "address" $address
   -}}
 {{- else if in $eventsTag "In-Person" -}}
-  {{- $location = dict
-    "@type" "Place"
-    "name" "In-Person"
-    "address" (dict "@type" "PostalAddress" "streetAddress" "In-Person")
-  -}}
+  {{- /* Venue unknown: leave location out. */ -}}
 {{- else -}}
   {{- $location = dict
     "@type" "VirtualLocation"
@@ -156,27 +167,23 @@
   -}}
 {{- end -}}
 
+{{- $dateFormat := cond $dateOnly "2006-01-02" $iso8601 -}}
 {{- $schema := dict
   "@context" "https://schema.org"
   "@type" "Event"
   "name" .Title
-  "startDate" ($startDate.Format $iso8601)
-  "endDate" ($endDate.Format $iso8601)
+  "startDate" ($startDate.Format $dateFormat)
+  "endDate" ($endDate.Format $dateFormat)
   "url" .Permalink
-  "organizer" (dict
-    "@type" "Organization"
-    "name" $organizerName
-    "url" $organizerURL
-  )
-  "offers" (dict
-    "@type" "Offer"
-    "url" ($offerURL | absURL)
-    "price" "0"
-    "priceCurrency" "USD"
-    "availability" "https://schema.org/InStock"
-    "validFrom" ($startDate.Format $iso8601)
-  )
 -}}
+
+{{- with $organizerName -}}
+  {{- $organizer := dict "@type" "Organization" "name" . -}}
+  {{- with $organizerURL -}}
+    {{- $organizer = merge $organizer (dict "url" .) -}}
+  {{- end -}}
+  {{- $schema = merge $schema (dict "organizer" $organizer) -}}
+{{- end -}}
 
 {{- with $description -}}
   {{- $schema = merge $schema (dict "description" .) -}}
