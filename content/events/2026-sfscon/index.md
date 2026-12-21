@@ -22,6 +22,8 @@ events_category:
 - Speaking
 events_tag:
 - In-Person
+images:
+- events/2026-sfscon/card.png
 ---
 **SFSCON 2026** took place on **November 13–14, 2026** at **NOI Techpark, Via A. Volta 13/A** in Bolzano. Martin Visser gave two sessions on November 14.
 
