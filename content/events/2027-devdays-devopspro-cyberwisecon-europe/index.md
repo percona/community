@@ -8,6 +8,7 @@ layout: single
 sync: skip
 jira: SPEAK-3497
 speakers:
+- fabio_da_silva
 - laura_czajkowski
 - puneet_kala
 date: '2027-05-25'
@@ -54,3 +55,11 @@ Open source is critical infrastructure now, and its maintainers are expected to 
 Your team wants MongoDB on its own infrastructure: your keys, your access control, your choice of cloud and AI models. Puneet follows one platform team through the decisions that come with it: LDAP, encryption at rest and auditing, proving backups restore, keeping writes going during a migration, and adding vector search without a managed service. The tools are Percona Server for MongoDB, Percona Backup for MongoDB, Percona ClusterSync for MongoDB, and Percona Search for MongoDB. You leave with a reference architecture and a pre-migration checklist.
 
 [Talk page](/talks/2027/2027-05-26-run-mongodb-your-way-a-practical-open-source-stack-for-self-managed-deployments/)
+
+### Hosting Someone Else's App: Iframe Choreography in PMM
+
+**Speaker:** [Fábio Silva](/contributors/fabio_da_silva/)
+
+Percona Monitoring and Management (PMM) runs Grafana in an iframe, and users should still feel like they're in PMM: same theme, working navigation, still signed in. Fábio shows the CrossFrameMessenger that wraps postMessage into typed, promise-based calls, how timeouts and listeners are handled, and how PMM knows the iframe is ready to show. Useful if you embed a third-party tool, a legacy app, or another team's frontend.
+
+[Talk page](/talks/2027/2027-05-26-hosting-someone-else-s-app-iframe-choreography-in-pmm/)

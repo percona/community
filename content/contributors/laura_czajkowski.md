@@ -51,8 +51,8 @@ talks_tags:
 - linux
 - open-source
 posts_count: 4
-events_count: 4
-talks_count: 3
+events_count: 5
+talks_count: 4
 contributor_type:
 - author
 - speaker

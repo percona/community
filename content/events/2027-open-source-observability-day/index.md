@@ -8,6 +8,7 @@ jira: SPEAK-3501
 speakers:
 - peter_zaitsev
 - kris_buytaert
+- evgeniy_patlan
 date: '2027-02-03'
 event_url: https://osoday.com/
 event_location: Ghent
@@ -44,8 +45,18 @@ The program is practitioner talks, not vendor pitches. Expect case studies from 
 
 Have you debugged a slow query through a trace, cut your metrics bill in half, or moved a team off a proprietary stack? That's a talk. Lightning talks are 10 minutes, so a single good story is enough. [Submit before the end of December](https://osoday.com/call-for-papers).
 
+## Percona talk
+
+### Teach your telemetry to sleep
+
+**Speaker:** [Evgeniy Patlan](/contributors/evgeniy_patlan/) · time to be announced
+
+Detailed metrics and full tracing make an incident easy to explain afterwards, but paying for them through every calm hour is hard to justify. Evgeniy treats the choice of what to collect as a reinforcement learning problem: an agent picks a telemetry level for each service every five seconds and learns to turn detail up before an incident starts, not after. The approach comes from his PhD research on autonomous scaling of distributed databases.
+
+[Talk page](/talks/2027/2027-02-03-teach-your-telemetry-to-sleep/)
+
 ## Plan the week
 
 OSOD closes a full week of open source in Belgium: [MySQL Belgian Days](/events/2027-mysql-belgian-days/) on January 28–29, [FOSDEM](/events/2027-fosdem/) on January 30–31, and [CfgMgmtCamp](/events/2027-cfgmgmtcamp-2027-ghent/) on February 1–3 on the same Ghent campus.
 
-The speaker lineup comes out in January 2027, and we'll add the talks to this page then. If you only do one thing now, [register](https://osoday.com/register-2027) — places are limited.
+The full speaker lineup comes out in January 2027, and we'll add times then. If you only do one thing now, [register](https://osoday.com/register-2027) — places are limited.

@@ -53,6 +53,7 @@ events_tags:
 - ai
 - databases
 - devops
+- observability
 - opensource
 - pgpool
 - speaking
@@ -64,8 +65,11 @@ talks_tags:
 - DevOps
 - DuckDB
 - Education
+- Machine Learning
+- Observability
 - Open Source
 - Open-Source
+- OpenTelemetry
 - Security
 - Tech
 - Video
@@ -76,8 +80,8 @@ talks_tags:
 - software-development
 - vector-database
 posts_count: 1
-events_count: 13
-talks_count: 7
+events_count: 14
+talks_count: 8
 contributor_type:
 - author
 - speaker
