@@ -10,22 +10,16 @@
   {{ with index $found "page" }}
     {{ $contributor := . }}
     {{ $title := printf "%s | PostgreSQL blog | %s" $contributor.Params.fullname site.Title }}
-    {{ $description := "" }}
+    {{/* Job titles stay out of the sentence: they already contain commas and "Percona". */}}
+    {{ $description := printf "PostgreSQL articles by %s on the Percona Community blog." $contributor.Params.fullname }}
     {{ with $contributor.Params.planet_pg_feed_description }}
       {{ $description = . }}
-    {{ else }}
-      {{ $role := $contributor.Params.job | default $contributor.Params.tagline }}
-      {{ if $role }}
-        {{ $description = printf "PostgreSQL posts by %s, %s, on Percona Community." $contributor.Params.fullname $role }}
-      {{ else }}
-        {{ $description = printf "PostgreSQL posts by %s on Percona Community." $contributor.Params.fullname }}
-      {{ end }}
     {{ end }}
 
     {{ $image := "" }}
     {{ $imageAlt := $contributor.Params.fullname }}
-    {{ with index $contributor.Params.images 0 }}
-      {{ with resources.Get (strings.TrimPrefix "/" .) }}
+    {{ with $contributor.Params.images }}
+      {{ with resources.Get (strings.TrimPrefix "/" (index . 0)) }}
         {{ $image = (.Resize "1200x jpg 90%").Permalink }}
       {{ end }}
     {{ end }}

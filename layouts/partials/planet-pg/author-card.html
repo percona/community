@@ -55,7 +55,10 @@
     <div class="planet-pg-author__links">
       <a href="{{ $contributor.RelPermalink }}">Full profile</a>
       {{ with $.feedURL }}
-        <a href="{{ . }}">RSS feed</a>
+        <a class="planet-pg-author__rss" href="{{ . }}" type="application/rss+xml">
+          <img src="data:image/svg+xml;base64,{{ (resources.Get "icons/rss-icon.svg").Content | base64Encode }}" alt="" width="16" height="16">
+          RSS feed
+        </a>
       {{ end }}
     </div>
   </div>
