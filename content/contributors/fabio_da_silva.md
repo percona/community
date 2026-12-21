@@ -13,25 +13,37 @@ social:
   website: null
 images:
 - contributors/fabio_da_silva.jpeg
-status: current
 contributor_status:
 - staff
+status: current
 # Auto-generated fields. Do not edit manually.
-contributor_tag: []
+contributor_tag:
+- PMM
 blog_tags: []
 events_tags:
 - Event
+- conference
+- javascript
 - opensource
+- polish
 - speaking
+- web
 talks_tags:
+- Frontend
+- Grafana
 - Open-Source
 - Tech
+- conference
+- javascript
+- polish
 - software-development
+- web
 posts_count: 0
-events_count: 2
-talks_count: 2
+events_count: 3
+talks_count: 3
 contributor_type:
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 ---

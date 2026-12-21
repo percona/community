@@ -33,11 +33,13 @@ events_tags:
 - opensource
 - speaking
 talks_tags:
+- High Availability
+- Patroni
 - backup
 - pgBackRest
 posts_count: 2
-events_count: 2
-talks_count: 2
+events_count: 3
+talks_count: 3
 contributor_type:
 - author
 - speaker
