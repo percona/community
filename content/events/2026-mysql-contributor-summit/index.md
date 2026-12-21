@@ -17,6 +17,8 @@ tags: ["Event", "MySQL", "Open-Source", "speaking"]
 events_year: ["2026"]
 events_tag: ["Online", "MySQL"]
 events_category: ["Speaking"]
+images:
+- events/2026-mysql-contributor-summit/card.png
 ---
 
 The **November 2026 MySQL Contributor Summit** took place online on **November 4–5**. Contributors from Oracle, Google, AWS, Percona, and others reviewed proposals in public, from vector search to performance and observability.

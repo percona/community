@@ -18,6 +18,8 @@ tags: ["Event", "MongoDB", "Open-Source", "speaking"]
 events_year: ["2026"]
 events_tag: ["Online", "MongoDB"]
 events_category: ["Speaking"]
+images:
+- events/2026-webcasts-tecnicos-iblue-percona/card.png
 ---
 
 **Webcasts Técnicos iblue + Percona** is a series of technical conversations hosted by iblue. The first episode is on **December 1 at 14:00**, live on YouTube, in Portuguese.
