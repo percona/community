@@ -52,6 +52,7 @@ events_tags:
 - Events
 - Featured
 - Hacktoberfest
+- Open Source
 - Opensource
 - PG
 - Postgres
@@ -62,10 +63,11 @@ events_tags:
 - speaking
 - sponsorship
 talks_tags:
+- Cloud Native
 - Slides
 posts_count: 9
-events_count: 11
-talks_count: 8
+events_count: 12
+talks_count: 9
 contributor_type:
 - author
 - speaker

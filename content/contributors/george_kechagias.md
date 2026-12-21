@@ -4,7 +4,7 @@ name: george_kechagias
 name_pronunciation: george_kechagias
 fullname: George Kechagias
 fullname_pronounciation: George Kechagias
-job: Percona, Senior Software Engineer
+job: Senior Software Engineer, Cloud Native, Percona
 country: Greece
 tagline: null
 social:
@@ -15,9 +15,9 @@ social:
   website: null
 images:
 - contributors/george_kechagias.jpg
-status: current
 contributor_status:
 - staff
+status: current
 # Auto-generated fields. Do not edit manually.
 contributor_tag:
 - Community
@@ -37,6 +37,7 @@ events_tags:
 - Event
 - Events
 - Featured
+- Open Source
 - Open-Source
 - database
 - opensource
@@ -49,12 +50,13 @@ talks_tags:
 - Open-Source
 - database
 posts_count: 1
-events_count: 4
-talks_count: 3
+events_count: 5
+talks_count: 4
 contributor_type:
 - author
 - speaker
 contributor_year:
+- '2027'
 - '2026'
 ---
 George is a Senior Software Engineer at Percona and a member of the Cloud Native team, where he works on the open-source Percona Kubernetes Operators. His interests include distributed systems, domain-driven design, databases, and production-grade infrastructure. Outside of work, he is a passionate sailor and runner.

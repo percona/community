@@ -18,6 +18,8 @@ tags: ["Event", "Valkey", "Open-Source", "speaking"]
 events_year: ["2026"]
 events_tag: ["In-Person", "Valkey"]
 events_category: ["Speaking"]
+images:
+- events/2026-valkeyconf/card.png
 ---
 
 **ValkeyConf 2026** took place on **October 5** at the **Prague Congress Centre**. It is a one-day Linux Foundation event for people running Valkey in production and for those evaluating it.
