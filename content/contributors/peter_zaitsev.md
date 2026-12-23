@@ -45,6 +45,7 @@ events_tags:
 - Promo
 - Tech
 - Yerevan
+- ai
 - conference
 - database
 - databases
@@ -62,6 +63,7 @@ events_tags:
 - performance
 - russia
 - software
+- sovereignty
 - spanish
 - speaking
 - sponsorship
@@ -73,6 +75,7 @@ talks_tags:
 - Cloud-Native
 - DBaaS
 - Databases
+- Digital Sovereignty
 - DuckDB
 - Linux
 - MariaDB
@@ -102,8 +105,8 @@ talks_tags:
 - video
 - web
 posts_count: 0
-events_count: 49
-talks_count: 80
+events_count: 50
+talks_count: 82
 contributor_type:
 - speaker
 contributor_year:

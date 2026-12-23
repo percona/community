@@ -46,7 +46,7 @@ Percona is a [FOSDEM 2027 sponsor](https://fosdem.org/2027/support/sponsors/#per
 
 ## Percona talks
 
-Saturday is about infrastructure: Kris Buytaert on MattX at 13:00 and 14:00, Evgeniy Patlan on build provenance at 15:00, and Peter Zaitsev on network observability at 16:10. On Sunday morning, Jean da Silva opens the Kernel devroom at 09:00, and two MySQL talks share UD2.218A: Peter opens The M-ecosystem track at 09:07, and Yura Sorokin follows at 11:55.
+Saturday is about infrastructure: Kris Buytaert on MattX at 13:00 and 14:00, Evgeniy Patlan on build provenance at 15:00, and Peter Zaitsev on network observability at 16:10. On Sunday morning, Jean da Silva opens the Kernel devroom at 09:00, and two MySQL talks share UD2.218A: Peter opens The M-ecosystem track at 09:07, and Yura Sorokin follows at 11:55. Peter also speaks in the Monitoring and Observability devroom on Sunday, time to be announced.
 
 ### Networking Observability Essentials - How to Know if the Network is at Fault with eBPF
 
@@ -71,6 +71,14 @@ MySQL is over 30 years old and still everywhere, but a large installed base is n
 If your PITR still depends on `mysqlbinlog --read-from-remote-server` and a few glue scripts, this one is for you. Percona Binlog Server is a new open source (GPL-2.0) tool that streams binlogs to local disk or S3-compatible storage and serves them back to replicas over the MySQL protocol. Yura walks through the architecture, then the scenarios: continuous archiving, long binlog retention without growing the primary's disk, cross-region DR relays, and rebuilding a replica after the primary has purged its binlogs.
 
 [Talk page](/talks/2027/2027-01-31-replicate-from-the-archive-percona-binlog-server-as-a-mysql-replication-source/)
+
+### Observability in the Age of AI
+
+**Speaker:** [Peter Zaitsev](/contributors/peter_zaitsev/) · Monitoring and Observability · Sunday, January 31, time and room to be announced
+
+Metrics, logs, and traces don't tell you why a model got slower or more expensive between two requests. Peter covers what else to watch when your application depends on AI, from inference latency and token consumption to GPU utilization and model quality, and how open source observability tools connect it to the rest of your stack.
+
+[Talk page](/talks/2027/2027-01-31-observability-in-the-age-of-ai/)
 
 ### FIPS, jitterentropy, and a queue of database clients
 
