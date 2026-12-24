@@ -1,10 +1,6 @@
-{{- $contributor := false -}}
-{{- $tag := lower .Title -}}
-{{- range where site.RegularPages "Section" "contributors" -}}
-  {{- if eq (lower .Params.planet_pg_tag) $tag -}}
-    {{- $contributor = . -}}
-  {{- end -}}
-{{- end -}}
+{{- $found := partialCached "planet-pg/contributor.html" . .RelPermalink -}}
+{{- $contributor := $found.page -}}
+{{- $seo := partialCached "planet-pg/seo.html" . .RelPermalink -}}
 {{- $pages := sort .Pages ".Params.date" "desc" -}}
 {{- $limit := .Site.Config.Services.RSS.Limit -}}
 {{- if ge $limit 1 -}}
@@ -15,13 +11,7 @@
     {{- with $contributor -}}
     <title>{{ with .Params.planet_pg_feed_title }}{{ . }}{{ else }}{{ .Params.fullname }} — Percona Community{{ end }}</title>
     <link>{{ $.Permalink }}</link>
-    {{- $feedDesc := "" -}}
-    {{- with .Params.planet_pg_feed_description -}}
-      {{- $feedDesc = . -}}
-    {{- else -}}
-      {{- $feedDesc = printf "PostgreSQL articles and insights by %s on the Percona Community blog" .Params.fullname -}}
-    {{- end -}}
-    <description>{{ $feedDesc }}</description>
+    <description>{{ $seo.description }}</description>
     {{- else -}}
     <title>{{ .Title }} on {{ .Site.Title }}</title>
     <link>{{ .Permalink }}</link>
