@@ -1,6 +1,9 @@
 ---
 id: SPEAK-3625
 jira: SPEAK-3625
+sync: skip
+aliases:
+- /talks/2027/2027-03-02-the-unpaid-pager-on-call-culture-burnout-and-the-myth-of-volunteerism/
 title: 'The Unpaid Pager: On-Call Culture, Burnout, and the Myth of Volunteerism'
 layout: single
 speakers:
